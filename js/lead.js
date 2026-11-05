@@ -73,5 +73,21 @@
     return falt;
   }
 
-  window.synsnuLead = { skicka: skicka, franForm: franForm, bygg: bygg };
+  // Jobbansökningar är inga leads: de går till KK:s rekrytering som kandidater (5/11 2026).
+  function ansok(falt) {
+    var v = function (k) { return String(falt[k] == null ? '' : falt[k]).trim(); };
+    return fetch('https://synsnumedia.com/api/rekrytering/ansok', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        namn: v('name'), email: v('email'), ort: v('city'), roll: v('role'),
+        portfolio: v('portfolio'), meddelande: v('message'), website: v('_honey') || v('_gotcha')
+      })
+    }).then(function (res) {
+      if (!res.ok) throw new Error('ansok ' + res.status);
+      return res.json().catch(function () { return {}; });
+    });
+  }
+
+  window.synsnuLead = { skicka: skicka, franForm: franForm, bygg: bygg, ansok: ansok };
 })();

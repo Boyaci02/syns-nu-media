@@ -228,7 +228,9 @@
 
       // KK:s lead-webhook är enda mottagaren (Formspree är borta sedan oktober 2026)
       if (!window.synsnuLead) { visa('Fel — försök igen', '#dc2626', false); return; }
-      window.synsnuLead.skicka(window.synsnuLead.franForm(form)).then(function () {
+      var falt = window.synsnuLead.franForm(form);
+      var sand = form.id === 'jobForm' ? window.synsnuLead.ansok(falt) : window.synsnuLead.skicka(falt);
+      sand.then(function () {
         visa('✓ Skickat!', '#16a34a', true);
       }).catch(function () {
         visa('Fel — försök igen', '#dc2626', false);
