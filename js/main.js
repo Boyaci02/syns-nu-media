@@ -37,8 +37,9 @@
         nav.classList.toggle('nav--over-hero', !scrolled);
       }
     }
-    window.addEventListener('scroll', updateNav, { passive: true });
-    updateNav();
+    // Toppraden ligger fast högst upp sedan 29/11 2026 (Emanuel) och ska inte byta utseende
+    // eller gömmas vid scroll, så scroll-lyssnaren är avstängd.
+    void updateNav;
   }
 
   /* ──────────────────────────────────────────────
