@@ -4,19 +4,30 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Om Oss | Syns Nu Media</title>
-  <meta name="description" content="Syns Nu Media hjälper restauranger att växa online. Specialiserade på restaurangbranschen sedan 2021 — 170+ restauranger litar på oss.">
+  <meta name="description" content="Syns Nu Media hjälper restauranger att växa online. Specialiserade på restaurangbranschen sedan 2021, 170+ restauranger litar på oss.">
+  <link rel="canonical" href="https://www.synsnumedia.se/om-oss">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Syns Nu Media">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="Om Oss | Syns Nu Media">
+  <meta property="og:description" content="Syns Nu Media hjälper restauranger att växa online. Specialiserade på restaurangbranschen sedan 2021, 170+ restauranger litar på oss.">
+  <meta property="og:url" content="https://www.synsnumedia.se/om-oss">
+  <meta property="og:image" content="https://www.synsnumedia.se/assets/media/69ee5da79fe87a99942ade8c.webp">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/global.css">
   <link rel="stylesheet" href="css/pages.css">
   <link rel="stylesheet" href="css/v3.css">
+  <link rel="stylesheet" href="css/tjanst.css">
+  <link rel="stylesheet" href="css/sidor.css">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
 </head>
-<body>
+<body class="sid-pastell">
 
 <!-- NAV -->
 <nav id="nav" role="navigation" aria-label="Huvudnavigering">
@@ -46,7 +57,7 @@
     </div>
     <div class="nav__cta">
       <a href="https://synsnumedia.com/portal/login" class="nav__login" target="_blank" rel="noopener">Logga in</a>
-      <a href="kontakt.html" class="btn btn--blue btn--sm">Boka gratis möte</a>
+      <a href="kontakt.html" class="btn btn--kontakt btn--sm">Kontakt</a>
     </div>
     <button id="hamburger" aria-label="Öppna meny" aria-expanded="false" aria-controls="mobile-menu">
       <span></span><span></span><span></span>
@@ -65,125 +76,70 @@
     <a href="jobb.html">Jobb</a>
     <a href="kontakt.html">Kontakt</a>
   </nav>
-  <a href="kontakt.html" class="btn btn--blue">Boka gratis möte</a>
-  <a href="https://synsnumedia.com/portal/login" target="_blank" rel="noopener" class="btn btn--ghost">Logga in</a>
+  <div class="mobile-menu__knappar"><a href="kontakt.html" class="btn btn--kontakt">Kontakt</a><a href="https://synsnumedia.com/portal/login" target="_blank" rel="noopener" class="btn btn--ghost">Logga in</a></div>
 </div>
 
-<!-- PAGE HERO -->
-<section class="page-hero">
-  <div class="container">
-    <div class="page-hero__inner reveal">
-      <span class="eyebrow">Om oss</span>
-      <h1>Vi brinner för <span class="accent">restaurangbranschen</span></h1>
-      <p class="page-hero__subtitle">Syns Nu Media grundades av matälskare som tröttnat på att se fantastiska restauranger kämpa med synligheten. Vi fixar det.</p>
-    </div>
+<main id="main" class="sid-om">
+
+<!-- RUBRIK + PÅSTÅENDE (förlaga: vekst.se/services). En lugn bakgrund hela vägen, inga kort -->
+<header class="sid-om-topp" id="hero">
+  <div class="sid-om-wrap">
+    <h1 class="sid-om-h1">Om oss</h1>
+    <p class="sid-om-pastaende" id="om">Syns Nu Media grundades av matälskare som tröttnat på att se fantastiska restauranger kämpa med synligheten. Vi jobbar bara med restauranger och hjälper dem att synas, locka nya gäster och växa på ett hållbart sätt.</p>
+  </div>
+</header>
+
+<!-- SÅ JOBBAR VI: tjänsterna som länkar, principerna i texten -->
+<section class="sid-om-sek" aria-labelledby="om-gor-rubrik">
+  <div class="sid-om-wrap">
+    <h2 class="sid-om-h2" id="om-gor-rubrik">Så jobbar vi</h2>
+    <ul class="sid-om-rutnat">
+      <li>
+        <a class="sid-om-lank" href="sociala-medier.html">Sociala medier <span aria-hidden="true">&rarr;</span></a>
+        <p>Vi filmar hos er, klipper, publicerar och svarar era följare på Instagram, TikTok och Facebook. Vi ser oss som en del av ert team, inte som en extern leverantör.</p>
+      </li>
+      <li>
+        <a class="sid-om-lank" href="hemsida.html">Webbdesign <span aria-hidden="true">&rarr;</span></a>
+        <p>Snabba, mobilanpassade hemsidor för restauranger, med SEO från första dagen. Ni syns bättre på Google och får fler bokningar.</p>
+      </li>
+      <li>
+        <a class="sid-om-lank" href="seo.html">SEO <span aria-hidden="true">&rarr;</span></a>
+        <p>Teknik, Google-profil och innehåll varje månad. Tydliga priser och riktiga siffror på vad som händer, inte tomma löften.</p>
+      </li>
+      <li>
+        <a class="sid-om-lank" href="marknadsforing.html">Marknadsföring <span aria-hidden="true">&rarr;</span></a>
+        <p>Matbilder, videor, annonser och en plan för hur allt hänger ihop. Vi mäter framgång i bokningar och omsättning, inte i likes och följare.</p>
+      </li>
+      <li>
+        <a class="sid-om-lank" href="matfotografering.html">Matfotografering <span aria-hidden="true">&rarr;</span></a>
+        <p>Vi fotograferar rätterna på er meny, en och en. Bilder för leveransapparna, beställningen, menyskärmarna och hemsidan.</p>
+      </li>
+      <li>
+        <a class="sid-om-lank" href="qopla-erbjudande.html">Qopla-erbjudande <span aria-hidden="true">&rarr;</span></a>
+        <p>Som Qopla-kund får ni vår marknadsföring, hemsidor och menyfotografering till ett exklusivt partnerpris.</p>
+      </li>
+    </ul>
   </div>
 </section>
 
-<!-- STORY -->
-<section class="section">
-  <div class="container">
-    <div class="split-grid">
-      <div class="reveal" style="position: relative; aspect-ratio: 4 / 5; border-radius: var(--r-2xl); overflow: hidden; background: #0F0F10; box-shadow: var(--shadow-lg);">
-        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&q=85" alt="Restaurang" loading="lazy" style="width:100%;height:100%;object-fit:cover;" decoding="async">
-        <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 0%, rgba(15,15,16,0.15) 60%, rgba(15,15,16,0.4) 100%);"></div>
-        <div style="position: absolute; top: 1.5rem; left: 1.5rem; background: rgba(255,255,255,0.95); padding: 0.625rem 1rem; border-radius: var(--r-md); backdrop-filter: blur(10px);">
-          <div style="font-size: 0.6875rem; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600;">Sedan</div>
-          <div style="font-size: 1.75rem; font-weight: 600; letter-spacing: -0.03em;">2021</div>
-        </div>
-      </div>
-      <div class="reveal">
-        <span class="eyebrow">Vår historia</span>
-        <h2>Grundat av <span class="accent">passion</span> för mat och marknadsföring</h2>
-        <p style="margin-top: 1rem;">Syns Nu Media grundades 2021 av ett team med djup förankring i både restaurangbranschen och digital marknadsföring. Vi hade sett hur fantastiska restauranger kämpade för att synas online — inte för att maten var dålig, utan för att de saknade rätt verktyg och kunskap.</p>
-        <p style="margin-top: 1rem;">Idag hjälper vi 170+ restauranger runt om i Sverige att bygga en stark digital närvaro, attrahera nya gäster och växa på ett hållbart sätt.</p>
-        <p style="margin-top: 1rem;">Vi är specialiserade — vi jobbar <em>bara</em> med restauranger. Det betyder att vi förstår dina utmaningar, dina säsongsvariationer och dina möjligheter på ett sätt som en generell byrå aldrig kan.</p>
-        <a href="kontakt.html" class="btn btn--primary" style="margin-top: 2rem;">Prata med oss
-          <svg class="icon icon--arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- VALUES -->
-<section class="section section--soft">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Våra värderingar</span>
-      <h2>Principerna som <span class="accent">driver oss</span></h2>
-    </div>
-
-    <div class="feature-grid feature-grid--4 reveal-stagger">
-      <div class="feature-card" style="text-align: center;">
-        <div class="icon-chip" style="margin-inline: auto;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
-        </div>
-        <h3>Resultatfokus</h3>
-        <p>Vi mäter framgång i bokningar och omsättning — inte likes och följare. Varje aktivitet ska ge mätbar effekt.</p>
-      </div>
-      <div class="feature-card" style="text-align: center;">
-        <div class="icon-chip" style="margin-inline: auto;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-        </div>
-        <h3>Partnerskap</h3>
-        <p>Vi ser oss som en del av ditt team — inte en extern leverantör. Din framgång är vår framgång.</p>
-      </div>
-      <div class="feature-card" style="text-align: center;">
-        <div class="icon-chip" style="margin-inline: auto;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        </div>
-        <h3>Transparens</h3>
-        <p>Tydliga priser, ärlig kommunikation och detaljerade rapporter. Inga dolda kostnader eller vaga löften.</p>
-      </div>
-      <div class="feature-card" style="text-align: center;">
-        <div class="icon-chip" style="margin-inline: auto;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-        </div>
-        <h3>Specialisering</h3>
-        <p>Vi jobbar bara med restauranger. Det ger oss unik branschkunskap som en generell byrå inte kan matcha.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<!-- STATS STRIP (gradient) -->
-<section class="section section--tight">
-  <div class="container">
-    <div class="stat-strip reveal">
-      <div class="stat-strip__item">
-        <div class="stat-strip__value">170+</div>
-        <div class="stat-strip__label">Restauranger hjälpta</div>
-      </div>
-      <div class="stat-strip__item">
-        <div class="stat-strip__value">4.9/5</div>
-        <div class="stat-strip__label">Genomsnittligt betyg</div>
-      </div>
-      <div class="stat-strip__item">
-        <div class="stat-strip__value">3 år</div>
-        <div class="stat-strip__label">I branschen</div>
-      </div>
-      <div class="stat-strip__item">
-        <div class="stat-strip__value">100%</div>
-        <div class="stat-strip__label">Restaurangfokus</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CTA BANNER -->
-<div class="container cta-banner" style="margin-top: 2rem;">
-  <div class="cta-banner__inner reveal">
+<!-- KONTAKT: text till vänster, två foton från inspelningar till höger -->
+<section class="sid-om-sek sid-om-kontakt" aria-labelledby="om-kontakt-rubrik">
+  <div class="sid-om-wrap sid-om-kontakt__grid">
     <div>
-      <h2>Redo att jobba med oss?</h2>
-      <p>Boka ett gratis 30-minutersmöte och se om vi är rätt match för din restaurang.</p>
+      <h2 class="sid-om-kontakt__rubrik" id="om-kontakt-rubrik">Kontakta oss för att prata om ert nästa steg.</h2>
+      <ul class="sid-om-kontakt__rader">
+        <li>Mejl: <a href="mailto:info@synsnumedia.se">info@synsnumedia.se</a></li>
+        <li>Telefon: <a href="tel:+46708425833">070-842 58 33</a></li>
+      </ul>
     </div>
-    <a href="kontakt.html" class="btn btn--light btn--lg">Boka gratis möte
-      <svg class="icon icon--arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-    </a>
+    <div class="sid-om-kollage">
+      <img class="sid-om-kollage__ruta" src="/assets/media/69ee70ce717d5dd4e12c2c26.webp" alt="Kock som skrattar i köket under en inspelningsdag" width="1200" height="1500" loading="lazy" decoding="async">
+      <img class="sid-om-kollage__cirkel" src="/assets/media/69ee5da79fe87a99942ade8c.webp" alt="Kocken på Falafelbaren skrattar i köket" width="1200" height="1500" loading="lazy" decoding="async">
+    </div>
   </div>
-</div>
+</section>
+
+</main>
 
 <!-- FOOTER -->
 
@@ -246,5 +202,20 @@
 
 <script src="js/lead.js"></script>
 <script src="js/main.js"></script>
+<script src="js/tjanst.js"></script>
+<script>
+(function(){
+  var MAP={hero:["#hero","header",".hero"],om:["#om","#about",".about"],
+    meny:["#meny","#menu",".menu"],bilder:["#bilder","#galleri","#gallery",".gallery"],
+    kontakt:["#kontakt","#contact","footer"],stil:["body"],ovrigt:["body"]};
+  window.addEventListener("message",function(e){
+    var d=e.data||{}; if(d.type!=="granska-scroll") return;
+    var sels=MAP[d.section]||[]; for(var i=0;i<sels.length;i++){
+      var el=document.querySelector(sels[i]);
+      if(el){el.scrollIntoView({behavior:"smooth",block:"start"}); break;}
+    }
+  },false);
+})();
+</script>
 </body>
 </html>

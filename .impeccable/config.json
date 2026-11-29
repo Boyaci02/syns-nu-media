@@ -15,6 +15,11 @@
           "css/tjanst.css"
         ],
         "createdAt": "2026-11-29T18:56:47.645Z"
+      },
+      {
+        "rule": "overused-font",
+        "value": "plus jakarta sans",
+        "createdAt": "2026-11-29T21:17:39.194Z"
       }
     ]
   }

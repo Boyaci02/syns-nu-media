@@ -1,0 +1,351 @@
+/* ============================================================
+   SIDOR — Om oss, Jobb och Franchise (Emanuel 29/11 2026)
+   Bygger på tjänstemallen (css/tjanst.css, klasser tj-). Här ligger
+   bara det som är unikt för de tre sidorna, prefix sid-.
+   Laddas efter tjanst.css och bara från om-oss, jobb och franchise.
+   ============================================================ */
+
+/* Gemensam sektionsrytm: ljusa sektioner i följd får bara luft ovanför,
+   så att två paddingar aldrig staplas till ett tomt glapp */
+.sid-historia, .sid-intro, .sid-modell { padding: var(--tj-sek) 0 0; }
+.sid-roller, .sid-steg, .sid-vem { padding: var(--tj-sek) 0; }
+.tj-ingar + .sid-steg, .tj-faq + .sid-ansok { padding-top: 0; }
+.sid-ansok { scroll-margin-top: calc(var(--nav-h) + 16px); }
+.sid .tj-bevis { scroll-margin-top: calc(var(--nav-h) + 16px); }
+
+/* Rubriker med långa sammansatta ord får avstavas vid &shy; */
+.sid-avstav { hyphens: manual; -webkit-hyphens: manual; max-width: 12ch; }
+
+/* Sektionsrubriker utanför tj-huvud (samma skala) */
+.sid h2:not(.tj-hero__h1) { text-wrap: balance; }
+.sid-historia h2, .sid-intro h2, .sid-formgrid__intro h2, .sid-vem h2 {
+  font-size: clamp(2.25rem, 5vw, 4.25rem); font-weight: 600; letter-spacing: -0.04em; line-height: 1.02;
+  margin: 0 0 20px; hyphens: none; -webkit-hyphens: none;
+}
+
+/* Bocklista (samma bock som i prislistan) */
+.sid-bocklista { list-style: none; margin: 0; padding: 0; }
+.sid-bocklista li {
+  position: relative; padding: 12px 0 12px 34px; border-top: 1px solid var(--border-strong);
+  font-size: 1.0625rem; line-height: 1.45; color: var(--text);
+}
+.sid-bocklista li:last-child { border-bottom: 1px solid var(--border-strong); }
+.sid-bocklista li::before {
+  content: ''; position: absolute; left: 0; top: 50%; width: 22px; height: 22px; margin-top: -11px; border-radius: 50%;
+  background: var(--lime) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230F0F10' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'><polyline points='5 12.5 10 17.5 19 7'/></svg>") center / 12px no-repeat;
+}
+.sid-bocklista--ljus li { color: rgba(255,255,255,0.88); border-color: rgba(255,255,255,0.16) !important; }
+
+/* Staplade kort utan nummer: texten läggs mot kortets underkant */
+.sid-stack .tj-kort__text { justify-content: flex-end; }
+.sid-stack .tj-kort h4 { font-size: clamp(1.25rem, 1.8vw, 1.5rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; margin: 0 0 8px; }
+.sid-par { display: flex; flex-direction: column; gap: 28px; }
+.sid-par > div + div { padding-top: 24px; border-top: 1px solid rgba(0,0,0,0.1); }
+
+/* Siffror ur den gamla siffer-raden: en tyst rad längst ner i den mörka sektionen */
+.sid-fakta {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin: clamp(40px, 5vw, 64px) 0 0; padding: 0;
+}
+.sid-fakta div { margin: 0; }
+.sid-fakta dt {
+  font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400;
+  font-size: clamp(2rem, 3vw, 2.75rem); line-height: 1; letter-spacing: -0.02em; color: #fff; font-variant-numeric: tabular-nums;
+}
+.sid-fakta dd { margin: 8px 0 0; font-size: 0.9375rem; line-height: 1.4; color: rgba(255,255,255,0.68); }
+
+/* Formulär + intro sida vid sida */
+.sid-formgrid { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: clamp(40px, 6vw, 96px); align-items: start; }
+.sid-formgrid__intro { position: sticky; top: calc(var(--nav-h) + 40px); }
+.sid-formgrid__intro > p { font-size: clamp(1.0625rem, 1.3vw, 1.1875rem); line-height: 1.6; color: var(--text-2); max-width: 40ch; margin: 0 0 32px; }
+
+/* ── OM OSS: historien ─────────────────────────────────── */
+.sid-historia__grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(40px, 6vw, 96px); align-items: center; }
+.sid-historia__bild { position: relative; margin: 0; aspect-ratio: 4 / 5; border-radius: var(--panel-r); overflow: hidden; background: var(--gradde); }
+.sid-historia__bild img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 900ms var(--ease-out); }
+.sid-historia__bild:hover img { transform: scale(1.03); }
+.sid-stampel {
+  position: absolute; left: clamp(16px, 2vw, 28px); bottom: clamp(16px, 2vw, 28px); display: flex; flex-direction: column;
+  padding: 14px 20px 16px; border-radius: 20px; background: var(--lime); color: var(--text);
+  font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: clamp(2.5rem, 4vw, 3.5rem); line-height: 0.95; letter-spacing: -0.02em;
+  box-shadow: 0 20px 36px -20px rgba(15,15,16,0.5);
+}
+.sid-stampel span { font-family: 'Plus Jakarta Sans', sans-serif; font-style: normal; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.02em; margin-bottom: 4px; }
+.sid-historia__text p { font-size: clamp(1.0625rem, 1.25vw, 1.1875rem); line-height: 1.65; color: var(--text-2); max-width: 54ch; margin: 0 0 16px; }
+.sid-historia__text p.sid-ingress { font-size: clamp(1.25rem, 1.8vw, 1.5rem); line-height: 1.45; color: var(--text); letter-spacing: -0.01em; margin-bottom: 20px; }
+.sid-historia__text p:last-child { margin-bottom: 0; }
+
+/* ── JOBB: stadsval och rollkort ───────────────────────── */
+.sid-roller__huvud { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 40px; }
+.sid-roller__huvud h2 { margin-bottom: 0; }
+.city-filter { display: flex; flex-wrap: wrap; gap: 8px; }
+.city-btn {
+  min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1px solid var(--border-strong); background: transparent;
+  font: inherit; font-size: 0.9375rem; font-weight: 500; color: var(--text); cursor: pointer;
+  transition: transform 200ms var(--ease-out), background-color 200ms ease, border-color 200ms ease, color 200ms ease;
+}
+.city-btn:hover { transform: translateY(-2px); border-color: var(--text); background: #fff; }
+.city-btn.active { background: var(--text); border-color: var(--text); color: #fff; }
+.city-btn:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+
+.sid-roll-lista { display: flex; flex-direction: column; gap: 20px; }
+.sid-roll {
+  display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr); border-radius: 32px; overflow: hidden;
+  background: #fff; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.05);
+}
+.sid-roll--2 { background: var(--lavendel-ljus); }
+.sid-roll--3 { background: var(--persika-ljus); }
+.sid-roll__text { display: flex; flex-direction: column; padding: clamp(28px, 4vw, 56px); }
+.sid-roll h3 { font-size: clamp(1.875rem, 3.4vw, 3rem); font-weight: 600; letter-spacing: -0.035em; line-height: 1.04; margin: 0 0 16px; text-wrap: balance; hyphens: manual; -webkit-hyphens: manual; }
+.sid-roll p { font-size: clamp(1rem, 1.2vw, 1.125rem); line-height: 1.6; color: rgba(0,0,0,0.72); max-width: 46ch; margin: 0 0 24px; }
+.sid-taggar { list-style: none; margin: 0 0 32px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.sid-taggar li { padding: 7px 14px; border-radius: 999px; background: rgba(255,255,255,0.75); border: 1px solid rgba(0,0,0,0.08); font-size: 0.875rem; font-weight: 500; color: var(--text); }
+.sid-roll__fot { margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; }
+.sid-roll__stad { display: inline-flex; align-items: center; gap: 8px; font-size: 0.9375rem; font-weight: 500; color: rgba(0,0,0,0.72); }
+.sid-roll__stad svg { width: 18px; height: 18px; flex: none; }
+.sid-roll .tj-knapp { border: 0; cursor: pointer; font: inherit; font-weight: 600; }
+.sid-roll .tj-knapp:focus-visible { outline: 2px solid var(--text); outline-offset: 4px; }
+.sid-roll__media { position: relative; min-height: 360px; background: #1a1612; overflow: hidden; }
+.sid-roll__media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 700ms var(--ease-out); }
+.sid-roll:hover .sid-roll__media video { transform: scale(1.03); }
+
+/* ── FRANCHISE ─────────────────────────────────────────── */
+/* Visningar som etikett på hero-videorna */
+.tj-reel { position: relative; }
+.sid-reel-etikett {
+  position: absolute; left: 50%; bottom: 14px; z-index: 3; transform: translateX(-50%);
+  display: inline-flex; align-items: baseline; gap: 6px; padding: 6px 12px; border-radius: 999px; white-space: nowrap;
+  background: #fff; color: var(--text); font-size: 0.75rem; font-weight: 500; box-shadow: 0 10px 20px -10px rgba(0,0,0,0.45);
+  animation: tjUpp 700ms var(--ease-out) 1100ms both;
+}
+.tj-reel--a .sid-reel-etikett { left: 12px; transform: none; }
+.tj-reel--a .sid-reel-etikett, .tj-reel--c .sid-reel-etikett { flex-direction: column; align-items: flex-start; gap: 2px; border-radius: 14px; padding: 7px 11px; font-size: 0.6875rem; }
+.tj-reel--c .sid-reel-etikett { left: auto; right: 12px; transform: none; }
+.sid-reel-etikett b { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; font-size: 1.125rem; line-height: 1; letter-spacing: -0.01em; }
+
+/* Franchise-rubriken har ett mycket långt ord: mindre skala så att den blir tre rader */
+.sid-fr-h1 { font-size: clamp(2.5rem, 4.4vw, 4.25rem); max-width: none; }
+/* Ordet ska kunna avstavas på samma rad som "Äg": orden tonas in utan att lyftas */
+.sid-fr-h1 .ord, .sid-fr-h1 .ord > span { display: inline; }
+
+/* Visionen + problemet */
+.sid-intro__grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(32px, 5vw, 80px); align-items: end; }
+.sid-intro__vision h2 { max-width: 16ch; hyphens: manual; -webkit-hyphens: manual; }
+.sid-intro__vision p { font-size: clamp(1.0625rem, 1.3vw, 1.1875rem); line-height: 1.6; color: var(--text-2); max-width: 50ch; margin: 0; }
+.sid-intro__problem { padding: clamp(28px, 3.4vw, 48px); border-radius: 32px; background: var(--persika-ljus); }
+.sid-intro__problem h3 { font-size: clamp(1.5rem, 2.4vw, 2.125rem); font-weight: 600; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 16px; text-wrap: balance; }
+.sid-intro__problem p { font-size: 1.0625rem; line-height: 1.6; color: rgba(0,0,0,0.72); margin: 0; }
+
+/* Modellen: två kolumner, vi mörk, du ljus */
+.sid-delning { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.sid-delning__kol { padding: clamp(28px, 3.6vw, 52px); border-radius: 32px; }
+.sid-delning__kol h3 { font-size: clamp(1.5rem, 2.4vw, 2.125rem); font-weight: 600; letter-spacing: -0.03em; line-height: 1.1; margin: 0 0 28px; }
+.sid-delning__kol--vi { background: var(--bg-dark); color: #fff; }
+.sid-delning__kol--vi h3 { color: #fff; }
+.sid-delning__kol--du { background: var(--lime); }
+.sid-delning__kol--du .sid-bocklista li { border-color: rgba(0,0,0,0.14); }
+.sid-delning__kol--du .sid-bocklista li::before { background-color: #fff; }
+
+/* Så går det till: fyra steg på en linje */
+.sid-steg__lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 clamp(20px, 2.4vw, 36px); }
+.sid-steg__lista li { position: relative; padding-top: 28px; border-top: 1px solid var(--text); }
+.sid-steg__lista li::before {
+  content: ''; position: absolute; top: -6px; left: 0; width: 11px; height: 11px; border-radius: 50%; background: var(--text);
+}
+.sid-steg__nr {
+  display: block; font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: clamp(4rem, 7vw, 6rem);
+  line-height: 0.85; letter-spacing: -0.03em; color: var(--text); margin-bottom: 20px;
+}
+.sid-steg__lista h3 { font-size: clamp(1.25rem, 1.7vw, 1.5rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 8px; }
+.sid-steg__lista p { font-size: 1rem; line-height: 1.6; color: var(--text-2); margin: 0; max-width: 32ch; }
+
+/* Uppsidan: från leverantör till delägare, i den mörka ekonomisektionen */
+.sid-uppsida {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px 48px;
+  margin-top: clamp(40px, 5vw, 64px); padding: clamp(28px, 3.6vw, 48px); border-radius: 28px;
+  background: rgba(255,255,255,0.06); box-shadow: inset 0 0 0 1px rgba(255,255,255,0.12);
+}
+.sid-uppsida > div { flex: 1 1 420px; }
+.sid-uppsida h3 { font-size: clamp(1.75rem, 3vw, 2.75rem); font-weight: 600; letter-spacing: -0.035em; line-height: 1.05; color: #fff; margin: 0 0 14px; }
+.sid-uppsida p { font-size: 1.0625rem; line-height: 1.6; color: rgba(255,255,255,0.76); max-width: 56ch; margin: 0; }
+.sid-uppsida__flode { display: flex; align-items: center; gap: 12px; flex: none; }
+.sid-uppsida__flode span { padding: 12px 22px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.3); color: #fff; font-weight: 600; font-size: 1rem; }
+.sid-uppsida__flode .sid-uppsida__mal { background: var(--lime); border-color: var(--lime); color: var(--text); }
+.sid-uppsida__flode svg { width: 22px; height: 22px; color: #fff; }
+
+/* Vem det passar + en partner per stad */
+.sid-vem__grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
+.sid-vem__text > p { font-size: clamp(1.0625rem, 1.3vw, 1.1875rem); line-height: 1.6; color: var(--text-2); max-width: 46ch; margin: 0 0 32px; }
+.sid-vem__lista { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border-strong); }
+.sid-vem__lista li {
+  position: relative; padding: 20px 0 20px 48px; border-bottom: 1px solid var(--border-strong);
+  font-size: clamp(1.125rem, 1.6vw, 1.375rem); font-weight: 500; letter-spacing: -0.015em; line-height: 1.35; color: var(--text);
+}
+.sid-vem__lista li::before {
+  content: ''; position: absolute; left: 0; top: 50%; width: 30px; height: 30px; margin-top: -15px; border-radius: 50%;
+  background: var(--lime) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230F0F10' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><polyline points='5 12.5 10 17.5 19 7'/></svg>") center / 15px no-repeat;
+}
+.sid-stad {
+  position: sticky; top: calc(var(--nav-h) + 40px); padding: clamp(28px, 3.6vw, 52px); border-radius: 32px; background: var(--lavendel);
+}
+.sid-stad h3 { font-size: clamp(2rem, 3.6vw, 3.25rem); font-weight: 600; letter-spacing: -0.04em; line-height: 1.02; margin: 0 0 16px; }
+.sid-stad p { font-size: 1.0625rem; line-height: 1.6; color: rgba(0,0,0,0.74); margin: 0 0 28px; }
+
+/* ── Responsivt ────────────────────────────────────────── */
+@media (max-width: 960px) {
+  .sid-historia__grid, .sid-intro__grid, .sid-vem__grid, .sid-formgrid { grid-template-columns: minmax(0, 1fr); }
+  .sid-historia__bild { aspect-ratio: 4 / 3; }
+  .sid-formgrid__intro, .sid-stad { position: static; }
+  .sid-steg__lista { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 24px; }
+  .sid-fakta { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 24px; }
+}
+@media (max-width: 768px) {
+  .sid-avstav { max-width: none; }
+  .sid-fr-h1 { font-size: clamp(1.875rem, 9.4vw, 3rem); }
+  .tj-reel--a .sid-reel-etikett { left: 6px; }
+  .tj-reel--c .sid-reel-etikett { right: 6px; }
+  .sid-roll { grid-template-columns: minmax(0, 1fr); border-radius: 24px; }
+  .sid-roll__media { order: -1; min-height: 0; aspect-ratio: 16 / 10; }
+  .sid-roll__text { padding: 22px 22px 26px; }
+  .sid-roll h3 { margin-bottom: 10px; }
+  .sid-roll p { margin-bottom: 18px; }
+  .sid-taggar { margin-bottom: 24px; }
+  .sid-roll-lista { gap: 16px; }
+  .sid-delning { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .sid-delning__kol, .sid-intro__problem, .sid-stad { border-radius: 24px; }
+  .sid-delning__kol h3 { margin-bottom: 20px; }
+  .sid-historia__bild { border-radius: 24px; }
+  .sid-stampel { padding: 10px 16px 12px; border-radius: 16px; }
+  .sid-steg__lista { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .sid-steg__nr { font-size: 3.5rem; margin-bottom: 12px; }
+  .sid-uppsida__flode span { padding: 10px 18px; font-size: 0.9375rem; }
+  .sid-vem__lista li { padding: 16px 0 16px 42px; }
+  .sid-vem__lista li::before { width: 26px; height: 26px; margin-top: -13px; background-size: 13px; }
+  .sid-reel-etikett { bottom: 8px; padding: 4px 9px; }
+  .tj-reel--a .sid-reel-etikett { left: 12px; transform: none; }
+.tj-reel--a .sid-reel-etikett, .tj-reel--c .sid-reel-etikett { flex-direction: column; align-items: flex-start; gap: 2px; border-radius: 14px; padding: 7px 11px; font-size: 0.6875rem; }
+.tj-reel--c .sid-reel-etikett { left: auto; right: 12px; transform: none; }
+.sid-reel-etikett b { font-size: 0.9375rem; }
+  .sid-reel-etikett span { display: none; }
+}
+
+/* ── Rörelse av ─────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .sid-reel-etikett { animation: none !important; }
+  .sid-historia__bild img, .sid-roll__media video, .city-btn { transition: none !important; }
+}
+
+/* ============================================================
+   OM OSS + JOBB i Vekst-stil (Emanuel 29/11 2026, förlaga vekst.se/services)
+   En lugn pastellbakgrund hela vägen, stor rak rubrik, ett påstående,
+   ett textrutnät med understrukna länkrubriker. Inga kort, skuggor eller videor.
+   ============================================================ */
+body.sid-pastell { --sid-pastell: #F1E5D3; /* --sand ljusad med vitt */ background: var(--sid-pastell); }
+.sid-om { --sid-om-sek: clamp(96px, 11vw, 160px); --sid-om-dampad: rgba(15,15,16,0.74); color: var(--text); }
+.sid-om-wrap { max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); box-sizing: border-box; }
+
+.sid-om-topp { padding: calc(var(--nav-h) + clamp(48px, 7vw, 112px)) 0 0; }
+.sid-om-h1 {
+  font-size: clamp(3.5rem, 8.4vw, 7.5rem); font-weight: 400; letter-spacing: -0.045em; line-height: 0.95;
+  margin: 0 0 clamp(28px, 3.4vw, 48px); text-wrap: balance; hyphens: none; -webkit-hyphens: none;
+}
+.sid-om-h1--jobb { max-width: 13ch; }
+.sid-om-pastaende {
+  font-size: clamp(1.5rem, 2.6vw, 2.375rem); font-weight: 400; line-height: 1.25; letter-spacing: -0.02em;
+  max-width: 920px; margin: 0; text-wrap: pretty; color: var(--text);
+}
+
+.sid-om-sek { padding: var(--sid-om-sek) 0 0; }
+.sid-om-kontakt, .sid-om-ansok { padding-bottom: var(--sid-om-sek); }
+.sid-om-ansok { scroll-margin-top: 24px; }
+.sid-om-h2 { font-size: clamp(2.25rem, 3.4vw, 3rem); font-weight: 400; letter-spacing: -0.03em; line-height: 1.1; margin: 0 0 clamp(40px, 4.4vw, 64px); }
+
+/* Textrutnätet: tre kolumner, länkrubrik + kort text */
+.sid-om-rutnat { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(56px, 6vw, 88px) clamp(32px, 5vw, 80px); }
+.sid-om-rutnat p { font-size: 0.9375rem; line-height: 1.6; color: var(--sid-om-dampad); max-width: 36ch; margin: 14px 0 0; }
+.sid-om-lank {
+  display: inline-block; min-height: 44px; padding: 6px 0; box-sizing: border-box; background: none; border: 0; cursor: pointer; text-align: left;
+  font: inherit; font-size: clamp(1.25rem, 1.6vw, 1.4375rem); font-weight: 400; letter-spacing: -0.01em; line-height: 1.3; color: var(--text);
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; transition: text-decoration-thickness 200ms ease;
+}
+.sid-om-lank span { display: inline-block; margin-left: 2px; text-decoration: none; transition: transform 200ms var(--ease-out); }
+.sid-om-lank:hover { text-decoration-thickness: 2px; }
+.sid-om-lank:hover span { transform: translateX(4px); }
+.sid-om-lank:focus-visible { outline: 2px solid var(--text); outline-offset: 4px; border-radius: 2px; }
+.sid-om .sid-om-smatt { font-size: 0.875rem; line-height: 1.55; color: var(--sid-om-dampad); margin: 12px 0 0; }
+
+/* Kontakt: rubrik + rader till vänster, två foton till höger */
+.sid-om-kontakt__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(40px, 6vw, 96px); align-items: center; }
+.sid-om-kontakt__rubrik { font-size: clamp(1.75rem, 2.6vw, 2.375rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.2; max-width: 18ch; margin: 0 0 24px; }
+.sid-om-kontakt__rader { list-style: none; margin: 0; padding: 0; font-size: 0.9375rem; line-height: 1.5; color: var(--text); }
+.sid-om-kontakt__rader li + li { margin-top: 2px; }
+.sid-om-kontakt__rader a { display: inline-block; min-height: 44px; box-sizing: border-box; padding: 11px 0; color: var(--text); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; transition: text-decoration-thickness 200ms ease; }
+.sid-om-kontakt__rader a:hover { text-decoration-thickness: 2px; }
+.sid-om-kontakt__rader a:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+.sid-om-kollage { display: flex; align-items: flex-start; justify-content: center; }
+.sid-om-kollage img { display: block; object-fit: cover; background: rgba(0,0,0,0.06); }
+.sid-om-kollage__ruta { width: 44%; aspect-ratio: 4 / 5; margin-top: 20%; border-radius: 18px; object-position: 30% 30%; position: relative; z-index: 1; }
+.sid-om-kollage__cirkel { width: 50%; aspect-ratio: 1; margin-left: -9%; border-radius: 50%; object-position: 70% 28%; position: relative; z-index: 2; }
+
+/* Jobb: rubrikraden med stad som textflikar */
+.sid-om-rad { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 40px; margin-bottom: clamp(40px, 4.4vw, 64px); }
+.sid-om-rad .sid-om-h2 { margin: 0; }
+.sid-om-flikar { gap: 4px 20px; }
+.sid-om-flikar .city-btn {
+  min-height: 44px; padding: 0 2px; border: 0; border-radius: 0; background: none; transform: none;
+  font-size: 1rem; font-weight: 400; color: var(--sid-om-dampad);
+  text-decoration: underline; text-decoration-color: transparent; text-decoration-thickness: 1px; text-underline-offset: 6px;
+  transition: color 200ms ease, text-decoration-color 200ms ease;
+}
+.sid-om-flikar .city-btn:hover { background: none; transform: none; color: var(--text); text-decoration-color: rgba(15,15,16,0.4); }
+.sid-om-flikar .city-btn.active { background: none; color: var(--text); text-decoration-color: var(--text); }
+
+/* Jobb: formuläret, etiketter ovanför och pillerfält på pastellen */
+.sid-om-ansok__grid { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(40px, 6vw, 96px); align-items: start; }
+.sid-om-ansok__grid .sid-om-smatt { max-width: 34ch; }
+.sid-om-form form { display: flex; flex-direction: column; gap: 20px; }
+.sid-om-form .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.sid-om-form .form-group { display: flex; flex-direction: column; gap: 8px; min-width: 0; margin: 0; }
+.sid-om-form .form-label { font-size: 0.875rem; font-weight: 500; color: var(--text); }
+.sid-om-form .form-input {
+  width: 100%; min-height: 52px; box-sizing: border-box; padding: 12px 22px; border-radius: 999px;
+  border: 1px solid rgba(15,15,16,0.2); background: rgba(255,255,255,0.55); font: inherit; font-size: 1rem; color: var(--text);
+  transition: border-color 200ms ease, background-color 200ms ease;
+}
+.sid-om-form .form-input::placeholder { color: #6B6459; }
+.sid-om-form .form-input:hover { border-color: rgba(15,15,16,0.45); }
+.sid-om-form .form-input:focus { outline: none; border-color: var(--text); background: #fff; }
+.sid-om-form textarea.form-input { border-radius: 24px; min-height: 140px; resize: vertical; padding: 16px 22px; }
+.sid-om-form select.form-input { appearance: none; -webkit-appearance: none; padding-right: 48px;
+  background: rgba(255,255,255,0.55) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230F0F10' stroke-width='2' stroke-linecap='round'><polyline points='6 9 12 15 18 9'/></svg>") right 20px center / 16px no-repeat; }
+.sid-om-skicka {
+  align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 32px; margin-top: 4px;
+  border: 0; border-radius: 999px; background: var(--text); color: #fff; font: inherit; font-size: 1rem; font-weight: 500; cursor: pointer;
+  transition: transform 200ms var(--ease-out), background-color 200ms ease;
+}
+.sid-om-skicka svg { width: 18px; height: 18px; transition: transform 200ms var(--ease-out); }
+.sid-om-skicka:hover { transform: translateY(-2px); background: #2a2a2d; }
+.sid-om-skicka:hover svg { transform: translateX(4px); }
+.sid-om-skicka:focus-visible { outline: 2px solid var(--text); outline-offset: 4px; }
+
+@media (max-width: 960px) {
+  .sid-om-rutnat { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sid-om-ansok__grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 768px) {
+  .sid-om { --sid-om-sek: 80px; }
+  .sid-om-wrap { padding-inline: 20px; }
+  .sid-om-topp { padding-top: calc(var(--nav-h) + 40px); }
+  .sid-om-h1 { font-size: clamp(2.75rem, 14.4vw, 3.5rem); margin-bottom: 24px; }
+  .sid-om-h1--jobb { font-size: clamp(2.5rem, 12vw, 3.5rem); }
+  .sid-om-pastaende { font-size: 1.5rem; line-height: 1.3; }
+  .sid-om-h2 { font-size: 2rem; margin-bottom: 32px; }
+  .sid-om-rutnat { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .sid-om-kontakt__grid { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .sid-om-kontakt__rubrik { font-size: 1.75rem; }
+  .sid-om-rad { margin-bottom: 32px; }
+  .sid-om-form .form-row { grid-template-columns: minmax(0, 1fr); }
+  .sid-om-skicka { align-self: stretch; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sid-om-lank, .sid-om-lank span, .sid-om-skicka, .sid-om-skicka svg, .sid-om-flikar .city-btn { transition: none !important; }
+}
