@@ -90,6 +90,7 @@
         el.style.transform = 'translate3d(0,' + (y * v * faktor).toFixed(1) + 'px,0)';
       });
     }
+    if (!kort.length) return;
     var maxKrymp = mobil.matches ? 0.04 : 0.07;
     for (var i = 0; i < kort.length - 1; i++) {
       var nu = kort[i].getBoundingClientRect();
@@ -108,7 +109,12 @@
 
   /* 5. Siffror som tickar upp (svenskt decimalkomma) */
   var tal = Array.prototype.slice.call(document.querySelectorAll('[data-tal]'));
-  function format(n, dec) { return n.toFixed(dec).replace('.', ','); }
+  /* Svenskt decimalkomma och mellanslag som tusentalsavgränsare (1 000) */
+  function format(n, dec) {
+    var delar = n.toFixed(dec).split('.');
+    delar[0] = delar[0].replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+    return delar.join(',');
+  }
   function ticka(el) {
     var mal = parseFloat(el.getAttribute('data-tal'));
     var dec = parseInt(el.getAttribute('data-dec') || '0', 10);

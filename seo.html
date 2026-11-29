@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="css/global.css">
   <link rel="stylesheet" href="css/pages.css">
   <link rel="stylesheet" href="css/v3.css">
+  <link rel="stylesheet" href="css/tjanst.css">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -35,6 +36,40 @@
     "description": "AI-skött SEO för restauranger: teknisk optimering, lokal Google-närvaro, innehåll och transparent månadsrapport.",
     "offers": { "@type": "Offer", "price": "1000", "priceCurrency": "SEK", "description": "SEO-autopilot, per månad" }
   }
+  </script>
+  <link rel="canonical" href="https://www.synsnumedia.se/seo">
+  <meta property="og:site_name" content="Syns Nu Media">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:url" content="https://www.synsnumedia.se/seo">
+  <meta property="og:image" content="https://www.synsnumedia.se/assets/media/tjanst/sajt-kimli-d.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Kan ni garantera att vi hamnar först på Google?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Nej, och ingen seriös byrå kan det. Vi garanterar arbete varje vecka och riktig data ni kan följa. De flesta kunder ser tydlig effekt inom tre till sex månader." }
+    },
+    {
+      "@type": "Question",
+      "name": "Måste vi ha hemsidan hos er?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Tjänsten fungerar bäst när vi byggt er hemsida, eftersom vi då har full åtkomst och kan rätta saker direkt. Har ni hemsidan någon annanstans tittar vi på det från fall till fall." }
+    },
+    {
+      "@type": "Question",
+      "name": "Vad behöver vi göra själva?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Nästan ingenting. Vi sköter teknik, Google-profil och innehåll åt er. Ibland behöver vi en bekräftelse på er Google-profil, annars är det helt avlastat." }
+    },
+    {
+      "@type": "Question",
+      "name": "Hur vet vi att det fungerar?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ni får en rapport varje månad med siffror direkt från Google Search Console och er företagsprofil. Ni ser exakt vad vi gjort och hur synligheten utvecklas mot startläget." }
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -90,263 +125,284 @@
   <a href="https://synsnumedia.com/portal/login" target="_blank" rel="noopener" class="btn btn--ghost">Logga in</a>
 </div>
 
-<!-- PAGE HERO -->
-<section class="page-hero page-hero--lime" id="hero">
-  <div class="container">
-    <div class="page-hero__inner reveal">
-      <span class="eyebrow">SEO</span>
-      <h1>Synas på Google när någon <span class="accent">söker mat nära dig</span></h1>
-      <p class="page-hero__subtitle">Vi sköter din restaurangs sökmotoroptimering åt dig — teknik, Google-profil och innehåll varje månad. Du får riktiga siffror på vad som händer, inte tomma löften.</p>
-      <div class="page-hero__cta">
-        <a href="kontakt.html" class="btn btn--primary btn--lg">Boka gratis möte</a>
-        <a href="#priser" class="btn btn--ghost btn--lg">Se pris</a>
+<main id="main" class="tj">
+
+<!-- HERO: en kundsajt bak, riktiga sökträffstexter från sajterna vi byggt i mitten, veckans lista fram -->
+<section class="tj-hero" id="hero" aria-label="SEO för restauranger">
+  <div class="tj-hero__bg" data-lager="0.18" aria-hidden="true"></div>
+  <div class="tj-hero__inner">
+    <div class="tj-hero__text" data-lager="-0.06">
+      <h1 class="tj-hero__h1" data-ord>Synas på Google när någon <em class="accent">söker mat nära dig</em></h1>
+      <p class="tj-hero__lead tj-in" style="--d:520ms">Vi sköter er restaurangs sökmotoroptimering: teknik, Google-profil och innehåll varje månad. Ni får riktiga siffror på vad som händer, inte tomma löften.</p>
+      <div class="tj-hero__cta tj-in" style="--d:640ms">
+        <a href="kontakt.html" class="pill-btn pill-btn--dark tj-knapp">
+          Boka gratis möte
+          <span class="pill-btn__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </span>
+        </a>
+        <a href="#priser" class="tj-lank">Se pris</a>
+      </div>
+      <p class="tj-hero__fakta tj-in" style="--d:760ms">1 000 kr/mån <span aria-hidden="true">·</span> Tillägg till er hemsida hos oss</p>
+    </div>
+
+    <div class="tj-hero__sok" aria-label="Sökträffar för sajter vi byggt">
+      <figure class="tj-sajt tj-sajt--bak" data-lager="0.10">
+        <div class="tj-webb">
+          <div class="tj-webb__rad" aria-hidden="true"><i></i><i></i><i></i><span>brams.se</span></div>
+          <img src="/assets/media/tjanst/sajt-brams-d.webp" alt="Startsidan på brams.se" width="1200" height="750" decoding="async">
+        </div>
+      </figure>
+      <div class="tj-sok-lager" data-lager="-0.04">
+        <div class="tj-sok">
+          <div class="tj-sok__treff">
+            <p class="tj-sok__url"><b aria-hidden="true">F</b><span>Fullmoon Wok<small>https://fullmoonwok.se</small></span></p>
+            <p class="tj-sok__titel">Fullmoon Wok — thaiwok eldad på beställning i Stockholm</p>
+            <p class="tj-sok__text">Thailändsk wok som eldas på hög låga när du beställer. Curry, nudlar, soppor och sallader på Odenplan och Sveavägen i Stockholm. Beställ för avhämtning eller boka catering.</p>
+          </div>
+          <div class="tj-sok__treff">
+            <p class="tj-sok__url"><b aria-hidden="true">K</b><span>Kimli<small>https://kimli.se</small></span></p>
+            <p class="tj-sok__titel">Kimli – Ramen, bao och dumplings i Stockholm | City och Fleminggatan</p>
+            <p class="tj-sok__text">Kinesisk gatumat från familjen Bings kök i Tianjin. Välj restaurang: Kimli Ramen &amp; Bao på Klarabergsgatan 29–31 (öppet alla dagar 11–21) eller House of Kimli Ramen på Fleminggatan 22. Beställ online från båda.</p>
+          </div>
+</div>
+      </div>
+      <div class="tj-lapp-lager" data-lager="0.20">
+        <div class="tj-lapp">
+          <p>Varje vecka går vi igenom</p>
+          <ul>
+            <li>Meta-texter</li>
+            <li>Alt-texter</li>
+            <li>Laddtider</li>
+            <li>Trasiga länkar</li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- FEATURES -->
-<section class="section" id="om">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Vad ingår</span>
-      <h2>SEO som sköts <span class="accent">helt åt dig</span></h2>
-      <p>Vi bygger redan din hemsida, så vi har koll på tekniken, domänen och din Google-profil. Det gör att vi kan jobba med din synlighet löpande — utan att du behöver lyfta ett finger.</p>
-    </div>
+<!-- VAD SOM INGÅR: staplade kort, processen och tjänsten i samma följd -->
+<section class="tj-ingar" id="ingar" aria-labelledby="ingar-rubrik">
+  <div class="tj-wrap">
+    <header class="tj-huvud">
+      <h2 id="ingar-rubrik" data-ord>SEO som sköts <em class="accent">helt åt er.</em></h2>
+      <p>Vi bygger redan er hemsida, så vi har koll på tekniken, domänen och Google-profilen. Därför kan vi jobba med synligheten löpande utan att ni behöver lyfta ett finger.</p>
+    </header>
 
-    <div class="feature-grid reveal-stagger">
-      <div class="feature-card">
-        <div class="icon-chip">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><path d="M12 3a9 9 0 1 0 9 9"/><path d="M21 3l-9 9"/></svg>
+    <ol class="tj-stack">
+      <li class="tj-kort tj-kort--1">
+        <div class="tj-kort__yta">
+          <div class="tj-kort__text">
+            <span class="tj-kort__nr">01</span>
+            <div class="tj-kort__brod">
+              <h3>Vi sätter nuläget</h3>
+              <p>När vi startar mäter vi var ni står i dag på Google och tar fram de sökord som betyder mest för er restaurang och er stad. Sedan mäter vi allt mot det.</p>
+            </div>
+          </div>
+          <div class="tj-kort__bild tj-kort__bild--skarm">
+            <div class="tj-sok">
+              <div class="tj-sok__treff">
+                <p class="tj-sok__url"><b aria-hidden="true">B</b><span>Brams Burger<small>https://brams.se</small></span></p>
+                <p class="tj-sok__titel">Brams Burger | Hem</p>
+                <p class="tj-sok__text">Halalburgare på briochebröd sedan 2019. Från food truck i Kista till restauranger i Stockholm, Uppsala och Göteborg. Beställ online eller kom förbi.</p>
+              </div>
+              <div class="tj-sok__treff">
+                <p class="tj-sok__url"><b aria-hidden="true">S</b><span>Stekt Burger &amp; Stuff<small>https://stektburger.se</small></span></p>
+                <p class="tj-sok__titel">Smashburgare i Stockholm | Stekt Burger &amp; Stuff</p>
+                <p class="tj-sok__text">Smashburgare gjorda när du beställer. Fem restauranger: Täby Centrum, Mall of Scandinavia, Södertälje, Arninge och Kungens Kurva. Burgare från 119 kr.</p>
+              </div>
+            </div>
+          </div>
         </div>
-        <h3>Teknisk optimering</h3>
-        <p>Vi går igenom sidan varje vecka — meta-texter, alt-texter, laddtider och trasiga länkar. Hittar vi något fel rättar vi det direkt i koden.</p>
-      </div>
-      <div class="feature-card">
-        <div class="icon-chip">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      </li>
+      <li class="tj-kort tj-kort--2">
+        <div class="tj-kort__yta">
+          <div class="tj-kort__text">
+            <span class="tj-kort__nr">02</span>
+            <div class="tj-kort__brod">
+              <h3>Teknisk optimering</h3>
+              <p>Vi går igenom sidan varje vecka: meta-texter, alt-texter, laddtider och trasiga länkar. Hittar vi ett fel rättar vi det direkt i koden.</p>
+            </div>
+          </div>
+          <div class="tj-kort__bild tj-kort__bild--skarm">
+            <div class="tj-webb">
+              <div class="tj-webb__rad" aria-hidden="true"><i></i><i></i><i></i><span>stektburger.se</span></div>
+              <img src="/assets/media/tjanst/sajt-stekt-d.webp" alt="Stektburger.se på datorn" width="1200" height="750" loading="lazy" decoding="async">
+            </div>
+          </div>
         </div>
-        <h3>Lokal Google-närvaro</h3>
-        <p>Din Google-företagsprofil hålls uppdaterad — öppettider, info och inlägg. Vi svarar på recensioner så att fler i ditt område hittar och litar på er.</p>
-      </div>
-      <div class="feature-card">
-        <div class="icon-chip">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+      </li>
+      <li class="tj-kort tj-kort--3">
+        <div class="tj-kort__yta">
+          <div class="tj-kort__text">
+            <span class="tj-kort__nr">03</span>
+            <div class="tj-kort__brod">
+              <h3>Lokal Google-närvaro</h3>
+              <p>Er Google-företagsprofil hålls uppdaterad med öppettider, info och inlägg. Vi svarar på recensioner så att fler i området hittar er och litar på er.</p>
+            </div>
+          </div>
+          <div class="tj-kort__bild">
+            <img src="/assets/media/69ee6fb3717d5dd4e12bf580.webp" alt="Brams Burgers restaurang från gatan" width="1200" height="1500" loading="lazy" decoding="async">
+          </div>
         </div>
-        <h3>Innehåll varje månad</h3>
-        <p>Vi skriver texter och sidor kring det folk faktiskt söker på i din stad — så att din restaurang dyker upp på fler sökningar över tid.</p>
-      </div>
-      <div class="feature-card">
-        <div class="icon-chip">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </li>
+      <li class="tj-kort tj-kort--4">
+        <div class="tj-kort__yta">
+          <div class="tj-kort__text">
+            <span class="tj-kort__nr">04</span>
+            <div class="tj-kort__brod">
+              <h3>Innehåll varje månad</h3>
+              <p>Vi skriver texter och sidor kring det folk faktiskt söker på i er stad, så att restaurangen dyker upp på fler sökningar över tid.</p>
+            </div>
+          </div>
+          <div class="tj-kort__bild tj-kort__bild--skarm">
+            <div class="tj-webb">
+              <div class="tj-webb__rad" aria-hidden="true"><i></i><i></i><i></i><span>kimli.se</span></div>
+              <img src="/assets/media/tjanst/sajt-kimli-d.webp" alt="Kimli.se med texten Ramen, bao och dumplings med smak av Tianjin" width="1200" height="750" loading="lazy" decoding="async">
+            </div>
+          </div>
         </div>
-        <h3>Synas i AI-sök</h3>
-        <p>Allt fler söker via ChatGPT, Perplexity och Googles AI-svar. Vi ser till att din restaurang nämns där också — inte bara i den vanliga listan.</p>
-      </div>
-      <div class="feature-card">
-        <div class="icon-chip">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+      </li>
+      <li class="tj-kort tj-kort--5">
+        <div class="tj-kort__yta">
+          <div class="tj-kort__text">
+            <span class="tj-kort__nr">05</span>
+            <div class="tj-kort__brod">
+              <h3>Synas i AI-sök</h3>
+              <p>Allt fler söker via ChatGPT, Perplexity och Googles AI-svar. Vi ser till att er restaurang nämns där också, inte bara i den vanliga listan.</p>
+            </div>
+          </div>
+          <div class="tj-kort__bild tj-kort__bild--mobil">
+            <div class="tj-mobil">
+              <img src="/assets/media/tjanst/sajt-fullmoon-m.webp" alt="Fullmoonwok.se i mobilen" width="540" height="1169" loading="lazy" decoding="async">
+            </div>
+          </div>
         </div>
-        <h3>Mätning mot baslinje</h3>
-        <p>Vi sätter ett nuläge när vi startar och mäter sedan mot det. Trafik och rankning kommer från Google själva — aldrig påhittade tal.</p>
-      </div>
-      <div class="feature-card">
-        <div class="icon-chip">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+      </li>
+      <li class="tj-kort tj-kort--6">
+        <div class="tj-kort__yta">
+          <div class="tj-kort__text">
+            <span class="tj-kort__nr">06</span>
+            <div class="tj-kort__brod">
+              <h3>Månadsrapport</h3>
+              <p>Varje månad får ni en tydlig rapport: vad vi gjort, hur ni rör er på Google och vad nästa steg är. Full insyn hela tiden.</p>
+            </div>
+          </div>
+          <div class="tj-kort__bild tj-kort__bild--mobil">
+            <div class="tj-mobil">
+              <img src="/assets/media/tjanst/sajt-kimli-m.webp" alt="Kimli.se i mobilen" width="540" height="1169" loading="lazy" decoding="async">
+            </div>
+          </div>
         </div>
-        <h3>Månadsrapport</h3>
-        <p>Varje månad får du en tydlig rapport: vad vi gjort, hur du rör dig på Google och vad nästa steg är. Full insyn, hela tiden.</p>
-      </div>
-    </div>
+      </li>
+    </ol>
   </div>
 </section>
 
-<!-- HONEST PROMISE -->
-<section class="section section--soft">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Vårt löfte</span>
-      <h2>Vi lovar arbete och siffror — <span class="accent">inte tomma garantier</span></h2>
-      <p>Ingen seriös byrå kan lova förstaplatsen på Google. Det vi lovar är ärligt arbete varje vecka och riktig data du kan följa. SEO ger effekt över tre till sex månader, och vi visar utvecklingen hela vägen.</p>
-    </div>
+<!-- LÖFTET: det vi kan lova, i siffror från sidan (inga påhittade rankningar) -->
+<section class="tj-bevis" id="lofte" aria-labelledby="bevis-rubrik">
+  <div class="tj-wrap">
+    <header class="tj-huvud tj-huvud--ljus">
+      <h2 id="bevis-rubrik" data-ord>Vi lovar arbete och siffror, <em class="accent">inga tomma garantier.</em></h2>
+      <p>Ingen seriös byrå kan lova förstaplatsen på Google. Det vi lovar är ärligt arbete varje vecka och riktig data ni kan följa.</p>
+    </header>
 
-    <div class="reveal" style="max-width: 960px; margin: 0 auto;">
-      <div class="compare-wrap">
-      <table class="compare-table">
-        <thead>
-          <tr>
-            <th>Funktion</th>
-            <th>Syns Nu Media</th>
-            <th>Vanlig SEO-byrå</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Åtkomst till hemsida & domän</td>
-            <td><span class="compare-check">✓</span> Vi bygger den själva</td>
-            <td><span class="compare-x">✗</span> Måste be om allt</td>
-          </tr>
-          <tr>
-            <td>Tekniska fel rättas</td>
-            <td><span class="compare-check">✓</span> Direkt i koden</td>
-            <td><span class="compare-x">✗</span> Lämnar en lista till dig</td>
-          </tr>
-          <tr>
-            <td>Google-profil & recensioner</td>
-            <td><span class="compare-check">✓</span> Sköts åt dig</td>
-            <td><span class="compare-x">✗</span> Sällan med i tjänsten</td>
-          </tr>
-          <tr>
-            <td>Riktig data från Google</td>
-            <td><span class="compare-check">✓</span> Search Console & profil</td>
-            <td><span class="compare-x">✗</span> Ofta luddiga siffror</td>
-          </tr>
-          <tr>
-            <td>Synlighet i AI-sök</td>
-            <td><span class="compare-check">✓</span> Ingår</td>
-            <td><span class="compare-x">✗</span> Sällan med</td>
-          </tr>
-          <tr>
-            <td>Pris</td>
-            <td><span class="compare-check">✓</span> 1 000 kr/mån</td>
-            <td><span class="compare-x">✗</span> 5 000–15 000 kr/mån</td>
-          </tr>
-        </tbody>
-      </table>
-      </div>
-    </div>
+    <ul class="tj-lista">
+      <li>
+        <div class="tj-rad tj-rad--fakta">
+          <span class="tj-rad__tal"><span data-tal="1000">1 000</span> kr</span>
+          <span class="tj-rad__namn">Fast pris i månaden, allt ingår<small>En vanlig SEO-byrå tar ofta 5 000 till 15 000 kr/mån.</small></span>
+        </div>
+      </li>
+      <li>
+        <div class="tj-rad tj-rad--fakta">
+          <span class="tj-rad__tal tj-rad__tal--ord">Varje vecka</span>
+          <span class="tj-rad__namn">Tekniska fel rättas direkt i koden<small>Vi har redan åtkomst till hemsidan och domänen, så ni får ingen lista att fixa själva.</small></span>
+        </div>
+      </li>
+      <li>
+        <div class="tj-rad tj-rad--fakta">
+          <span class="tj-rad__tal"><span data-tal="3">3</span>–<span data-tal="6">6</span> mån</span>
+          <span class="tj-rad__namn">Så lång tid tar det<small>SEO ger effekt över tre till sex månader, och vi visar utvecklingen hela vägen.</small></span>
+        </div>
+      </li>
+      <li>
+        <div class="tj-rad tj-rad--fakta">
+          <span class="tj-rad__tal tj-rad__tal--ord">Från Google</span>
+          <span class="tj-rad__namn">Siffrorna ni får se<small>Trafik och rankning kommer från Search Console och er företagsprofil, aldrig från påhittade tal.</small></span>
+        </div>
+      </li>
+    </ul>
   </div>
 </section>
 
-<!-- PRICING -->
-<section id="priser" class="section">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Pris</span>
-      <h2>Ett enkelt pris — <span class="accent">allt ingår</span></h2>
-      <p>Tjänsten är ett tillägg till din hemsida hos oss. Du betalar ett fast pris och vi sköter resten.</p>
-    </div>
+<!-- PRIS: samma pris och innehåll som tidigare -->
+<section class="tj-priser" id="priser" aria-labelledby="priser-rubrik">
+  <div class="tj-wrap">
+    <header class="tj-huvud tj-huvud--mitt">
+      <h2 id="priser-rubrik" data-ord>Ett enkelt pris, <em class="accent">allt ingår</em></h2>
+      <p>Tjänsten är ett tillägg till er hemsida hos oss. Ni betalar ett fast pris och vi sköter resten.</p>
+    </header>
 
-    <div class="reveal" style="max-width: 460px; margin: 0 auto;">
-      <div class="pricing-card pricing-card--featured">
-        <div class="pricing-badge">SEO-autopilot</div>
-        <div class="pricing-name">SEO för Restauranger</div>
-        <div class="pricing-price">1 000<span>kr/mån</span></div>
-        <ul class="pricing-features">
+    <div class="tj-paket tj-paket--solo">
+      <article class="tj-pris tj-pris--pro reveal">
+        <p class="tj-pris__etikett">SEO-autopilot</p>
+        <h3 class="tj-pris__namn">SEO för restauranger</h3>
+        <p class="tj-pris__belopp">1 000 <span>kr/mån</span></p>
+        <ul class="tj-pris__lista">
           <li>Teknisk optimering varje vecka</li>
-          <li>Google-profil & recensionssvar</li>
+          <li>Google-profil &amp; recensionssvar</li>
           <li>Nytt innehåll varje månad</li>
           <li>Synlighet i AI-sök</li>
           <li>Mätning mot baslinje</li>
           <li>Månadsrapport med riktiga siffror</li>
         </ul>
-        <a href="kontakt.html" class="btn btn--light" style="width:100%;">Kom igång</a>
-      </div>
+        <a href="kontakt.html" class="tj-pris__knapp">Kom igång</a>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- HOW IT WORKS -->
-<section class="section section--soft">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Så går det till</span>
-      <h2>Igång <span class="accent">utan krångel</span></h2>
-      <p>Eftersom vi redan har koll på din hemsida sätter vi igång snabbt.</p>
+<!-- FRÅGOR: samma frågor och svar som tidigare -->
+<section class="tj-faq" id="fragor" aria-labelledby="faq-rubrik">
+  <div class="tj-wrap tj-faq__grid">
+    <div class="tj-faq__intro">
+      <h2 id="faq-rubrik" data-ord>Bra att <em class="accent">veta</em></h2>
+      <p>Hittar du inte svaret? Ring oss på <a href="tel:+46708425833">070-842 58 33</a> eller mejla <a href="mailto:info@synsnumedia.se">info@synsnumedia.se</a>.</p>
+      <nav class="tj-andra" aria-label="Andra tjänster">
+        <p class="tj-andra__rubrik">Andra tjänster</p>
+        <ul>
+          <li><a href="sociala-medier.html">Sociala medier</a></li>
+          <li><a href="hemsida.html">Webbdesign</a></li>
+          <li><a href="marknadsforing.html">Marknadsföring</a></li>
+          <li><a href="matfotografering.html">Matfotografering</a></li>
+          <li><a href="qopla-erbjudande.html">Qopla-erbjudande</a></li>
+        </ul>
+      </nav>
     </div>
-    <div class="feature-grid reveal-stagger">
-      <div class="feature-card">
-        <div class="icon-chip"><strong style="font-size:1.1rem;">1</strong></div>
-        <h3>Vi sätter nuläget</h3>
-        <p>Vi mäter var du står idag på Google och tar fram de sökord som betyder mest för din restaurang och din stad.</p>
-      </div>
-      <div class="feature-card">
-        <div class="icon-chip"><strong style="font-size:1.1rem;">2</strong></div>
-        <h3>Vi jobbar löpande</h3>
-        <p>Teknik varje vecka, Google-profil dagligen och nytt innehåll varje månad. Allt sköts åt dig i bakgrunden.</p>
-      </div>
-      <div class="feature-card">
-        <div class="icon-chip"><strong style="font-size:1.1rem;">3</strong></div>
-        <h3>Du följer utvecklingen</h3>
-        <p>Varje månad får du en rapport som visar exakt vad som gjorts och hur din synlighet rör sig framåt.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CTA BANNER -->
-<div class="container cta-banner">
-  <div class="cta-banner__inner reveal">
-    <div>
-      <h2>Redo att synas på Google?</h2>
-      <p>Boka ett gratis 30-minutersmöte. Vi tittar på var du står idag och säger konkret vad vi kan göra.</p>
-    </div>
-    <a href="kontakt.html" class="btn btn--light btn--lg">Boka gratis möte
-      <svg class="icon icon--arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-    </a>
-  </div>
-</div>
-
-<!-- FAQ -->
-<section class="section" id="faq">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Vanliga frågor</span>
-      <h2>Bra att <span class="accent">veta</span></h2>
-    </div>
-    <div class="reveal" style="max-width: 760px; margin: 0 auto;">
-      <details class="faq-item">
-        <summary>Kan ni garantera att jag hamnar först på Google?</summary>
-        <p>Nej, och ingen seriös byrå kan det. Vi garanterar arbete varje vecka och riktig data du kan följa. De flesta kunder ser tydlig effekt inom tre till sex månader.</p>
+    <div class="tj-faq__lista">
+      <details class="tj-fraga">
+        <summary>Kan ni garantera att vi hamnar först på Google?</summary>
+        <div class="tj-fraga__svar"><p>Nej, och ingen seriös byrå kan det. Vi garanterar arbete varje vecka och riktig data ni kan följa. De flesta kunder ser tydlig effekt inom tre till sex månader.</p></div>
       </details>
-      <details class="faq-item">
-        <summary>Måste jag ha hemsidan hos er?</summary>
-        <p>Tjänsten fungerar bäst när vi byggt din hemsida, eftersom vi då har full åtkomst och kan rätta saker direkt. Har du hemsidan någon annanstans tittar vi på det från fall till fall.</p>
+      <details class="tj-fraga">
+        <summary>Måste vi ha hemsidan hos er?</summary>
+        <div class="tj-fraga__svar"><p>Tjänsten fungerar bäst när vi byggt er hemsida, eftersom vi då har full åtkomst och kan rätta saker direkt. Har ni hemsidan någon annanstans tittar vi på det från fall till fall.</p></div>
       </details>
-      <details class="faq-item">
-        <summary>Vad behöver jag göra själv?</summary>
-        <p>Nästan ingenting. Vi sköter teknik, Google-profil och innehåll åt dig. Ibland behöver vi en bekräftelse på din Google-profil — annars är det helt avlastat.</p>
+      <details class="tj-fraga">
+        <summary>Vad behöver vi göra själva?</summary>
+        <div class="tj-fraga__svar"><p>Nästan ingenting. Vi sköter teknik, Google-profil och innehåll åt er. Ibland behöver vi en bekräftelse på er Google-profil, annars är det helt avlastat.</p></div>
       </details>
-      <details class="faq-item">
-        <summary>Hur vet jag att det funkar?</summary>
-        <p>Du får en rapport varje månad med siffror direkt från Google Search Console och din företagsprofil. Du ser exakt vad vi gjort och hur din synlighet utvecklas mot startläget.</p>
+      <details class="tj-fraga">
+        <summary>Hur vet vi att det fungerar?</summary>
+        <div class="tj-fraga__svar"><p>Ni får en rapport varje månad med siffror direkt från Google Search Console och er företagsprofil. Ni ser exakt vad vi gjort och hur synligheten utvecklas mot startläget.</p></div>
       </details>
     </div>
   </div>
 </section>
 
-<!-- FLER TJÄNSTER -->
-<section class="section" style="background: var(--bg-soft);">
-  <div class="container">
-    <div class="section-head reveal">
-      <h2>Fler <span class="accent">tjänster</span></h2>
-      <p>Utforska våra andra tjänster för restauranger.</p>
-    </div>
-    <div class="card-grid reveal-stagger">
-      <a href="sociala-medier.html" class="feature-card" style="text-decoration:none;color:inherit;">
-        <div class="icon-chip">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-        </div>
-        <h3>Sociala medier</h3>
-        <p>Innehåll och annonsering på Instagram, TikTok och Facebook</p>
-      </a>
-      <a href="hemsida.html" class="feature-card" style="text-decoration:none;color:inherit;">
-        <div class="icon-chip">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-        </div>
-        <h3>Webbdesign</h3>
-        <p>Skräddarsydda hemsidor optimerade för restauranger</p>
-      </a>
-      <a href="marknadsforing.html" class="feature-card" style="text-decoration:none;color:inherit;">
-        <div class="icon-chip">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><polyline points="7 14 11 10 15 13 21 7"/></svg>
-        </div>
-        <h3>Marknadsföring</h3>
-        <p>Strategisk marknadsföring och prisplaner</p>
-      </a>
-    </div>
-  </div>
-</section>
+</main>
 
 <!-- FOOTER -->
 
@@ -409,5 +465,20 @@
 
 <script src="js/lead.js"></script>
 <script src="js/main.js"></script>
+<script src="js/tjanst.js"></script>
+<script>
+(function(){
+  var MAP={hero:["#hero","header",".hero"],om:["#om","#about",".about"],
+    meny:["#meny","#menu",".menu"],bilder:["#bilder","#galleri","#gallery",".gallery"],
+    kontakt:["#kontakt","#contact","footer"],stil:["body"],ovrigt:["body"]};
+  window.addEventListener("message",function(e){
+    var d=e.data||{}; if(d.type!=="granska-scroll") return;
+    var sels=MAP[d.section]||[]; for(var i=0;i<sels.length;i++){
+      var el=document.querySelector(sels[i]);
+      if(el){el.scrollIntoView({behavior:"smooth",block:"start"}); break;}
+    }
+  },false);
+})();
+</script>
 </body>
 </html>
