@@ -83,3 +83,8 @@ body { background: var(--bg-soft); }
     width: 150px; right: -12%; bottom: -10%;
   }
 }
+
+/* Mobil: footern går kant i kant, utan ram på sidorna och nedtill (Emanuel 29/11 2026) */
+@media (max-width: 768px) {
+  .footer, .sec-footer-big { margin-inline: 0; margin-bottom: 0; border-radius: 0; }
+}
