@@ -290,3 +290,8 @@ body.meny-oppen .seo-popup { display: none !important; }
   .kc-card__media, .kc-card__media img, .kc__pil, .kc__pil svg, .kc-card__alla-pil { transition: none; }
   .kc-card:hover .kc-card__media img, .kc-card:focus-visible .kc-card__media img { transform: none; }
 }
+
+/* ===== NAV-KNAPPEN "Kontakt" (Emanuel 29/11): lime i stället för svart ===== */
+.btn--kontakt { background: var(--lime); color: var(--text); box-shadow: inset 0 0 0 1.5px var(--text); }
+.btn--kontakt:hover { background: var(--text); color: var(--lime); box-shadow: inset 0 0 0 1.5px var(--text); transform: translateY(-1px); }
+.btn--kontakt:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
