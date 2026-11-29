@@ -535,58 +535,19 @@
 
 
 
+
+
 <!-- KONTAKTBAND ovanför sidfoten (Emanuel 29/11 2026), byggt av verktyg/fot_kontakt.py -->
 <section class="fot-kontakt" aria-label="Kontakta oss">
   <picture class="fot-kontakt__bild">
-    <source media="(max-width: 768px)" srcset="/assets/fot-zazha-mobil.webp">
-    <img src="/assets/fot-zazha-stor.webp" srcset="/assets/fot-zazha-liten.webp 1200w, /assets/fot-zazha-stor.webp 2400w" sizes="100vw" alt="Gäster på ZAZHA i Stockholm, en av våra kunder" loading="lazy" decoding="async" width="2400" height="1200">
+    <source media="(max-width: 768px)" srcset="/assets/fot-zazha2-mobil.webp">
+    <img src="/assets/fot-zazha2-stor.webp" srcset="/assets/fot-zazha2-liten.webp 1200w, /assets/fot-zazha2-stor.webp 2400w" sizes="100vw" alt="Matsalen på ZAZHA i Stockholm, en av våra kunder" loading="lazy" decoding="async" width="2400" height="1350">
   </picture>
   <div class="fot-kontakt__inner">
-    <div class="fot-kontakt__text">
+    <img class="fot-kontakt__symbol" src="/assets/brand/hash-white.svg" alt="" width="48" height="48" aria-hidden="true">
+    <div class="fot-kontakt__rad">
       <h2>Vill du ha liknande resultat?</h2>
-      <p>Berätta om din restaurang så återkommer vi inom ett dygn med ett förslag.</p>
-    </div>
-    <div class="contact-form-box fot-kontakt__kort">
-      <h3>Skicka ett meddelande</h3>
-      <form class="contact-form" method="POST">
-        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="fot-kontakt__fälla">
-        <div class="form-row">
-          <div class="form-group">
-            <label class="form-label">Namn</label>
-            <input type="text" name="namn" class="form-input" placeholder="Ditt namn" autocomplete="name" required>
-          </div>
-          <div class="form-group">
-            <label class="form-label">Restaurangnamn</label>
-            <input type="text" name="restaurang" class="form-input" placeholder="Din restaurang" autocomplete="organization" required>
-          </div>
-        </div>
-        <div class="form-group">
-          <label class="form-label">E-post</label>
-          <input type="email" name="email" class="form-input" placeholder="din@email.se" autocomplete="email" required>
-        </div>
-        <div class="form-group">
-          <label class="form-label">Telefon</label>
-          <input type="tel" name="telefon" class="form-input" placeholder="070 000 00 00" autocomplete="tel">
-        </div>
-        <div class="form-group">
-          <label class="form-label">Vad kan vi hjälpa dig med?</label>
-          <select name="tjanst" class="form-input">
-            <option value="">Välj tjänst...</option>
-              <option>Sociala Medier (Instagram, TikTok, Facebook)</option>
-              <option>Webbdesign &amp; SEO</option>
-              <option>Menyfotografering</option>
-              <option>Betald annonsering</option>
-              <option>Flera tjänster / Helhetspaket</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label class="form-label">Berätta om din restaurang</label>
-          <textarea name="meddelande" class="form-input" rows="3" placeholder="Restaurangtyp, stad, nuvarande utmaningar och vad du vill uppnå..."></textarea>
-        </div>
-        <button type="submit" class="btn btn--blue btn--lg" style="width:100%;">Skicka meddelande
-          <svg class="icon icon--arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </button>
-      </form>
+      <a href="kontakt.html" class="fot-kontakt__knapp">Kontakta oss</a>
     </div>
   </div>
 </section>

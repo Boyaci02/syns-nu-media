@@ -146,39 +146,51 @@ body.meny-oppen .seo-popup { display: none !important; }
   .footer-ljus__botten { margin-top: 48px; }
 }
 
-/* Kontaktbandet ovanför sidfoten (Emanuel 29/11 2026): helbild från ZAZHA kant i kant, rubrik till vänster och ett
-   formulär i sajtens eget formspråk till höger (pillerval som knapparna, understrukna fält som sidfotens länkar,
-   svart pillerknapp med pil). Kortet går ner över sidfotens kant så att bild, formulär och sidfot blir en sektion. */
-.fot-kontakt { position: relative; color: #fff; padding: clamp(120px, 12vw, 200px) 0 calc(clamp(48px, 5vw, 72px) + 64px); }
+/* Kontaktbandet ovanför sidfoten (Emanuel 29/11 2026, layout som Vekst): helbild från ZAZHA kant i kant, vår
+   symbol uppe till vänster, stor vit rubrik till vänster och en bred limegrön pillerknapp till höger på samma rad.
+   Bandet och sidfoten fyller tillsammans hela skärmhöjden på dator (main.js sätter --fot-h). */
+.fot-kontakt { position: relative; color: #fff; display: flex;
+  min-height: max(400px, calc(100svh - var(--fot-h, 560px) + 64px)); padding: 40px 0 calc(64px + 64px); box-sizing: border-box; }
 .fot-kontakt__bild { overflow: hidden; }
 .fot-kontakt__bild, .fot-kontakt__bild img { position: absolute; inset: 0; width: 100%; height: 100%; }
-.fot-kontakt__bild img { object-fit: cover; object-position: 50% 40%; }
+.fot-kontakt__bild img { object-fit: cover; object-position: 50% 45%; }
 .fot-kontakt::after { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
-  background: linear-gradient(90deg, rgba(10,10,12,0.72) 0%, rgba(10,10,12,0.42) 50%, rgba(10,10,12,0.12) 100%); }
-.fot-kontakt__inner { position: relative; z-index: 3; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter);
-  display: grid; grid-template-columns: 1fr minmax(340px, 460px); gap: clamp(32px, 6vw, 96px); align-items: start; }
-.fot-kontakt__text { padding-top: 12px; }
-.fot-kontakt__text h2 { color: #fff; font-size: clamp(2.25rem, 4.6vw, 4rem); line-height: 1.02; letter-spacing: -0.035em; font-weight: 500; max-width: 14ch; margin: 0 0 20px; }
-.fot-kontakt__text p { color: rgba(255,255,255,0.84); font-size: 1.0625rem; line-height: 1.6; max-width: 40ch; margin: 0; }
-.fot-kontakt__kort { position: relative; color: var(--text); margin-bottom: -220px; box-shadow: 0 30px 80px rgba(0,0,0,0.22); }
-.fot-kontakt__kort .fot-kontakt__under { color: var(--text-3); font-size: 0.9375rem; margin: -0.75rem 0 1.5rem; }
-.fot-kontakt__kort .fot-kontakt__liten { font-size: 0.75rem; color: var(--text-3); text-align: center; margin-top: 0.75rem; }
-.fot-kontakt__fälla { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
-/* formuläret går ner över sidfoten; sidfoten får luft upptill så att inget hamnar under kortet */
-.fot-kontakt + .sec-footer-big.footer-ljus { padding-top: clamp(64px, 7vw, 104px); }
-.fot-kontakt + .footer-ljus .footer-ljus__grid { margin-top: clamp(110px, 10vw, 150px); }
-@media (max-width: 1024px) {
-  .footer-ljus__grid { grid-template-columns: repeat(2, 1fr); gap: 36px 24px; }
-  .fot-kontakt__inner { grid-template-columns: 1fr; gap: 32px; }
-  .fot-kontakt__kort { max-width: 560px; margin-bottom: -120px; }
-  .fot-kontakt + .footer-ljus .footer-ljus__grid { margin-top: 56px; }
-  .fot-kontakt + .sec-footer-big.footer-ljus { padding-top: 160px; }
-}
+  background: linear-gradient(180deg, rgba(10,10,12,0.15) 0%, rgba(10,10,12,0.25) 55%, rgba(10,10,12,0.45) 100%); }
+.fot-kontakt__inner { position: relative; z-index: 3; width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter);
+  box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 48px; }
+.fot-kontakt__symbol { width: 44px; height: 44px; opacity: 0.95; }
+.fot-kontakt__rad { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
+.fot-kontakt__rad h2 { color: #fff; font-size: clamp(2.75rem, 5.6vw, 5.25rem); line-height: 1.0; letter-spacing: -0.035em; font-weight: 400; margin: 0;
+  max-width: 16ch; text-shadow: 0 2px 30px rgba(0,0,0,0.25); hyphens: none; -webkit-hyphens: none; overflow-wrap: normal; }
+.fot-kontakt__knapp { flex: none; display: inline-flex; align-items: center; justify-content: center; min-width: clamp(200px, 20vw, 290px);
+  padding: 22px 36px; border-radius: 999px; background: var(--lime); color: var(--text); font-size: 1.0625rem; font-weight: 500; text-decoration: none;
+  transition: transform 200ms ease, background 200ms ease; }
+.fot-kontakt__knapp:hover { transform: translateY(-2px); background: #EEF4B4; }
 @media (max-width: 768px) {
-  .fot-kontakt { padding: 64px 0 calc(24px + 32px); }
-  .fot-kontakt::after { background: linear-gradient(180deg, rgba(10,10,12,0.55) 0%, rgba(10,10,12,0.78) 100%); }
-  .fot-kontakt__inner { padding-inline: 16px; gap: 24px; }
-  .fot-kontakt__kort { margin-bottom: -96px; }
-  .fot-kontakt + .sec-footer-big.footer-ljus { padding-top: 132px; }
-  .fot-kontakt + .footer-ljus .footer-ljus__grid { margin-top: 44px; }
+  .fot-kontakt { min-height: 420px; padding: 32px 0 calc(48px + 32px); }
+  .fot-kontakt::after { background: linear-gradient(180deg, rgba(10,10,12,0.2) 0%, rgba(10,10,12,0.6) 100%); }
+  .fot-kontakt__inner { padding-inline: 16px; }
+  .fot-kontakt__symbol { width: 36px; height: 36px; }
+  .fot-kontakt__rad { flex-direction: column; align-items: flex-start; gap: 24px; }
+  .fot-kontakt__knapp { width: 100%; box-sizing: border-box; padding: 18px 24px; }
+}
+/* sidfoten är kompaktare under bandet så att de tillsammans ryms på en skärm */
+.fot-kontakt + .sec-footer-big.footer-ljus { padding: 64px 0 28px !important; }
+.fot-kontakt + .footer-ljus .footer-ljus__grid { margin-top: 44px; }
+.fot-kontakt + .footer-ljus .footer-ljus__grid ul { gap: 10px; }
+.fot-kontakt + .footer-ljus .footer-ljus__luft { margin-top: 14px; }
+.fot-kontakt + .footer-ljus .footer-ljus__botten { margin-top: 44px; }
+.fot-kontakt__bild { overflow: hidden; }
+.fot-kontakt__bild, .fot-kontakt__bild img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.fot-kontakt__bild img { object-fit: cover; object-position: 50% 45%; }
+.fot-kontakt::after { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background: linear-gradient(90deg, rgba(10,10,12,0.78) 0%, rgba(10,10,12,0.5) 45%, rgba(10,10,12,0.15) 100%); }
+.fot-kontakt__inner { position: relative; z-index: 3; width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); box-sizing: border-box; }
+.fot-kontakt__text h2 { color: #fff; font-size: clamp(2.5rem, 4.6vw, 4.25rem); line-height: 1.0; letter-spacing: -0.035em; font-weight: 500; max-width: 16ch; margin: 0 0 20px; }
+.fot-kontakt__text p { color: rgba(255,255,255,0.84); font-size: 1.125rem; line-height: 1.6; max-width: 42ch; margin: 0 0 28px; }
+@media (max-width: 768px) {
+  .fot-kontakt { min-height: 0; padding: 88px 0 calc(56px + 32px); }
+  .fot-kontakt::after { background: linear-gradient(180deg, rgba(10,10,12,0.35) 0%, rgba(10,10,12,0.75) 100%); }
+  .fot-kontakt__inner { padding-inline: 16px; }
+  .fot-kontakt__text p { font-size: 1rem; margin-bottom: 24px; }
 }

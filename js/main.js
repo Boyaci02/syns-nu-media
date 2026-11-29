@@ -83,6 +83,14 @@
     var t; window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(anpassa, 150); });
   })();
 
+  /* Kontaktbandet + sidfoten ska fylla skärmhöjden på dator: sidfotens höjd som CSS-variabel */
+  (function () {
+    var fot = document.querySelector('footer.footer-ljus');
+    if (!fot || !document.querySelector('.fot-kontakt')) return;
+    function satt() { document.documentElement.style.setProperty('--fot-h', fot.offsetHeight + 'px'); }
+    satt(); window.addEventListener('resize', satt); window.addEventListener('load', satt);
+  })();
+
   /* ──────────────────────────────────────────────
      3. HAMBURGER / MOBILE MENU
   ────────────────────────────────────────────── */
