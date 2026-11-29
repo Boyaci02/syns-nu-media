@@ -22,9 +22,18 @@ SIDOR = {
 for f in glob.glob('case-*.html'):
     SIDOR[f] = ('Vill du ha liknande resultat?', 'Berätta om din restaurang så återkommer vi inom ett dygn med ett förslag.', '')
 
+VAL = ['Sociala medier', 'Hemsida', 'SEO', 'Matfoto', 'Annat']
+TILL_VAL = {'Sociala medier': 'Sociala medier', 'Webbdesign': 'Hemsida', 'SEO': 'SEO', 'Matfotografering': 'Matfoto'}
+PIL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>'
+
 def band(rubrik, text, tjanst):
     e = html.escape
-    dold = f'\n          <input type="hidden" name="tjanst" value="{e(tjanst)}">' if tjanst else ''
+    vald = TILL_VAL.get(tjanst, '')
+    # Qopla, franchise och marknadsföring har inget eget val: följer med som paket så att KK ser varifrån leaden kom
+    dold = f'\n      <input type="hidden" name="paket" value="{e(tjanst)}">' if tjanst and not vald else ''
+    val = '\n'.join(
+        f'        <label class="fot-kontakt__chip"><input type="radio" name="tjanst" value="{e(v)}"{" checked" if v == vald else ""}><span>{e(v)}</span></label>'
+        for v in VAL)
     return f'''<!-- KONTAKTBAND ovanför sidfoten (Emanuel 29/11 2026), byggt av verktyg/fot_kontakt.py -->
 <section class="fot-kontakt" aria-label="Kontakta oss">
   <picture class="fot-kontakt__bild">
@@ -36,14 +45,24 @@ def band(rubrik, text, tjanst):
       <h2>{e(rubrik)}</h2>
       <p>{e(text)}</p>
     </div>
-    <form class="lead-form fot-kontakt__form" method="POST" novalidate>{dold}
+    <form class="lead-form fot-kontakt__form" method="POST">{dold}
       <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="fot-kontakt__fälla">
-      <label><span>Namn</span><input type="text" name="namn" autocomplete="name" required></label>
-      <label><span>Restaurang</span><input type="text" name="restaurang" autocomplete="organization" required></label>
-      <label><span>E-post</span><input type="email" name="email" autocomplete="email" required></label>
-      <label><span>Telefon</span><input type="tel" name="telefon" autocomplete="tel"></label>
-      <label class="fot-kontakt__hel"><span>Vad vill du ha hjälp med?</span><textarea name="meddelande" rows="3"></textarea></label>
-      <button type="submit" class="fot-kontakt__knapp">Skicka</button>
+      <fieldset class="fot-kontakt__val">
+        <legend>Vad vill du ha hjälp med?</legend>
+{val}
+      </fieldset>
+      <div class="fot-kontakt__rad">
+        <label><span>Namn</span><input type="text" name="namn" autocomplete="name" required></label>
+        <label><span>Restaurang</span><input type="text" name="restaurang" autocomplete="organization" required></label>
+      </div>
+      <div class="fot-kontakt__rad">
+        <label><span>E-post</span><input type="email" name="email" autocomplete="email" required></label>
+        <label><span>Telefon</span><input type="tel" name="telefon" autocomplete="tel"></label>
+      </div>
+      <div class="fot-kontakt__skicka">
+        <button type="submit" class="pill-btn pill-btn--dark fot-kontakt__knapp">Skicka <span class="pill-btn__arrow">{PIL}</span></button>
+        <span>Vi svarar inom ett dygn.</span>
+      </div>
     </form>
   </div>
 </section>

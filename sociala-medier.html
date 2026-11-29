@@ -436,6 +436,7 @@
 
 <!-- FOOTER -->
 
+
 <!-- KONTAKTBAND ovanför sidfoten (Emanuel 29/11 2026), byggt av verktyg/fot_kontakt.py -->
 <section class="fot-kontakt" aria-label="Kontakta oss">
   <picture class="fot-kontakt__bild">
@@ -447,15 +448,28 @@
       <h2>Vill du ha fler gäster via sociala medier?</h2>
       <p>Berätta om din restaurang så återkommer vi inom ett dygn med ett förslag på innehåll och upplägg.</p>
     </div>
-    <form class="lead-form fot-kontakt__form" method="POST" novalidate>
-          <input type="hidden" name="tjanst" value="Sociala medier">
+    <form class="lead-form fot-kontakt__form" method="POST">
       <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="fot-kontakt__fälla">
-      <label><span>Namn</span><input type="text" name="namn" autocomplete="name" required></label>
-      <label><span>Restaurang</span><input type="text" name="restaurang" autocomplete="organization" required></label>
-      <label><span>E-post</span><input type="email" name="email" autocomplete="email" required></label>
-      <label><span>Telefon</span><input type="tel" name="telefon" autocomplete="tel"></label>
-      <label class="fot-kontakt__hel"><span>Vad vill du ha hjälp med?</span><textarea name="meddelande" rows="3"></textarea></label>
-      <button type="submit" class="fot-kontakt__knapp">Skicka</button>
+      <fieldset class="fot-kontakt__val">
+        <legend>Vad vill du ha hjälp med?</legend>
+        <label class="fot-kontakt__chip"><input type="radio" name="tjanst" value="Sociala medier" checked><span>Sociala medier</span></label>
+        <label class="fot-kontakt__chip"><input type="radio" name="tjanst" value="Hemsida"><span>Hemsida</span></label>
+        <label class="fot-kontakt__chip"><input type="radio" name="tjanst" value="SEO"><span>SEO</span></label>
+        <label class="fot-kontakt__chip"><input type="radio" name="tjanst" value="Matfoto"><span>Matfoto</span></label>
+        <label class="fot-kontakt__chip"><input type="radio" name="tjanst" value="Annat"><span>Annat</span></label>
+      </fieldset>
+      <div class="fot-kontakt__rad">
+        <label><span>Namn</span><input type="text" name="namn" autocomplete="name" required></label>
+        <label><span>Restaurang</span><input type="text" name="restaurang" autocomplete="organization" required></label>
+      </div>
+      <div class="fot-kontakt__rad">
+        <label><span>E-post</span><input type="email" name="email" autocomplete="email" required></label>
+        <label><span>Telefon</span><input type="tel" name="telefon" autocomplete="tel"></label>
+      </div>
+      <div class="fot-kontakt__skicka">
+        <button type="submit" class="pill-btn pill-btn--dark fot-kontakt__knapp">Skicka <span class="pill-btn__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></button>
+        <span>Vi svarar inom ett dygn.</span>
+      </div>
     </form>
   </div>
 </section>
