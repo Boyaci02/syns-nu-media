@@ -213,7 +213,9 @@
     });
   }, { threshold: 0.5 });
 
-  document.querySelectorAll('[data-count]').forEach(function (el) {
+  // Ringarna på case-sidorna och startsidan har en egen räknare (divisor/decimaler/komma);
+  // utan undantaget skrev den här över dem, t.ex. "9656K" i stället för "9,66K" (29/11 2026).
+  document.querySelectorAll('[data-count]:not(.stat-card__ring-val)').forEach(function (el) {
     counterObs.observe(el);
   });
 
