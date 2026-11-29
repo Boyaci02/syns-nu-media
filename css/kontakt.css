@@ -219,3 +219,5 @@
 #nav .nav__links > a, #nav .nav__dropdown-toggle, #nav .nav__login { color: #fff; }
 #nav .nav__logo img { content: url(/assets/brand/ordbild-negativ.svg); }
 #hamburger span { background: #fff; }
+body.meny-oppen #nav .nav__logo img { content: url(/assets/brand/ordbild.svg); }
+body.meny-oppen #hamburger span { background: var(--text); }
