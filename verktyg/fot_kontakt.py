@@ -22,18 +22,18 @@ SIDOR = {
 for f in glob.glob('case-*.html'):
     SIDOR[f] = ('Vill du ha liknande resultat?', 'Berätta om din restaurang så återkommer vi inom ett dygn med ett förslag.', '')
 
-VAL = ['Sociala medier', 'Hemsida', 'SEO', 'Matfoto', 'Annat']
-TILL_VAL = {'Sociala medier': 'Sociala medier', 'Webbdesign': 'Hemsida', 'SEO': 'SEO', 'Matfotografering': 'Matfoto'}
-PIL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>'
+# Samma formulär som på Kontakt-sidan (Emanuel 29/11: alla formulär på sajten ska se likadana ut),
+# med tjänsten förvald per sida.
+VAL = ['Sociala Medier (Instagram, TikTok, Facebook)', 'Webbdesign & SEO', 'Menyfotografering', 'Betald annonsering', 'Flera tjänster / Helhetspaket']
+TILL_VAL = {'Sociala medier': VAL[0], 'Webbdesign': VAL[1], 'SEO': VAL[1], 'Matfotografering': VAL[2], 'Marknadsföring': VAL[3]}
+PIL = '<svg class="icon icon--arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>'
 
 def band(rubrik, text, tjanst):
     e = html.escape
     vald = TILL_VAL.get(tjanst, '')
-    # Qopla, franchise och marknadsföring har inget eget val: följer med som paket så att KK ser varifrån leaden kom
-    dold = f'\n      <input type="hidden" name="paket" value="{e(tjanst)}">' if tjanst and not vald else ''
-    val = '\n'.join(
-        f'        <label class="fot-kontakt__chip"><input type="radio" name="tjanst" value="{e(v)}"{" checked" if v == vald else ""}><span>{e(v)}</span></label>'
-        for v in VAL)
+    # Qopla och franchise har inget eget val: följer med som paket så att KK ser varifrån leaden kom
+    dold = f'\n          <input type="hidden" name="paket" value="{e(tjanst)}">' if tjanst and not vald else ''
+    val = '\n'.join(f'              <option{" selected" if v == vald else ""}>{e(v)}</option>' for v in VAL)
     return f'''<!-- KONTAKTBAND ovanför sidfoten (Emanuel 29/11 2026), byggt av verktyg/fot_kontakt.py -->
 <section class="fot-kontakt" aria-label="Kontakta oss">
   <picture class="fot-kontakt__bild">
@@ -45,25 +45,44 @@ def band(rubrik, text, tjanst):
       <h2>{e(rubrik)}</h2>
       <p>{e(text)}</p>
     </div>
-    <form class="lead-form fot-kontakt__form" method="POST">{dold}
-      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="fot-kontakt__fälla">
-      <fieldset class="fot-kontakt__val">
-        <legend>Vad vill du ha hjälp med?</legend>
+    <div class="contact-form-box fot-kontakt__kort">
+      <h3>Skicka ett meddelande</h3>
+      <form class="contact-form" method="POST">{dold}
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="fot-kontakt__fälla">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Namn</label>
+            <input type="text" name="namn" class="form-input" placeholder="Ditt namn" autocomplete="name" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Restaurangnamn</label>
+            <input type="text" name="restaurang" class="form-input" placeholder="Din restaurang" autocomplete="organization" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">E-post</label>
+          <input type="email" name="email" class="form-input" placeholder="din@email.se" autocomplete="email" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Telefon</label>
+          <input type="tel" name="telefon" class="form-input" placeholder="070 000 00 00" autocomplete="tel">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Vad kan vi hjälpa dig med?</label>
+          <select name="tjanst" class="form-input">
+            <option value="">Välj tjänst...</option>
 {val}
-      </fieldset>
-      <div class="fot-kontakt__rad">
-        <label><span>Namn</span><input type="text" name="namn" autocomplete="name" required></label>
-        <label><span>Restaurang</span><input type="text" name="restaurang" autocomplete="organization" required></label>
-      </div>
-      <div class="fot-kontakt__rad">
-        <label><span>E-post</span><input type="email" name="email" autocomplete="email" required></label>
-        <label><span>Telefon</span><input type="tel" name="telefon" autocomplete="tel"></label>
-      </div>
-      <div class="fot-kontakt__skicka">
-        <button type="submit" class="pill-btn pill-btn--dark fot-kontakt__knapp">Skicka <span class="pill-btn__arrow">{PIL}</span></button>
-        <span>Vi svarar inom ett dygn.</span>
-      </div>
-    </form>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Berätta om din restaurang</label>
+          <textarea name="meddelande" class="form-input" rows="3" placeholder="Restaurangtyp, stad, nuvarande utmaningar och vad du vill uppnå..."></textarea>
+        </div>
+        <button type="submit" class="btn btn--blue btn--lg" style="width:100%;">Skicka meddelande
+          {PIL}
+        </button>
+      </form>
+    </div>
   </div>
 </section>
 '''

@@ -335,6 +335,8 @@
 
 <!-- FOOTER -->
 
+
+
 <!-- KONTAKTBAND ovanför sidfoten (Emanuel 29/11 2026), byggt av verktyg/fot_kontakt.py -->
 <section class="fot-kontakt" aria-label="Kontakta oss">
   <picture class="fot-kontakt__bild">
@@ -346,30 +348,48 @@
       <h2>Vill du växa med rätt marknadsföring?</h2>
       <p>Berätta om din restaurang så återkommer vi inom ett dygn med ett förslag.</p>
     </div>
-    <form class="lead-form fot-kontakt__form" method="POST">
-      <input type="hidden" name="paket" value="Marknadsföring">
-      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="fot-kontakt__fälla">
-      <fieldset class="fot-kontakt__val">
-        <legend>Vad vill du ha hjälp med?</legend>
-        <label class="fot-kontakt__chip"><input type="radio" name="tjanst" value="Sociala medier"><span>Sociala medier</span></label>
-        <label class="fot-kontakt__chip"><input type="radio" name="tjanst" value="Hemsida"><span>Hemsida</span></label>
-        <label class="fot-kontakt__chip"><input type="radio" name="tjanst" value="SEO"><span>SEO</span></label>
-        <label class="fot-kontakt__chip"><input type="radio" name="tjanst" value="Matfoto"><span>Matfoto</span></label>
-        <label class="fot-kontakt__chip"><input type="radio" name="tjanst" value="Annat"><span>Annat</span></label>
-      </fieldset>
-      <div class="fot-kontakt__rad">
-        <label><span>Namn</span><input type="text" name="namn" autocomplete="name" required></label>
-        <label><span>Restaurang</span><input type="text" name="restaurang" autocomplete="organization" required></label>
-      </div>
-      <div class="fot-kontakt__rad">
-        <label><span>E-post</span><input type="email" name="email" autocomplete="email" required></label>
-        <label><span>Telefon</span><input type="tel" name="telefon" autocomplete="tel"></label>
-      </div>
-      <div class="fot-kontakt__skicka">
-        <button type="submit" class="pill-btn pill-btn--dark fot-kontakt__knapp">Skicka <span class="pill-btn__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></button>
-        <span>Vi svarar inom ett dygn.</span>
-      </div>
-    </form>
+    <div class="contact-form-box fot-kontakt__kort">
+      <h3>Skicka ett meddelande</h3>
+      <form class="contact-form" method="POST">
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="fot-kontakt__fälla">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Namn</label>
+            <input type="text" name="namn" class="form-input" placeholder="Ditt namn" autocomplete="name" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Restaurangnamn</label>
+            <input type="text" name="restaurang" class="form-input" placeholder="Din restaurang" autocomplete="organization" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">E-post</label>
+          <input type="email" name="email" class="form-input" placeholder="din@email.se" autocomplete="email" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Telefon</label>
+          <input type="tel" name="telefon" class="form-input" placeholder="070 000 00 00" autocomplete="tel">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Vad kan vi hjälpa dig med?</label>
+          <select name="tjanst" class="form-input">
+            <option value="">Välj tjänst...</option>
+              <option>Sociala Medier (Instagram, TikTok, Facebook)</option>
+              <option>Webbdesign &amp; SEO</option>
+              <option>Menyfotografering</option>
+              <option selected>Betald annonsering</option>
+              <option>Flera tjänster / Helhetspaket</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Berätta om din restaurang</label>
+          <textarea name="meddelande" class="form-input" rows="3" placeholder="Restaurangtyp, stad, nuvarande utmaningar och vad du vill uppnå..."></textarea>
+        </div>
+        <button type="submit" class="btn btn--blue btn--lg" style="width:100%;">Skicka meddelande
+          <svg class="icon icon--arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+      </form>
+    </div>
   </div>
 </section>
 
