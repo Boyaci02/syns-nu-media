@@ -349,3 +349,6 @@ body.sid-pastell { --sid-pastell: #F1E5D3; /* --sand ljusad med vitt */ backgrou
 @media (prefers-reduced-motion: reduce) {
   .sid-om-lank, .sid-om-lank span, .sid-om-skicka, .sid-om-skicka svg, .sid-om-flikar .city-btn { transition: none !important; }
 }
+/* Om oss i ljus lime, Jobb i ljus rosa (Emanuel 29/11) */
+body.sid-pastell--lime { --sid-pastell: #F2F6D2; }
+body.sid-pastell--rosa { --sid-pastell: #F8E4EF; }

@@ -331,3 +331,6 @@ body.meny-oppen #nav .nav__inner { background: transparent !important; box-shado
 /* Startsidans hero är lime: där blir Kontakt-knappen svart så den syns utan kant */
 body.hero-on-light #nav .btn--kontakt { background: var(--text); color: var(--lime); }
 body.hero-on-light #nav .btn--kontakt:hover { background: #27272A; }
+/* På lime-sidor blir Kontakt-knappen svart, annars försvinner den mot heron */
+body:has(.tj-hero--lime) #nav .btn--kontakt, body.sid-pastell--lime #nav .btn--kontakt { background: var(--text); color: var(--lime); }
+body:has(.tj-hero--lime) #nav .btn--kontakt:hover, body.sid-pastell--lime #nav .btn--kontakt:hover { background: #27272A; }

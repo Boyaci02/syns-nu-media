@@ -530,3 +530,13 @@
 @media (max-width: 900px) {
   .tj-bilder--meny.tj-bilder--vit, .tj-bilder--meny.tj-bilder--svart { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Heron byter färg per sida så undersidorna inte bara är sandfärgade (Emanuel 29/11).
+   Färgerna är brandpastellerna: lime, lavendel/rosa och persika. */
+.tj-hero--lime { background: var(--lime); }
+.tj-hero--lavendel { background: var(--lavendel); }
+.tj-hero--rosa { background: #F6DDEB; }
+.tj-hero--persika { background: var(--persika-ljus); }
+.tj-hero--lime .tj-hero__bg, .tj-hero--lavendel .tj-hero__bg, .tj-hero--rosa .tj-hero__bg, .tj-hero--persika .tj-hero__bg {
+  background: radial-gradient(60% 70% at 78% 40%, rgba(255,255,255,0.4) 0%, rgba(255,255,255,0) 70%);
+}
