@@ -352,3 +352,39 @@ body.sid-pastell { --sid-pastell: #F1E5D3; /* --sand ljusad med vitt */ backgrou
 /* Om oss i ljus lime, Jobb i ljus rosa (Emanuel 29/11) */
 body.sid-pastell--lime { --sid-pastell: #F2F6D2; }
 body.sid-pastell--rosa { --sid-pastell: #F8E4EF; }
+
+/* ============================================================
+   KUNDCASE i Vekst-stil (Emanuel 29/11 2026, förlaga vekst.se/case)
+   Ljus lavendel hela vägen, två kolumner med liggande bild, namn,
+   rubriksiffran och en understruken länk. Inga kort eller sifferrutor.
+   ============================================================ */
+body.sid-pastell--lavendel { --sid-pastell: #FFFFFF; }
+.sid-kc-sek { padding-bottom: var(--sid-om-sek); }
+.sid-kc-rutnat { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(56px, 5.6vw, 80px) clamp(32px, 4.4vw, 64px); }
+.sid-kc-kort { display: block; color: var(--text); text-decoration: none; }
+.sid-kc-kort:focus-visible { outline: none; }
+.sid-kc-kort:focus-visible .sid-kc-bild { outline: 2px solid var(--text); outline-offset: 4px; }
+.sid-kc-bild { display: block; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 28px; background: rgba(15,15,16,0.06); transform: translateZ(0);
+  transition: border-radius 300ms var(--ease-out); }
+.sid-kc-bild img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; transition: transform 300ms var(--ease-out); }
+.sid-kc-namn { font-size: clamp(1.25rem, 1.6vw, 1.375rem); font-weight: 400; letter-spacing: -0.01em; line-height: 1.3; margin: 20px 0 0; }
+.sid-kc .sid-kc-siffra { font-size: 0.875rem; line-height: 1.5; color: var(--sid-om-dampad); margin: 4px 0 0; }
+.sid-kc-las { display: inline-block; margin-top: 10px; padding: 6px 0; font-size: 0.9375rem; line-height: 1.4; color: var(--text);
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; transition: text-decoration-thickness 200ms ease; }
+.sid-kc-las span { display: inline-block; margin-left: 2px; transition: transform 200ms var(--ease-out); }
+@media (hover: hover) {
+  .sid-kc-kort:hover .sid-kc-bild { border-radius: 40px; }
+  .sid-kc-kort:hover .sid-kc-bild img { transform: scale(1.03); }
+  .sid-kc-kort:hover .sid-kc-las { text-decoration-thickness: 2px; }
+  .sid-kc-kort:hover .sid-kc-las span { transform: translateX(4px); }
+}
+@media (max-width: 768px) {
+  .sid-kc-rutnat { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+  .sid-kc-bild { border-radius: 20px; }
+  .sid-kc-namn { margin-top: 16px; }
+  .sid-kc .sid-om-pastaende { font-size: 1.375rem; line-height: 1.32; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sid-kc-bild, .sid-kc-bild img, .sid-kc-las, .sid-kc-las span { transition: none !important; }
+  .sid-kc-kort:hover .sid-kc-bild img { transform: none; }
+}

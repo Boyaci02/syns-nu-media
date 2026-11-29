@@ -5,291 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kundcase | Syns Nu Media</title>
   <meta name="description" content="Se hur Syns Nu Media hjälpt svenska restauranger att växa online — riktiga resultat från riktiga kunder.">
+  <link rel="canonical" href="https://www.synsnumedia.se/kundcase">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Syns Nu Media">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="Kundcase | Syns Nu Media">
+  <meta property="og:description" content="Se hur Syns Nu Media hjälpt svenska restauranger att växa online, med riktiga resultat från riktiga kunder.">
+  <meta property="og:url" content="https://www.synsnumedia.se/kundcase">
+  <meta property="og:image" content="https://www.synsnumedia.se/assets/media/kc-fluffy-house.webp">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/global.css">
   <link rel="stylesheet" href="css/pages.css">
   <link rel="stylesheet" href="css/v3.css">
+  <link rel="stylesheet" href="css/tjanst.css">
+  <link rel="stylesheet" href="css/sidor.css">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-
-  <style>
-    /* ════════════════════════════════════════════════════════════════
-       Kundcase listing — editorial design system (matches homepage)
-       ════════════════════════════════════════════════════════════════ */
-    :root {
-      --edit-lavender: var(--lavendel);
-      --edit-peach: var(--persika);
-      --edit-olive: var(--lime);
-      --edit-teal: var(--mynta);
-    }
-
-    /* fx-up reveal */
-    .fx-up { opacity: 0; transform: translateY(28px); transition: opacity 800ms var(--ease-out), transform 800ms var(--ease-out); }
-    .fx-up.visible { opacity: 1; transform: translateY(0); }
-
-    /* ── Editorial page hero ─────────────── */
-    .cases-hero {
-      background: #F3F1EC;
-      padding: clamp(120px, 14vw, 180px) 0 clamp(60px, 7vw, 90px);
-      border-bottom: 1px solid rgba(0,0,0,0.04);
-    }
-    .cases-hero__inner {
-      max-width: var(--container-wide);
-      margin-inline: auto;
-      padding-inline: var(--gutter);
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: clamp(2rem, 5vw, 5rem);
-      align-items: end;
-    }
-    .cases-hero__eyebrow {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      font-size: 0.6875rem;
-      font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: 0.18em;
-      color: var(--text-3);
-      margin-bottom: 1.25rem;
-    }
-    .cases-hero h1 {
-      font-size: clamp(2.5rem, 6vw, 5rem);
-      font-weight: 600;
-      letter-spacing: -0.045em;
-      line-height: 1;
-      margin: 0;
-    }
-    .cases-hero h1 em {
-      font-family: 'Instrument Serif', Georgia, serif;
-      font-style: italic;
-      font-weight: 400;
-      letter-spacing: -0.02em;
-    }
-    .cases-hero__lead {
-      font-size: clamp(1rem, 1.4vw, 1.125rem);
-      color: var(--text-2);
-      max-width: 480px;
-      line-height: 1.55;
-      margin: 0;
-    }
-    @media (max-width: 768px) {
-      .cases-hero__inner { grid-template-columns: 1fr; gap: 1.75rem; align-items: start; }
-    }
-
-    /* ── Section: real cases (2 equal feature cards) ─── */
-    .sec-cases {
-      background: #F3F1EC;
-      color: var(--text);
-      padding: clamp(60px, 7vw, 100px) 0 clamp(80px, 10vw, 140px);
-    }
-    .sec-cases__inner {
-      max-width: var(--container-wide);
-      margin-inline: auto;
-      padding-inline: var(--gutter);
-    }
-    .sec-cases__head { margin-bottom: clamp(32px, 4vw, 56px); }
-    .sec-cases__eyebrow {
-      display: inline-block;
-      font-size: 0.6875rem;
-      font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: 0.18em;
-      color: var(--text-3);
-      margin-bottom: 1rem;
-    }
-    .sec-cases__title {
-      font-size: clamp(1.875rem, 3.6vw, 3rem);
-      font-weight: 600;
-      letter-spacing: -0.035em;
-      line-height: 1.05;
-      margin: 0;
-      max-width: 760px;
-    }
-    .sec-cases__title em {
-      font-family: 'Instrument Serif', Georgia, serif;
-      font-style: italic;
-      font-weight: 400;
-    }
-    .sec-cases__grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1.5rem;
-    }
-
-    .case-feature {
-      background: white;
-      border-radius: 18px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      text-decoration: none;
-      color: inherit;
-      transition: transform 400ms var(--ease-out), box-shadow 400ms var(--ease-out);
-    }
-    .case-feature:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -12px rgba(0,0,0,0.12); }
-    .case-feature__img { aspect-ratio: 16 / 10; overflow: hidden; }
-    .case-feature__img img { width: 100%; height: 100%; object-fit: cover; transition: transform 600ms var(--ease-out); }
-    .case-feature:hover .case-feature__img img { transform: scale(1.04); }
-    .case-feature__body { padding: clamp(1.5rem, 2.4vw, 2.25rem); display: flex; flex-direction: column; flex: 1; }
-    .case-feature__tag {
-      display: inline-block;
-      padding: 0.3rem 0.7rem;
-      background: #F3F1EC;
-      border: 1px solid #E5E5E0;
-      color: var(--text-2);
-      border-radius: 9999px;
-      font-size: 0.6875rem;
-      font-weight: 500;
-      letter-spacing: 0.04em;
-      margin-bottom: 1rem;
-      align-self: flex-start;
-    }
-    .case-feature h3 {
-      font-size: clamp(1.25rem, 1.8vw, 1.625rem);
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      line-height: 1.25;
-      margin: 0 0 0.875rem;
-    }
-    .case-feature h3 em {
-      font-family: 'Instrument Serif', Georgia, serif;
-      font-style: italic;
-      font-weight: 400;
-    }
-    .case-feature__lead {
-      font-size: 0.9375rem;
-      color: var(--text-2);
-      line-height: 1.55;
-      margin: 0 0 1.5rem;
-    }
-    .case-feature__stats {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 0.625rem;
-      margin-top: auto;
-    }
-    .case-feature__stat {
-      padding: 0.875rem 1rem;
-      border: 1px solid #ECECE6;
-      border-radius: 12px;
-      background: #FAF8F4;
-    }
-    .case-feature__stat-val {
-      font-size: 1.25rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      line-height: 1.1;
-      color: var(--text);
-    }
-    .case-feature__stat-label {
-      font-size: 0.75rem;
-      color: var(--text-3);
-      margin-top: 0.25rem;
-    }
-
-    .sec-cases__note {
-      margin-top: clamp(32px, 4vw, 56px);
-      text-align: center;
-      font-size: 0.875rem;
-      color: var(--text-3);
-      font-style: italic;
-    }
-
-    @media (max-width: 768px) {
-      .sec-cases__grid { grid-template-columns: 1fr; }
-    }
-
-    /* ── CTA banner — editorial dark version ─── */
-    .sec-cta-cases {
-      background: #0A0A0B;
-      color: white;
-      padding: clamp(70px, 9vw, 120px) 0;
-    }
-    .sec-cta-cases__inner {
-      max-width: var(--container-wide);
-      margin-inline: auto;
-      padding-inline: var(--gutter);
-      display: grid;
-      grid-template-columns: 1.4fr 1fr;
-      gap: clamp(2rem, 5vw, 4rem);
-      align-items: center;
-    }
-    .sec-cta-cases h2 {
-      font-size: clamp(1.875rem, 4vw, 3.25rem);
-      font-weight: 600;
-      letter-spacing: -0.035em;
-      line-height: 1.05;
-      margin: 0 0 1rem;
-      color: white;
-    }
-    .sec-cta-cases h2 em {
-      font-family: 'Instrument Serif', Georgia, serif;
-      font-style: italic;
-      font-weight: 400;
-    }
-    .sec-cta-cases p {
-      font-size: 1rem;
-      color: rgba(255,255,255,0.62);
-      line-height: 1.55;
-      margin: 0;
-      max-width: 480px;
-    }
-    .sec-cta-cases__btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.625rem;
-      padding: 0.875rem 1.5rem 0.875rem 1.75rem;
-      background: white;
-      color: var(--text);
-      border-radius: 9999px;
-      font-weight: 500;
-      font-size: 1rem;
-      text-decoration: none;
-      justify-self: end;
-      transition: transform 300ms var(--ease-out), box-shadow 300ms var(--ease-out);
-    }
-    .sec-cta-cases__btn:hover { transform: translateY(-1px); box-shadow: 0 14px 28px -10px rgba(0,0,0,0.5); }
-    .sec-cta-cases__btn-arrow {
-      width: 32px; height: 32px;
-      border-radius: 50%;
-      background: var(--text);
-      color: white;
-      display: inline-grid; place-items: center;
-    }
-    .sec-cta-cases__btn-arrow svg { width: 14px; height: 14px; }
-    @media (max-width: 768px) {
-      .sec-cta-cases__inner { grid-template-columns: 1fr; }
-      .sec-cta-cases__btn { justify-self: start; }
-    }
-
-    /* ── Tri-dot (footer logo) ───────── */
-
-    /* ── Big footer (matches homepage) ───────── */
-    .sec-footer-big { background: #0A0A0B; color: white; padding: clamp(80px, 10vw, 120px) 0 40px; }
-    .sec-footer-big__inner { max-width: var(--container-wide); margin-inline: auto; padding-inline: var(--gutter); }
-    .footer-big__grid { display: grid; grid-template-columns: 1.5fr repeat(3, 1fr) auto; gap: clamp(2rem, 4vw, 4rem); padding-bottom: 4rem; }
-    .footer-big h5 { font-size: 0.8125rem; font-weight: 500; color: white; margin-bottom: 1.25rem; }
-    .footer-big ul { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.625rem; margin: 0; }
-    .footer-big a { color: rgba(255,255,255,0.6); text-decoration: none; font-size: 0.875rem; transition: color 200ms cubic-bezier(0.4, 0, 0.2, 1); }
-    .footer-big a:hover { color: white; }
-    .footer-big__mark { border-top: 1px solid rgba(255,255,255,0.08); padding-top: 2.5rem; margin-top: 1.5rem; font-size: clamp(3rem, 14vw, 12rem); font-weight: 700; letter-spacing: -0.05em; line-height: 0.9; color: white; text-transform: uppercase; white-space: nowrap; overflow: hidden; }
-    .footer-big__mark-logo { color: white; letter-spacing: -0.05em; display: inline-flex; align-items: center; gap: 0.3em; }
-    .footer-big__mark-dash { font-weight: 300; opacity: 0.9; margin: 0 0.25em; }
-    .footer-big__bottom { display: flex; justify-content: space-between; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.08); margin-top: 1.5rem; font-size: 0.75rem; color: rgba(255,255,255,0.4); }
-    @media (max-width: 1024px) {
-      .footer-big__grid { grid-template-columns: 1fr 1fr; }
-      .footer-big__brand { grid-column: 1 / -1; }
-      .footer-big__payments-col { grid-column: 1 / -1; }
-    }
-    @media (max-width: 640px) {
-      .footer-big__grid { grid-template-columns: 1fr; }
-    }
-  </style>
 </head>
-<body>
+<body class="sid-pastell sid-pastell--lavendel">
 
 <!-- NAV -->
 <nav id="nav" role="navigation" aria-label="Huvudnavigering">
@@ -344,317 +82,97 @@
   </div>
 </div>
 
-<!-- PAGE HERO -->
-<section class="cases-hero">
-  <div class="cases-hero__inner">
-    <div class="fx-up">
-      <div class="cases-hero__eyebrow">Kundcase</div>
-      <h1>Riktiga resultat från <em>riktiga restauranger</em>.</h1>
-    </div>
-    <p class="cases-hero__lead fx-up">Här visar vi bara restauranger vi faktiskt har jobbat med — riktiga siffror från Metricool, ingen utsmyckad statistik. Fler cases publiceras löpande när nya kunder hinner ihop ett kvartals-data.</p>
+<main id="main" class="sid-om sid-kc">
+
+<!-- RUBRIK + PÅSTÅENDE (förlaga: vekst.se/case, Emanuel 29/11). En lugn bakgrund hela vägen, inga kort -->
+<header class="sid-om-topp" id="hero">
+  <div class="sid-om-wrap">
+    <h1 class="sid-om-h1">Kundcase</h1>
+    <p class="sid-om-pastaende" id="om">Här visar vi bara restauranger vi faktiskt har jobbat med. Siffrorna kommer från Metricool, utan utsmyckad statistik, och fler case publiceras löpande när nya kunder har ett kvartal bakom sig.</p>
+  </div>
+</header>
+
+<!-- CASEN: två kolumner, liggande bild, namn, siffra, länk -->
+<section class="sid-om-sek sid-kc-sek" id="bilder" aria-label="Våra kundcase">
+  <div class="sid-om-wrap">
+    <ul class="sid-kc-rutnat">
+      <li>
+        <a class="sid-kc-kort" href="case-fluffy-house.html">
+          <span class="sid-kc-bild"><img src="/assets/media/69ef7b417a52d611f47a5394.webp" alt="Fluffy House, fluffiga japanska pannkakor" width="1200" height="1500" loading="eager" decoding="async"></span>
+          <h2 class="sid-kc-namn">Fluffy House</h2>
+          <p class="sid-kc-siffra">10,03M visningar</p>
+          <span class="sid-kc-las">Läs hela kundcaset <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="sid-kc-kort" href="case-sushirevolution.html">
+          <span class="sid-kc-bild"><img src="/assets/media/69ee60bfb0e5e2bb7fef71be.webp" alt="Sushi Revolution på Mall of Scandinavia" width="1200" height="1500" loading="eager" decoding="async"></span>
+          <h2 class="sid-kc-namn">Sushi Revolution</h2>
+          <p class="sid-kc-siffra">6,23M visningar</p>
+          <span class="sid-kc-las">Läs hela kundcaset <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="sid-kc-kort" href="case-brams-burgers.html">
+          <span class="sid-kc-bild"><img src="/assets/media/69ee6fb3717d5dd4e12bf580.webp" alt="Brams Burgers, smashburgare i Stockholm" width="1200" height="1500" loading="lazy" decoding="async"></span>
+          <h2 class="sid-kc-namn">Brams Burgers</h2>
+          <p class="sid-kc-siffra">4,25M visningar</p>
+          <span class="sid-kc-las">Läs hela kundcaset <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="sid-kc-kort" href="case-stekt.html">
+          <span class="sid-kc-bild"><img src="/assets/media/case-stekt-hero.webp" alt="Stekt Burgers &amp; Stuff, kö vid disken i restaurangen" width="1200" height="1500" loading="lazy" decoding="async"></span>
+          <h2 class="sid-kc-namn">Stekt</h2>
+          <p class="sid-kc-siffra">3,82M visningar</p>
+          <span class="sid-kc-las">Läs hela kundcaset <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="sid-kc-kort" href="case-rosa-tanten.html">
+          <span class="sid-kc-bild"><img src="/assets/media/case-rosa-tanten-hero.webp" alt="Kebabpizza och kebabtallrik från Rosa Tanten i Uppsala" width="1920" height="1080" loading="lazy" decoding="async"></span>
+          <h2 class="sid-kc-namn">Rosa Tanten</h2>
+          <p class="sid-kc-siffra">3,75M visningar</p>
+          <span class="sid-kc-las">Läs hela kundcaset <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="sid-kc-kort" href="case-pong.html">
+          <span class="sid-kc-bild"><img src="/assets/media/case-pong-hero.webp" alt="Matsalen på Pong med röda lyktor" width="1200" height="1500" loading="lazy" decoding="async"></span>
+          <h2 class="sid-kc-namn">Pong</h2>
+          <p class="sid-kc-siffra">3,64M visningar</p>
+          <span class="sid-kc-las">Läs hela kundcaset <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="sid-kc-kort" href="case-drippn.html">
+          <span class="sid-kc-bild"><img src="/assets/media/case-drippn-hero.webp" alt="Två smashburgare från Dripp'n Burgers i Södertälje" width="1200" height="1500" loading="lazy" decoding="async"></span>
+          <h2 class="sid-kc-namn">Dripp'n</h2>
+          <p class="sid-kc-siffra">2,48M visningar</p>
+          <span class="sid-kc-las">Läs hela kundcaset <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="sid-kc-kort" href="case-falafelbaren.html">
+          <span class="sid-kc-bild"><img src="/assets/media/69ee5d50717d5dd4e12827f7.webp" alt="Falafelbaren på Hornsgatan i Stockholm" width="1200" height="1500" loading="lazy" decoding="async"></span>
+          <h2 class="sid-kc-namn">Falafelbaren</h2>
+          <p class="sid-kc-siffra">1,98M visningar</p>
+          <span class="sid-kc-las">Läs hela kundcaset <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="sid-kc-kort" href="case-mazraa.html">
+          <span class="sid-kc-bild"><img src="/assets/media/69ee52f90d66f2a6655bb6e4.webp" alt="Mazra'a, palestinsk restaurang i Stockholm" width="1200" height="1500" loading="lazy" decoding="async"></span>
+          <h2 class="sid-kc-namn">Mazra'a</h2>
+          <p class="sid-kc-siffra">1,45M visningar</p>
+          <span class="sid-kc-las">Läs hela kundcaset <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </li>
+    </ul>
   </div>
 </section>
 
-<!-- REAL CASES — 2 equal-weight feature cards -->
-<section class="sec-cases">
-  <div class="sec-cases__inner">
-    <div class="sec-cases__head fx-up">
-      <span class="sec-cases__eyebrow">Riktiga kundresultat</span>
-      <h2 class="sec-cases__title">Restauranger där siffrorna gjort <em>jobbet på riktigt</em>.</h2>
-    </div>
-
-    <div class="sec-cases__grid">
-      <a href="case-fluffy-house.html" class="case-feature fx-up">
-        <div class="case-feature__img">
-          <img src="/assets/media/69ef7b417a52d611f47a5394.webp" alt="Fluffy House — fluffiga japanska pannkakor" loading="lazy" width="1200" height="1500" decoding="async">
-        </div>
-        <div class="case-feature__body">
-          <span class="case-feature__tag">Sociala medier</span>
-          <h3>Fluffy House — <em>från noll till två städer</em></h3>
-          <p class="case-feature__lead">Stockholm · Uppsala. Turbo-paketet sedan september 2025. 10,03 miljoner visningar på TikTok och Instagram fram till november 2026, och två fysiska expansioner.</p>
-          <div class="case-feature__stats">
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">10,03M</div>
-              <div class="case-feature__stat-label">Visningar</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">354K</div>
-              <div class="case-feature__stat-label">Interaktioner</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">25,1K</div>
-              <div class="case-feature__stat-label">Följare (3 plattformar)</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">270</div>
-              <div class="case-feature__stat-label">Inlägg, sep 2025–nov 2026</div>
-            </div>
-          </div>
-        </div>
-      </a>
-
-      <a href="case-mazraa.html" class="case-feature fx-up">
-        <div class="case-feature__img">
-          <img src="/assets/media/69ee52f90d66f2a6655bb6e4.webp" alt="Mazra'a — palestinsk restaurang i Stockholm" loading="lazy" width="1200" height="1500" decoding="async">
-        </div>
-        <div class="case-feature__body">
-          <span class="case-feature__tag">Sociala medier</span>
-          <h3>Mazra'a — <em>en palestinsk klassiker hittar sin digitala röst</em></h3>
-          <p class="case-feature__lead">Skånegatan, Stockholm. Pro-paketet sedan november 2025. Okt 2025–nov 2026: 1,45 miljoner visningar och 72 507 interaktioner på TikTok och Instagram.</p>
-          <div class="case-feature__stats">
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">1,45M</div>
-              <div class="case-feature__stat-label">Visningar</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">72,5K</div>
-              <div class="case-feature__stat-label">Interaktioner</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">+65%</div>
-              <div class="case-feature__stat-label">Instagram-följare</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">139</div>
-              <div class="case-feature__stat-label">Inlägg</div>
-            </div>
-          </div>
-        </div>
-      </a>
-
-      <a href="case-falafelbaren.html" class="case-feature fx-up">
-        <div class="case-feature__img">
-          <img src="/assets/media/69ee5d50717d5dd4e12827f7.webp" alt="Falafelbaren — Hornsgatan, Stockholm" loading="lazy" width="1200" height="1500" decoding="async">
-        </div>
-        <div class="case-feature__body">
-          <span class="case-feature__tag">Sociala medier</span>
-          <h3>Falafelbaren — <em>en lokal favorit hittar fler gäster</em></h3>
-          <p class="case-feature__lead">Hornsgatan, Stockholm. Nidal Kerch och teamet. Från noll på TikTok till 1,98 miljoner visningar på TikTok och Instagram, dec 2025–nov 2026. Riktiga siffror från Metricool.</p>
-          <div class="case-feature__stats">
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">1,98M</div>
-              <div class="case-feature__stat-label">Visningar</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">85,7K</div>
-              <div class="case-feature__stat-label">Interaktioner</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">10,17K</div>
-              <div class="case-feature__stat-label">Följare (+41%)</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">205K</div>
-              <div class="case-feature__stat-label">Visningar på toppvideon</div>
-            </div>
-          </div>
-        </div>
-      </a>
-
-      <a href="case-sushirevolution.html" class="case-feature fx-up">
-        <div class="case-feature__img">
-          <img src="/assets/media/69ee60bfb0e5e2bb7fef71be.webp" alt="Sushi Revolution — Mall of Scandinavia" loading="lazy" width="1200" height="1500" decoding="async">
-        </div>
-        <div class="case-feature__body">
-          <span class="case-feature__tag">Sociala medier</span>
-          <h3>Sushi Revolution — <em>från lansering till 6,23M visningar</em></h3>
-          <p class="case-feature__lead">Mall of Scandinavia, Solna. Pro-paketet sedan november 2025. Helt nystartade konton i november 2025. Fram till november 2026: 6,23 miljoner visningar, varav 4,34 miljoner på TikTok.</p>
-          <div class="case-feature__stats">
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">6,23M</div>
-              <div class="case-feature__stat-label">Visningar</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">269K</div>
-              <div class="case-feature__stat-label">Interaktioner</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">3 655</div>
-              <div class="case-feature__stat-label">Följare (från noll)</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">7,46%</div>
-              <div class="case-feature__stat-label">TikTok-engagement</div>
-            </div>
-          </div>
-        </div>
-      </a>
-
-      <a href="case-brams-burgers.html" class="case-feature fx-up">
-        <div class="case-feature__img">
-          <img src="/assets/media/69ee6fb3717d5dd4e12bf580.webp" alt="Brams Burgers — smashburger i Stockholm" loading="lazy" width="1200" height="1500" decoding="async">
-        </div>
-        <div class="case-feature__body">
-          <span class="case-feature__tag">Sociala medier</span>
-          <h3>Brams Burgers — <em>från Skärholmen till tre städer</em></h3>
-          <p class="case-feature__lead">Stockholm · Uppsala · Göteborg. Turbo-paketet sedan 2025. 4,25 miljoner visningar på TikTok och Instagram (aug 2025–nov 2026), 25 540 följare över fyra plattformar och två fysiska expansioner.</p>
-          <div class="case-feature__stats">
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">4,25M</div>
-              <div class="case-feature__stat-label">Visningar</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">157K</div>
-              <div class="case-feature__stat-label">Interaktioner</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">25 540</div>
-              <div class="case-feature__stat-label">Följare (4 plattformar)</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">423</div>
-              <div class="case-feature__stat-label">Inlägg (+1 310%)</div>
-            </div>
-          </div>
-        </div>
-      </a>
-
-      <a href="case-stekt.html" class="case-feature fx-up">
-        <div class="case-feature__img">
-          <img src="/assets/media/case-stekt-hero.webp" alt="Stekt Burgers &amp; Stuff, kö vid disken i restaurangen" loading="lazy" width="1200" height="1500" decoding="async">
-        </div>
-        <div class="case-feature__body">
-          <span class="case-feature__tag">Sociala medier</span>
-          <h3>Stekt: <em>fem restauranger i samma flöde</em></h3>
-          <p class="case-feature__lead">Kungens Kurva, Arninge, Mall of Scandinavia, Täby C och Södertälje. Jul 2025–nov 2026: 3,82 miljoner visningar på TikTok och Instagram Reels.</p>
-          <div class="case-feature__stats">
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">3,82M</div>
-              <div class="case-feature__stat-label">Visningar</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">102K</div>
-              <div class="case-feature__stat-label">Interaktioner</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">+113%</div>
-              <div class="case-feature__stat-label">TikTok-följare</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">259</div>
-              <div class="case-feature__stat-label">Inlägg</div>
-            </div>
-          </div>
-        </div>
-      </a>
-
-      <a href="case-pong.html" class="case-feature fx-up">
-        <div class="case-feature__img">
-          <img src="/assets/media/case-pong-hero.webp" alt="Matsalen på Pong med röda lyktor" loading="lazy" width="1200" height="1500" decoding="async">
-        </div>
-        <div class="case-feature__body">
-          <span class="case-feature__tag">Sociala medier</span>
-          <h3>Pong: <em>en känd kedja tar plats på TikTok</em></h3>
-          <p class="case-feature__lead">Pong-gruppen, över 30 restauranger i Sverige. TikTok gick från 2 825 till 15 465 följare mellan juli och november 2026.</p>
-          <div class="case-feature__stats">
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">3,64M</div>
-              <div class="case-feature__stat-label">Visningar</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">150K</div>
-              <div class="case-feature__stat-label">Interaktioner</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">+447%</div>
-              <div class="case-feature__stat-label">TikTok-följare</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">9</div>
-              <div class="case-feature__stat-label">TikToks över 100 000 visningar</div>
-            </div>
-          </div>
-        </div>
-      </a>
-
-      <a href="case-rosa-tanten.html" class="case-feature fx-up">
-        <div class="case-feature__img">
-          <img src="/assets/media/case-rosa-tanten-hero.webp" alt="Kebabpizza och kebabtallrik från Rosa Tanten i Uppsala" loading="lazy" width="1200" height="1500" decoding="async">
-        </div>
-        <div class="case-feature__body">
-          <span class="case-feature__tag">Sociala medier</span>
-          <h3>Rosa Tanten: <em>ett namnbyte blev toppvideon</em></h3>
-          <p class="case-feature__lead">Sysslomansgatan, Uppsala. 3,75 miljoner visningar på 44 videor, nov 2025–nov 2026. Videon om namnbytet fick ensam över 1,6 miljoner.</p>
-          <div class="case-feature__stats">
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">3,75M</div>
-              <div class="case-feature__stat-label">Visningar</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">94,5K</div>
-              <div class="case-feature__stat-label">Interaktioner</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">+128%</div>
-              <div class="case-feature__stat-label">TikTok-följare</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">44</div>
-              <div class="case-feature__stat-label">Videor</div>
-            </div>
-          </div>
-        </div>
-      </a>
-
-      <a href="case-drippn.html" class="case-feature fx-up">
-        <div class="case-feature__img">
-          <img src="/assets/media/case-drippn-hero.webp" alt="Två smashburgare från Dripp'n Burgers i Södertälje" loading="lazy" width="1200" height="1500" decoding="async">
-        </div>
-        <div class="case-feature__body">
-          <span class="case-feature__tag">Sociala medier</span>
-          <h3>Dripp'n Burgers: <em>grundarens historia drog flest</em></h3>
-          <p class="case-feature__lead">Östergatan 12, Södertälje. Jul 2025–nov 2026: 2,48 miljoner visningar på TikTok och Instagram Reels.</p>
-          <div class="case-feature__stats">
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">2,48M</div>
-              <div class="case-feature__stat-label">Visningar</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">80,7K</div>
-              <div class="case-feature__stat-label">Interaktioner</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">+158%</div>
-              <div class="case-feature__stat-label">TikTok-följare</div>
-            </div>
-            <div class="case-feature__stat">
-              <div class="case-feature__stat-val">169</div>
-              <div class="case-feature__stat-label">Inlägg</div>
-            </div>
-          </div>
-        </div>
-      </a>
-    </div>
-
-    <p class="sec-cases__note fx-up">Fler riktiga kundcase publiceras löpande — inga utsmyckade exempel, bara restauranger vi faktiskt har levererat resultat åt.</p>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="sec-cta-cases">
-  <div class="sec-cta-cases__inner">
-    <div class="fx-up">
-      <h2>Din restaurang kan vara <em>nästa</em>.</h2>
-      <p>Boka ett gratis strategimöte och se hur vi kan hjälpa just din restaurang nå samma typ av resultat.</p>
-    </div>
-    <a href="kontakt.html" class="sec-cta-cases__btn fx-up">
-      Boka gratis möte
-      <span class="sec-cta-cases__btn-arrow">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="5" y1="12" x2="19" y2="12"/>
-          <polyline points="12 5 19 12 12 19"/>
-        </svg>
-      </span>
-    </a>
-  </div>
-</section>
-
-<!-- FOOTER -->
-
-
-
-
-
+</main>
 
 <!-- KONTAKTBAND ovanför sidfoten (Emanuel 29/11 2026), byggt av verktyg/fot_kontakt.py -->
 <section class="fot-kontakt" aria-label="Kontakta oss">
@@ -710,23 +228,20 @@
 
 <script src="js/lead.js"></script>
 <script src="js/main.js"></script>
+<script src="js/tjanst.js"></script>
 <script>
-  (function(){
-    const els = document.querySelectorAll('.fx-up');
-    if (!('IntersectionObserver' in window) || els.length === 0) {
-      els.forEach(el => el.classList.add('visible'));
-      return;
+(function(){
+  var MAP={hero:["#hero","header",".hero"],om:["#om","#about",".about"],
+    meny:["#meny","#menu",".menu"],bilder:["#bilder","#galleri","#gallery",".gallery"],
+    kontakt:["#kontakt","#contact","footer"],stil:["body"],ovrigt:["body"]};
+  window.addEventListener("message",function(e){
+    var d=e.data||{}; if(d.type!=="granska-scroll") return;
+    var sels=MAP[d.section]||[]; for(var i=0;i<sels.length;i++){
+      var el=document.querySelector(sels[i]);
+      if(el){el.scrollIntoView({behavior:"smooth",block:"start"}); break;}
     }
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (e.isIntersecting) {
-          e.target.classList.add('visible');
-          io.unobserve(e.target);
-        }
-      });
-    }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
-    els.forEach(el => io.observe(el));
-  })();
+  },false);
+})();
 </script>
 </body>
 </html>
