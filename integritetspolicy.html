@@ -225,7 +225,30 @@
 </section>
 
 <!-- FOOTER -->
-<footer class="sec-footer-big footer-ljus">
+<!-- KONTAKTBAND ovanför sidfoten (Emanuel 29/11 2026), byggt av verktyg/fot_kontakt.py -->
+<section class="fot-kontakt" aria-label="Kontakta oss">
+  <picture class="fot-kontakt__bild">
+    <source media="(max-width: 768px)" srcset="/assets/fot-zazha-mobil.webp">
+    <img src="/assets/fot-zazha-stor.webp" srcset="/assets/fot-zazha-liten.webp 1200w, /assets/fot-zazha-stor.webp 2400w" sizes="100vw" alt="Gäster på ZAZHA i Stockholm, en av våra kunder" loading="lazy" decoding="async" width="2400" height="1200">
+  </picture>
+  <div class="fot-kontakt__inner">
+    <div class="fot-kontakt__text">
+      <h2>Har du frågor?</h2>
+      <p>Skriv till oss så återkommer vi inom ett dygn.</p>
+    </div>
+    <form class="lead-form fot-kontakt__form" method="POST" novalidate>
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="fot-kontakt__fälla">
+      <label><span>Namn</span><input type="text" name="namn" autocomplete="name" required></label>
+      <label><span>Restaurang</span><input type="text" name="restaurang" autocomplete="organization" required></label>
+      <label><span>E-post</span><input type="email" name="email" autocomplete="email" required></label>
+      <label><span>Telefon</span><input type="tel" name="telefon" autocomplete="tel"></label>
+      <label class="fot-kontakt__hel"><span>Vad vill du ha hjälp med?</span><textarea name="meddelande" rows="3"></textarea></label>
+      <button type="submit" class="fot-kontakt__knapp">Skicka</button>
+    </form>
+  </div>
+</section>
+
+<footer class="sec-footer-big footer-ljus footer-ljus--over">
   <div class="footer-ljus__inner">
     <a href="index.html" class="footer-ljus__logo" aria-label="Syns Nu Media, till startsidan"><img src="/assets/brand/ordbild.svg" alt="Syns Nu Media" width="300" height="31" decoding="async"></a>
     <div class="footer-ljus__grid">
@@ -262,6 +285,7 @@
   </div>
 </footer>
 
+<script src="js/lead.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

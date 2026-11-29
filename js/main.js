@@ -56,6 +56,34 @@
   })();
 
   /* ──────────────────────────────────────────────
+     2b. LJUSA SIDFOTEN LÄGGER SIG ÖVER SEKTIONEN OVANFÖR (Emanuel 29/11 2026)
+     Är sektionen precis ovanför färgad och kant i kant förlängs den nedåt med
+     hörnradien och sidfoten dras upp lika mycket, så att de rundade hörnen
+     visar sektionens färg i stället för sidans bakgrund.
+  ────────────────────────────────────────────── */
+  (function () {
+    var fot = document.querySelector('footer.footer-ljus');
+    if (!fot || fot.classList.contains('footer-ljus--over')) return;
+    var ovan = fot.previousElementSibling;
+    while (ovan && /^(SCRIPT|STYLE|LINK|TEMPLATE)$/.test(ovan.tagName)) ovan = ovan.previousElementSibling;
+    if (!ovan) return;
+    function anpassa() {
+      var cs = getComputedStyle(ovan);
+      var farg = cs.backgroundColor;
+      var fargad = farg && farg !== 'transparent' && !/rgba\(.*,\s*0\)$/.test(farg) || cs.backgroundImage !== 'none';
+      var helBredd = ovan.getBoundingClientRect().width >= document.documentElement.clientWidth - 1;
+      var r = window.innerWidth <= 768 ? 32 : 64;
+      if (fargad && helBredd) {
+        ovan.style.paddingBottom = '';
+        ovan.style.paddingBottom = (parseFloat(getComputedStyle(ovan).paddingBottom) + r) + 'px';
+        fot.style.setProperty('margin-top', (-r) + 'px', 'important');
+      }
+    }
+    anpassa();
+    var t; window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(anpassa, 150); });
+  })();
+
+  /* ──────────────────────────────────────────────
      3. HAMBURGER / MOBILE MENU
   ────────────────────────────────────────────── */
   var hamburger  = document.getElementById('hamburger');
