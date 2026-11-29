@@ -1,0 +1,216 @@
+/* ============================================================
+   KONTAKT — mörk panel med två kort (Emanuel 29/11 2026)
+   Förlaga: vekst.se/contact. Laddas bara från kontakt.html.
+   ============================================================ */
+
+.kt {
+  --kt-yta: var(--bg-dark);
+  --kt-falt: #222224;
+  --kt-linje: rgba(255, 255, 255, 0.92);
+  --kt-dampad: rgba(255, 255, 255, 0.66);
+  --kt-pad: clamp(16px, 4.5vw, 64px);
+  margin: 12px var(--frame) 0;
+  border-radius: var(--panel-r);
+  background: var(--kt-yta);
+  color: var(--text-inv);
+  padding-bottom: clamp(56px, 8vw, 112px);
+}
+
+.kt__wrap {
+  width: min(1400px, 100% - 2 * var(--kt-pad));
+  margin-inline: auto;
+}
+
+/* Hero: bara rubrik och en rad, vänsterställt mot korten */
+.kt__hero {
+  padding-top: calc(var(--nav-h) + clamp(64px, 8vw, 120px));
+  padding-bottom: clamp(40px, 5vw, 72px);
+}
+.kt__rubrik {
+  color: var(--text-inv);
+  font-weight: 500;
+  font-size: clamp(3rem, 7vw, 6rem);
+  line-height: 1;
+  letter-spacing: -0.035em;
+  margin: 0 0 clamp(20px, 2.4vw, 32px);
+}
+.kt__rubrik .accent { color: var(--lime); letter-spacing: -0.01em; }
+.kt__ingress {
+  max-width: 34rem;
+  margin: 0;
+  color: var(--kt-dampad);
+  font-size: clamp(1.0625rem, 1.3vw, 1.1875rem);
+  line-height: 1.6;
+}
+
+/* Rubriken kommer in ord för ord */
+.kt__ord { display: inline-block; animation: kt-in 700ms var(--ease-out) both; }
+.kt__ord:nth-child(2) { animation-delay: 70ms; }
+.kt__ord:nth-child(3) { animation-delay: 140ms; }
+.kt__ingress { animation: kt-in 700ms var(--ease-out) 220ms both; }
+@keyframes kt-in {
+  from { opacity: 0; transform: translateY(0.35em); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* Två lika kort sida vid sida */
+.kt__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(16px, 2vw, 24px);
+  align-items: stretch;
+}
+.kt__kort {
+  background: #161616;
+  border-radius: 48px;
+  padding: clamp(28px, 4vw, 56px);
+  min-width: 0;
+}
+.kt__kort h2 {
+  color: var(--text-inv);
+  font-size: clamp(1.375rem, 2vw, 1.75rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin: 0 0 14px;
+}
+
+/* Vänster kort */
+.kt__kort--info { display: flex; flex-direction: column; gap: clamp(36px, 4vw, 52px); }
+.kt__block p { margin: 0; color: var(--kt-dampad); font-size: 1rem; line-height: 1.6; max-width: 30rem; }
+.kt__block p + .kt__lank { margin-top: 6px; }
+.kt__lista { margin: 0; display: grid; gap: 14px; }
+.kt__lista dt { color: var(--kt-dampad); font-size: 0.875rem; margin-bottom: 2px; }
+.kt__lista dd { margin: 0; }
+.kt__lista a, .kt__lank {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--text-inv);
+  font-size: clamp(1.0625rem, 1.4vw, 1.25rem);
+  text-decoration: underline;
+  text-decoration-color: rgba(229, 238, 158, 0.45);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 6px;
+  transition: color 200ms var(--ease-out), text-decoration-color 200ms var(--ease-out);
+  overflow-wrap: anywhere;
+}
+.kt__lista a:hover, .kt__lank:hover { color: var(--lime); text-decoration-color: var(--lime); }
+
+/* Höger kort: formuläret */
+#formular { scroll-margin-top: calc(var(--nav-h) + 32px); }
+.kt__kort--form h2 { margin-bottom: clamp(24px, 3vw, 36px); }
+.kt__form { display: flex; flex-direction: column; gap: 20px; }
+.kt__rad { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.kt__falt { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.kt__falt label { color: var(--text-inv); font-size: 0.9375rem; font-weight: 500; }
+.kt__krav { color: var(--kt-dampad); font-weight: 400; font-size: 0.8125rem; }
+.kt__input {
+  width: 100%;
+  min-height: 52px;
+  padding: 0 22px;
+  border: 1.5px solid transparent;
+  border-radius: 999px;
+  background: var(--kt-falt);
+  color: var(--text-inv);
+  font: inherit;
+  font-size: 1rem;
+  transition: border-color 200ms var(--ease-out), background-color 200ms var(--ease-out);
+  -webkit-appearance: none;
+  appearance: none;
+}
+.kt__input::placeholder { color: #A1A1AA; opacity: 1; }
+.kt__input:hover { background-color: #2A2A2D; }
+.kt__input:focus { outline: none; border-color: var(--lime); }
+.kt__input:focus-visible { outline: none; border-color: var(--lime); box-shadow: 0 0 0 3px rgba(229, 238, 158, 0.2); }
+.kt__select {
+  padding-right: 52px;
+  cursor: pointer;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><polyline points='6 9 12 15 18 9'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 22px center;
+  background-size: 16px;
+}
+.kt__select option { background: #1A1A1C; color: #fff; }
+.kt__textarea {
+  min-height: 180px;
+  padding: 18px 22px;
+  border-radius: 28px;
+  line-height: 1.55;
+  resize: vertical;
+}
+.kt__skicka {
+  align-self: flex-start;
+  min-height: 56px;
+  margin-top: 4px;
+  padding: 0 32px;
+  background: var(--lime);
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 600;
+  transition: transform 200ms var(--ease-out), background-color 200ms var(--ease-out);
+}
+.kt__skicka:hover { background: #EEF4B8; transform: translateY(-1px); }
+.kt__skicka:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
+
+/* FAQ på ljus yta */
+.kt-faq { padding-block: clamp(64px, 9vw, 120px); --kt-pad: clamp(16px, 4.5vw, 64px); }
+.kt-faq__grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: clamp(32px, 5vw, 80px); align-items: start; }
+.kt-faq__intro h2 { font-size: clamp(2.25rem, 4vw, 3.5rem); font-weight: 500; letter-spacing: -0.03em; line-height: 1.05; margin: 0 0 16px; }
+.kt-faq__intro p { color: var(--text-2); font-size: 1.0625rem; line-height: 1.6; max-width: 26rem; margin: 0; }
+.kt-faq__intro a { color: var(--text); text-decoration: underline; text-underline-offset: 4px; transition: color 200ms var(--ease-out); }
+.kt-faq__intro a:hover { color: var(--text-2); }
+.kt-faq__lista { display: flex; flex-direction: column; gap: 10px; }
+.kt-faq__item {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 28px;
+  transition: border-color 200ms var(--ease-out);
+}
+.kt-faq__item:hover, .kt-faq__item[open] { border-color: var(--border-strong); }
+.kt-faq__item summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 64px;
+  padding: 16px 24px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--text);
+}
+.kt-faq__item summary::-webkit-details-marker { display: none; }
+.kt-faq__item summary::after {
+  content: '';
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--bg-soft) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230F0F10' stroke-width='2.5' stroke-linecap='round'><line x1='12' y1='5' x2='12' y2='19'/><line x1='5' y1='12' x2='19' y2='12'/></svg>") center/14px no-repeat;
+  transition: transform 200ms var(--ease-out), background-color 200ms var(--ease-out);
+}
+.kt-faq__item[open] summary::after { transform: rotate(45deg); background-color: var(--lime); }
+.kt-faq__item summary:focus-visible { outline: 2px solid var(--text); outline-offset: -2px; border-radius: 28px; }
+.kt-faq__svar { padding: 0 24px 22px; color: var(--text-2); font-size: 0.9375rem; line-height: 1.65; }
+
+/* Panelen och FAQ:n följs av fotobandet utan dubbelluft */
+.kt-faq + .fot-kontakt { margin-top: 0; }
+
+@media (max-width: 900px) {
+  .kt__grid, .kt-faq__grid { grid-template-columns: 1fr; }
+  .kt__kort { border-radius: 36px; }
+}
+@media (max-width: 560px) {
+  .kt__rad { grid-template-columns: 1fr; }
+  .kt__kort { border-radius: 28px; padding: 28px 20px; }
+  .kt__skicka { align-self: stretch; justify-content: center; }
+  .kt-faq__item summary { padding: 14px 18px; }
+  .kt-faq__svar { padding: 0 18px 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kt__ord, .kt__ingress { animation: none; }
+  .kt__input, .kt__skicka, .kt__lista a, .kt__lank, .kt-faq__item, .kt-faq__item summary::after { transition: none; }
+}
