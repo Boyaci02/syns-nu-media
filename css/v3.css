@@ -15,7 +15,8 @@ body { background: var(--bg-soft); }
 
 /* Aurex: innehåll i rundade paneler med ram runt */
 .big-hero { margin: 12px var(--frame) 0 !important; border-radius: var(--panel-r); }
-.page-hero, .cases-hero { margin: 12px var(--frame) 0; border-radius: var(--panel-r); background: var(--bg); }
+/* Undersidornas hero går kant i kant, bara nederkanten är rundad (Emanuel 29/11) */
+.page-hero, .cases-hero { margin: 0; border-radius: 0 0 var(--panel-r) var(--panel-r); background: var(--bg); }
 .footer, .sec-footer-big { margin: 0 var(--frame) var(--frame); border-radius: var(--panel-r); }
 .section--dark { margin-inline: var(--frame); border-radius: var(--panel-r); }
 
