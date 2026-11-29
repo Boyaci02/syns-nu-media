@@ -88,3 +88,25 @@ body { background: var(--bg-soft); }
 @media (max-width: 768px) {
   .footer, .sec-footer-big { margin-inline: 0; margin-bottom: 0; border-radius: 0; }
 }
+
+/* Öppna mobilmenyn (Emanuel 29/11 2026): täcker hela skärmen under navpillret, kompaktare rader så
+   att alla länkar och knapparna får plats utan att skrolla, och popupen "Analysera din hemsida" göms. */
+#mobile-menu {
+  inset: 0;
+  padding: calc(var(--nav-h) + 28px) 24px 28px;
+  gap: 0;
+  background: var(--bg-soft);
+}
+.mobile-menu__links { gap: 0; }
+.mobile-menu__links a {
+  padding: 12px 4px;
+  font-size: 1.625rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  border-bottom: none;
+  transition: color 180ms ease, transform 180ms ease;
+}
+.mobile-menu__links a:active { transform: translateX(4px); }
+#mobile-menu > .btn { margin-top: 12px; width: 100%; justify-content: center; }
+#mobile-menu > .btn--blue { margin-top: auto; }
+body.meny-oppen .seo-popup { display: none !important; }

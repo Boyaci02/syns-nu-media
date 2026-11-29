@@ -66,6 +66,7 @@
     hamburger.classList.add('open');
     hamburger.setAttribute('aria-expanded', 'true');
     mobileMenu.classList.add('open');
+    document.body.classList.add('meny-oppen');
     document.body.style.overflow = 'hidden';
   }
 
@@ -74,6 +75,7 @@
     hamburger.classList.remove('open');
     hamburger.setAttribute('aria-expanded', 'false');
     mobileMenu.classList.remove('open');
+    document.body.classList.remove('meny-oppen');
     document.body.style.overflow = '';
   }
 
