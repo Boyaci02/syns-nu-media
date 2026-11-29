@@ -12,8 +12,8 @@
   <meta property="og:title" content="Kundcase: Pong | Syns Nu Media">
   <meta property="og:description" content="Pong-gruppen gick från 2 825 till 15 465 följare på TikTok på fyra månader och fick 3,64 miljoner visningar på TikTok och Instagram Reels.">
   <meta property="og:url" content="https://www.synsnumedia.se/case-pong">
-  <meta property="og:image" content="https://www.synsnumedia.se/icon-512.png">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://www.synsnumedia.se/assets/media/case-pong-hero.webp">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -896,31 +896,6 @@
     .case-story__list a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; transition: opacity 200ms var(--ease-out); }
     .case-story__list a:hover { opacity: 0.7; }
 
-    /* ── Tillägg för case-sidor utan video (29/11 2026) ── */
-    .sec-combined__bg--plain {
-      background:
-        radial-gradient(120% 80% at 85% 10%, rgba(78,191,184,0.22) 0%, transparent 55%),
-        radial-gradient(90% 70% at 10% 90%, rgba(215,194,255,0.16) 0%, transparent 60%),
-        #0A0A0B;
-    }
-    .stat-card--big { background: #0F1013; justify-content: space-between; }
-    .stat-card__big-val {
-      font-size: clamp(3.25rem, 5vw, 5rem);
-      font-weight: 600;
-      letter-spacing: -0.04em;
-      line-height: 1;
-      margin-top: auto;
-    }
-    .stat-card__big-label {
-      font-size: 0.6875rem;
-      color: rgba(255,255,255,0.55);
-      letter-spacing: 0.14em;
-      font-weight: 500;
-      text-transform: uppercase;
-      margin-top: 0.75rem;
-    }
-    .stat-card--big .stat-card__body { margin-top: 1.25rem; }
-    .case-story__split--solo { grid-template-columns: 1fr; max-width: 760px; margin-inline: auto; }
     .case-story__list a {
       color: inherit;
       text-decoration: underline;
@@ -988,7 +963,9 @@
 </div>
 <!-- STICKY IMAGE BG + HEADER + STATS -->
 <section class="sec-combined" id="hero">
-  <div class="sec-combined__bg sec-combined__bg--plain" aria-hidden="true"></div>
+  <div class="sec-combined__bg" aria-hidden="true">
+    <img src="/assets/media/case-pong-hero.webp" alt="" width="1200" height="1500" decoding="async" fetchpriority="high">
+  </div>
 
   <div class="case-header">
     <a href="kundcase.html" class="case-header__back">
@@ -1046,10 +1023,9 @@
         <div class="stat-card__body">TikTok sedan januari 2026 och Instagram Reels sedan maj 2026. Siffror från Metricool.</div>
       </div>
 
-      <div class="stat-card stat-card--big">
-        <div class="stat-card__big-val">+12 640</div>
-        <div class="stat-card__big-label">Nya TikTok-följare</div>
-        <div class="stat-card__body">Från 2 825 till 15 465 följare mellan 22 juli och 28 november 2026.</div>
+      <div class="stat-card stat-card--photo">
+        <img src="/assets/media/case-pong-1.webp" alt="Gula dumplings i ångkorg på Pongs buffé" loading="lazy" width="1200" height="1500" decoding="async">
+        <div class="stat-card__cap">12 640 nya TikTok-följare: från 2 825 till 15 465 mellan 22 juli och 28 november 2026.</div>
       </div>
 
       <div class="stat-card" style="background:#0F1013;">
@@ -1075,10 +1051,9 @@
         <div class="stat-card__body">Mer än fem gånger så många följare på TikTok på drygt fyra månader.</div>
       </div>
 
-      <div class="stat-card stat-card--big">
-        <div class="stat-card__big-val">9</div>
-        <div class="stat-card__big-label">TikToks över 100 000 visningar</div>
-        <div class="stat-card__body">Den mest sedda nådde 341 421 visningar.</div>
+      <div class="stat-card stat-card--photo">
+        <img src="/assets/media/case-pong-2.webp" alt="Sushirullar på Pongs buffé" loading="lazy" width="1200" height="1500" decoding="async">
+        <div class="stat-card__cap">Nio TikToks över 100 000 visningar. Den mest sedda nådde 341 421.</div>
       </div>
 
       <div class="stat-card stat-card--quote">
@@ -1097,7 +1072,10 @@
 <!-- STORY 01 — UTMANINGEN -->
 <section class="case-story case-story--light">
   <div class="case-story__inner">
-    <div class="case-story__split case-story__split--solo">
+    <div class="case-story__split">
+      <div class="case-story__media">
+        <img src="/assets/media/case-pong-3.webp" alt="Matsalen på Pong med röda lyktor och buffén" loading="lazy" width="1200" height="1500" decoding="async">
+      </div>
       <div class="case-story__text">
         <div class="case-story__label">
           <span class="case-story__label-num">01</span> Utgångsläget
@@ -1120,7 +1098,10 @@
 <!-- STORY 02 — VÅR APPROACH -->
 <section class="case-story case-story--dark">
   <div class="case-story__inner">
-    <div class="case-story__split case-story__split--solo">
+    <div class="case-story__split case-story__split--reversed">
+      <div class="case-story__media">
+        <img src="/assets/media/case-pong-4.webp" alt="Gäst som lägger upp sushi från buffén på Pong" loading="lazy" width="1200" height="1500" decoding="async">
+      </div>
       <div class="case-story__text">
         <div class="case-story__label">
           <span class="case-story__label-num">02</span> Vår approach
@@ -1143,7 +1124,10 @@
 <!-- STORY 03 — RESULTATET -->
 <section class="case-story case-story--light">
   <div class="case-story__inner">
-    <div class="case-story__split case-story__split--solo">
+    <div class="case-story__split">
+      <div class="case-story__media">
+        <img src="/assets/media/case-pong-5.webp" alt="Friterad kyckling på Pongs buffé" loading="lazy" width="1200" height="1500" decoding="async">
+      </div>
       <div class="case-story__text">
         <div class="case-story__label">
           <span class="case-story__label-num">03</span> Resultatet

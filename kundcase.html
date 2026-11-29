@@ -190,24 +190,6 @@
       margin-top: 0.25rem;
     }
 
-    .case-feature__img--plain {
-      display: grid;
-      place-items: center;
-      background:
-        radial-gradient(120% 90% at 85% 10%, rgba(78,191,184,0.35) 0%, transparent 55%),
-        radial-gradient(90% 80% at 10% 95%, rgba(215,194,255,0.28) 0%, transparent 60%),
-        #0A0A0B;
-    }
-    .case-feature__img--plain span {
-      font-family: 'Instrument Serif', Georgia, serif;
-      font-style: italic;
-      font-size: clamp(3.5rem, 8vw, 6rem);
-      color: white;
-      letter-spacing: -0.02em;
-      transition: transform 600ms var(--ease-out);
-    }
-    .case-feature:hover .case-feature__img--plain span { transform: scale(1.04); }
-
     .sec-cases__note {
       margin-top: clamp(32px, 4vw, 56px);
       text-align: center;
@@ -555,8 +537,8 @@
       </a>
 
       <a href="case-pong.html" class="case-feature fx-up">
-        <div class="case-feature__img case-feature__img--plain" aria-hidden="true">
-          <span>Pong</span>
+        <div class="case-feature__img">
+          <img src="/assets/media/case-pong-hero.webp" alt="Matsalen på Pong med röda lyktor" loading="lazy" width="1200" height="1500" decoding="async">
         </div>
         <div class="case-feature__body">
           <span class="case-feature__tag">Sociala medier</span>
