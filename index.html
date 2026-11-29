@@ -2113,44 +2113,106 @@
 <!-- ============================================================
      6 · INSIGHTS — membership split
      ============================================================ -->
-<section class="sec-insights">
-  <div class="sec-insights__inner">
-    <div class="sec-insights__head">
-      <h2 data-reveal-words aria-label="Våra insikter">Våra insikter</h2>
-      <div class="keep-scroll fx-up">
-        Fortsätt scrolla
-        <div class="keep-scroll__bar"><div class="keep-scroll__fill"></div></div>
-      </div>
+<!-- Så jobbar vi (Emanuel 29/11 2026: ersätter "Våra insikter"). På dator låses sektionen och korten glider
+     i sidled när man scrollar nedåt; på mobil sveper man mellan korten. -->
+<section class="sec-steg" aria-label="Så jobbar vi">
+  <div class="sec-steg__las">
+    <div class="sec-steg__head">
+      <h2>Så jobbar vi</h2>
+      <p class="sec-steg__raknare" aria-hidden="true"><span class="sec-steg__nu">01</span> / 04</p>
     </div>
-
-    <div class="sec-insights__grid" data-reveal-cards>
-      <div class="insight-panel">
-        <div class="insight-panel__motion">
-          <video src="/assets/media/69ea9cafbd268b0120aa7de6.mp4" autoplay muted loop playsinline preload="metadata"></video>
-          <div class="insight-panel__cap">Vi filmar hantverket där det händer.</div>
+    <div class="sec-steg__spar">
+      <article class="steg-kort">
+        <video src="/assets/media/69ea9cafbd268b0120aa7de6.mp4" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+        <div class="steg-kort__text">
+          <span class="steg-kort__nr">01</span>
+          <h3>Vi filmar på plats</h3>
+          <p>En inspelningsdag i månaden hos er. Vi står för idé, manus och filmning, ni lagar maten.</p>
         </div>
-      </div>
-      <div class="insight-panel">
-        <div class="insight-panel__motion">
-          <video src="/assets/media/69ef50a405d4199001f8b31a.mp4" autoplay muted loop playsinline preload="metadata"></video>
-          <div class="insight-panel__cap">Vet om gästerna kommer — innan de bokar bord.</div>
+      </article>
+      <article class="steg-kort">
+        <video src="/assets/media/69ef50a405d4199001f8b31a.mp4" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+        <div class="steg-kort__text">
+          <span class="steg-kort__nr">02</span>
+          <h3>Vi redigerar och publicerar</h3>
+          <p>Färdiga videor på TikTok, Instagram och Facebook, optimerade för varje plattform.</p>
         </div>
-      </div>
-      <div class="insight-panel">
-        <div class="insight-panel__motion">
-          <video src="/assets/media/69ef74f705d419900100d6de.mp4" autoplay muted loop playsinline preload="metadata"></video>
-          <div class="insight-panel__cap">Signaler som syns i kassan — inte bara i likes.</div>
+      </article>
+      <article class="steg-kort">
+        <video src="/assets/media/69ef74f705d419900100d6de.mp4" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+        <div class="steg-kort__text">
+          <span class="steg-kort__nr">03</span>
+          <h3>Vi svarar era gäster</h3>
+          <p>Kommentarer och meddelanden besvaras löpande, så att ingen fråga blir hängande.</p>
         </div>
-      </div>
-      <div class="insight-panel">
-        <div class="insight-panel__motion">
-          <video src="/assets/media/6a103087a33d272edabbed38.mp4" autoplay muted loop playsinline preload="metadata"></video>
-          <div class="insight-panel__cap">Sätt ert mål. Vi bygger flowet som tar er dit.</div>
+      </article>
+      <article class="steg-kort">
+        <video src="/assets/media/6a103087a33d272edabbed38.mp4" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+        <div class="steg-kort__text">
+          <span class="steg-kort__nr">04</span>
+          <h3>Ni ser vad det ger</h3>
+          <p>Varje månad får ni en rapport med visningar, följare och vad som fungerade bäst.</p>
         </div>
-      </div>
+      </article>
     </div>
   </div>
 </section>
+<style>
+/* Så jobbar vi: låst sektion med sidledes kortspår (Emanuel 29/11 2026) */
+.sec-steg { position: relative; background: #fff; }
+.sec-steg__las { position: sticky; top: 0; height: 100svh; display: flex; flex-direction: column; justify-content: center; overflow: hidden;
+  padding: clamp(88px, 9vh, 120px) 0 clamp(40px, 6vh, 72px); box-sizing: border-box; }
+.sec-steg__head { max-width: var(--container); width: 100%; margin: 0 auto clamp(28px, 4vh, 48px); padding-inline: var(--gutter); box-sizing: border-box;
+  display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
+.sec-steg__head h2 { font-size: clamp(2.5rem, 5vw, 4.5rem); font-weight: 500; letter-spacing: -0.04em; line-height: 1; margin: 0; }
+.sec-steg__raknare { font-size: 1rem; color: var(--text-3); font-variant-numeric: tabular-nums; margin: 0; }
+.sec-steg__nu { color: var(--text); font-weight: 600; }
+.sec-steg__spar { display: flex; gap: 20px; padding-left: max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter))); padding-right: var(--gutter);
+  will-change: transform; }
+.steg-kort { position: relative; flex: 0 0 clamp(300px, 34vw, 520px); height: min(60svh, 620px); border-radius: 28px; overflow: hidden; background: #0a0a0b; color: #fff; }
+.steg-kort video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.steg-kort::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(0,0,0,0.78) 100%); }
+.steg-kort__text { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; padding: clamp(22px, 2.4vw, 32px); }
+.steg-kort__nr { display: inline-block; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.04em; padding: 6px 12px; border-radius: 999px;
+  background: var(--lime); color: var(--text); margin-bottom: 14px; }
+.steg-kort h3 { color: #fff; font-size: clamp(1.5rem, 2.2vw, 2rem); font-weight: 500; letter-spacing: -0.02em; line-height: 1.1; margin: 0 0 10px; }
+.steg-kort p { color: rgba(255,255,255,0.82); font-size: 1rem; line-height: 1.5; margin: 0; max-width: 36ch; }
+@media (max-width: 768px), (prefers-reduced-motion: reduce) {
+  .sec-steg { height: auto !important; }
+  .sec-steg__las { position: static; height: auto; padding: 64px 0; }
+  .sec-steg__spar { overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-left: 16px; padding-right: 16px; scroll-padding-left: 16px; transform: none !important; }
+  .sec-steg__spar::-webkit-scrollbar { display: none; }
+  .steg-kort { flex-basis: 82vw; height: 72vh; max-height: 560px; scroll-snap-align: start; }
+  .sec-steg__head { padding-inline: 16px; }
+}
+</style>
+<script>
+(function () {
+  var sek = document.querySelector('.sec-steg'); if (!sek) return;
+  var spar = sek.querySelector('.sec-steg__spar'), nu = sek.querySelector('.sec-steg__nu'), kort = sek.querySelectorAll('.steg-kort');
+  var mq = window.matchMedia('(max-width: 768px), (prefers-reduced-motion: reduce)');
+  var vag = 0, ticking = false;
+  function matt() {
+    if (mq.matches) { sek.style.height = ''; spar.style.transform = ''; return; }
+    vag = Math.max(0, spar.scrollWidth - window.innerWidth);
+    sek.style.height = (window.innerHeight + vag) + 'px';
+    upd();
+  }
+  function upd() {
+    ticking = false;
+    if (mq.matches) return;
+    var r = sek.getBoundingClientRect();
+    var p = Math.min(1, Math.max(0, -r.top / Math.max(1, vag)));
+    spar.style.transform = 'translate3d(' + (-p * vag) + 'px,0,0)';
+    var i = Math.min(kort.length - 1, Math.round(p * (kort.length - 1)));
+    nu.textContent = ('0' + (i + 1)).slice(-2);
+  }
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
+  window.addEventListener('resize', matt); mq.addEventListener && mq.addEventListener('change', matt);
+  spar.addEventListener('scroll', function () { if (!mq.matches) return; var w = kort[0].offsetWidth + 20; nu.textContent = ('0' + (Math.min(kort.length - 1, Math.round(spar.scrollLeft / w)) + 1)).slice(-2); }, { passive: true });
+  matt(); window.addEventListener('load', matt);
+})();
+</script>
 
 
 </main>
