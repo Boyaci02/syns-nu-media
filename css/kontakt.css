@@ -214,3 +214,8 @@
   .kt__ord, .kt__ingress { animation: none; }
   .kt__input, .kt__skicka, .kt__lista a, .kt__lank, .kt-faq__item, .kt-faq__item summary::after { transition: none; }
 }
+
+/* Toppraden ligger på den svarta heron: ljus text och negativ logga */
+#nav .nav__links > a, #nav .nav__dropdown-toggle, #nav .nav__login { color: #fff; }
+#nav .nav__logo img { content: url(/assets/brand/ordbild-negativ.svg); }
+#hamburger span { background: #fff; }

@@ -295,3 +295,23 @@ body.meny-oppen .seo-popup { display: none !important; }
 .btn--kontakt { background: var(--lime); color: var(--text); box-shadow: inset 0 0 0 1.5px var(--text); }
 .btn--kontakt:hover { background: var(--text); color: var(--lime); box-shadow: inset 0 0 0 1.5px var(--text); transform: translateY(-1px); }
 .btn--kontakt:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+
+/* ===== TOPPRADEN SOM VEKST (Emanuel 29/11): ligger fast högst upp, följer inte med vid scroll,
+   ingen pill-ruta, länkarna samlade till höger bredvid Kontakt-knappen ===== */
+#nav { position: absolute; top: 0; padding-top: clamp(16px, 2.2vw, 32px); transition: none; }
+#nav.nav--hidden { transform: none; }
+#nav .nav__inner,
+#nav.scrolled .nav__inner {
+  background: transparent; border: 0; box-shadow: none;
+  -webkit-backdrop-filter: none; backdrop-filter: none;
+  height: 72px; padding: 0;
+}
+#nav .nav__links { margin-left: auto; gap: clamp(4px, 1vw, 16px); }
+#nav .nav__links > a,
+#nav .nav__dropdown-toggle { padding: 0.5rem 0.5rem; color: var(--text); background: none; }
+#nav .nav__links > a:hover,
+#nav .nav__dropdown-toggle:hover,
+#nav .nav__links > a.active { background: none; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1.5px; }
+#nav .nav__cta { gap: clamp(12px, 1.6vw, 24px); margin-left: clamp(8px, 1.6vw, 24px); }
+#nav .nav__cta .btn--kontakt { padding: 0 clamp(28px, 3vw, 48px); height: 56px; font-size: 1rem; }
+@media (max-width: 1024px) { #nav .nav__inner { height: 60px; } }
