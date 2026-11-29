@@ -470,3 +470,63 @@
   .tj-reel__ram, .tj-mobil, .tj-lapp { transform: rotate(var(--rot)); }
   .tj-fraga::details-content { transition: none; }
 }
+
+/* ============================================================
+   MENYBILDER (matfotografering, Emanuel 29/11 2026)
+   Hero: menykort med bild + rättens namn. Galleri: rutnät utan länkar.
+   Bara nya regler, de gamla fotoklasserna lämnas orörda.
+   ============================================================ */
+.tj-hero__reels--meny .tj-reel__ram {
+  aspect-ratio: auto; display: flex; flex-direction: column; background: #fff; border: 6px solid #fff;
+  border-radius: clamp(18px, 1.8vw, 26px);
+}
+.tj-hero__reels--meny .tj-reel__ram img {
+  position: static; inset: auto; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover;
+  border-radius: clamp(13px, 1.3vw, 20px); background: #000;
+}
+.tj-menykort__namn {
+  display: block; padding: 10px 6px 6px; font-size: clamp(0.8125rem, 1vw, 1rem); font-weight: 600; line-height: 1.2;
+  letter-spacing: -0.01em; color: var(--text); text-wrap: balance;
+}
+/* Sidokorten ligger delvis under mittkortet: namnet hålls på den synliga sidan */
+.tj-hero__reels--meny .tj-reel--c .tj-menykort__namn { text-align: right; }
+
+.tj-bilder--meny { columns: auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 2.6vw, 36px) clamp(12px, 1.6vw, 20px); }
+.tj-bilder--meny .tj-bild { margin: 0; }
+.tj-bilder--meny .tj-bild img {
+  aspect-ratio: 4 / 3; height: auto; object-fit: cover; border-radius: 20px; background: #000;
+  box-shadow: 0 0 0 1px rgba(255,255,255,0.08);
+}
+.tj-bilder--meny .tj-bild figcaption {
+  position: static; display: block; padding: 0; margin-top: 12px; background: none;
+  font-size: 1rem; font-weight: 600; line-height: 1.3; color: #fff;
+}
+
+@media (max-width: 768px) {
+  .tj-hero__reels--meny .tj-reel__ram { border-width: 4px; }
+  .tj-hero__reels--meny .tj-reel__ram img { border-radius: 12px; }
+  .tj-menykort__namn { padding: 7px 4px 4px; font-size: 0.6875rem; }
+  .tj-bilder--meny { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 12px; }
+  .tj-bilder--meny .tj-bild img { border-radius: 14px; }
+  .tj-bilder--meny .tj-bild figcaption { padding: 0; margin-top: 8px; font-size: 0.875rem; }
+}
+/* Smala mobiler: menykorten ska rymmas i heron så att namnen inte klipps i kanten */
+@media (max-width: 420px) {
+  .tj-hero__reels--meny .tj-reel--b { width: 42vw; }
+  .tj-hero__reels--meny .tj-reel--a, .tj-hero__reels--meny .tj-reel--c { width: 28vw; }
+  .tj-hero__reels--meny .tj-reel--c .tj-menykort__namn { padding-left: 30%; }
+  .tj-hero__reels--meny .tj-reel--a .tj-menykort__namn { padding-right: 30%; }
+}
+/* Menybilder per kund: ett block per kund, vit eller svart bakgrund */
+.tj-meny-kunder { display: flex; flex-direction: column; gap: clamp(56px, 7vw, 96px); }
+.tj-meny-kund__namn {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin: 0 0 clamp(20px, 2.4vw, 28px);
+  font-size: clamp(1.375rem, 2.2vw, 1.875rem); font-weight: 600; letter-spacing: -0.025em; line-height: 1.15; color: #fff;
+}
+.tj-meny-kund__namn span { font-size: 0.875rem; font-weight: 500; letter-spacing: 0; color: rgba(255,255,255,0.64); }
+.tj-bilder--meny.tj-bilder--vit, .tj-bilder--meny.tj-bilder--svart { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.tj-bilder--vit .tj-bild img { aspect-ratio: 1; object-fit: contain; background: #fff; box-shadow: none; }
+.tj-hero__reels--meny .tj-menykort--svart img { background: #000; }
+@media (max-width: 900px) {
+  .tj-bilder--meny.tj-bilder--vit, .tj-bilder--meny.tj-bilder--svart { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

@@ -1321,82 +1321,6 @@
       color: rgba(255,255,255,0.8);
     }
 
-    /* ── Section 9: Press / case ────────────── */
-    .sec-press {
-      background: #F3F1EC;
-      color: var(--text);
-      padding: clamp(80px, 10vw, 140px) 0;
-    }
-    .sec-press__inner {
-      max-width: var(--container-wide);
-      margin-inline: auto;
-      padding-inline: var(--gutter);
-    }
-    .sec-press h2 {
-      font-size: clamp(2.25rem, 5vw, 4rem);
-      font-weight: 600;
-      letter-spacing: -0.04em;
-      line-height: 1;
-      margin-bottom: clamp(40px, 5vw, 64px);
-    }
-    .sec-press__grid {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr;
-      gap: 1.25rem;
-      margin-bottom: 2.5rem;
-    }
-    .press-card {
-      background: white;
-      border-radius: 18px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      transition: transform 400ms var(--ease-out), box-shadow 400ms var(--ease-out);
-    }
-    .press-card:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -12px rgba(0,0,0,0.12); }
-
-    .press-card--feature .press-card__img { aspect-ratio: 16 / 10; }
-    .press-card__img {
-      aspect-ratio: 4 / 3;
-      overflow: hidden;
-    }
-    .press-card__img img { width: 100%; height: 100%; object-fit: cover; transition: transform 600ms var(--ease-out); }
-    .press-card:hover .press-card__img img { transform: scale(1.04); }
-
-    .press-card__body { padding: 1.5rem; }
-    .press-card__tag {
-      display: inline-block;
-      padding: 0.25rem 0.625rem;
-      background: #F3F1EC;
-      border: 1px solid #E5E5E0;
-      color: var(--text-2);
-      border-radius: 9999px;
-      font-size: 0.6875rem;
-      font-weight: 500;
-      letter-spacing: 0.04em;
-      margin-bottom: 0.875rem;
-    }
-    .press-card h3 {
-      font-size: 1.25rem;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      line-height: 1.3;
-      margin-bottom: 0.875rem;
-    }
-    .press-card__meta {
-      font-size: 0.8125rem;
-      color: var(--text-3);
-    }
-
-    .press-card--small { flex-direction: row; align-items: stretch; }
-    .press-card--small .press-card__img { flex: 1; aspect-ratio: auto; min-height: 140px; }
-    .press-card--small .press-card__body { flex: 1.3; padding: 1.5rem; display: flex; flex-direction: column; justify-content: center; }
-    .press-card--small h3 { font-size: 1.0625rem; margin-bottom: 0.5rem; }
-
-    .press-col { display: grid; gap: 1.25rem; }
-
-    .sec-press__cta-row { text-align: center; }
-
     /* ── Section 10: Accelerate split ───────── */
     .sec-accel {
       display: grid;
@@ -1563,7 +1487,6 @@
       .sec-detail__features { grid-template-columns: 1fr 1fr; }
       .sec-team__grid { grid-template-columns: 1fr 1fr; }
       .sec-team__grid > :nth-child(3) { display: none; }
-      .sec-press__grid { grid-template-columns: 1fr; }
       .sec-accel { grid-template-columns: 1fr; min-height: auto; }
       .sec-accel__video { min-height: 480px; }
       .footer-big__grid { grid-template-columns: 1fr 1fr; }
@@ -1621,8 +1544,6 @@
       .sec-detail__features { grid-template-columns: 1fr; }
       .sec-team__grid { grid-template-columns: 1fr; }
       .sec-team__grid > :nth-child(3) { display: block; }
-      .press-card--small { flex-direction: column; }
-      .press-card--small .press-card__img { min-height: 160px; }
       .footer-big__grid { grid-template-columns: 1fr; }
     }
 
@@ -2057,57 +1978,96 @@
 
 
 <!-- ============================================================
-     9 · PRESS / CASE — highlights
+     9 · KUNDCASE — sidledes karusell (Emanuel 29/11 2026, förlaga spoonagency.com
+     "Kundcase från Spoon Agency"). Ersätter "Senaste kundresultaten". JS: js/kundkarusell.js
      ============================================================ -->
-<section class="sec-press">
-  <div class="sec-press__inner">
-    <h2 class="fx-up">Senaste kundresultaten</h2>
-
-    <div class="sec-press__grid">
-      <a href="case-mazraa.html" class="press-card press-card--feature fx-up">
-        <div class="press-card__img">
-          <img src="/assets/media/69ee52f90d66f2a6655bb6e4.webp" alt="Mazra'a — palestinsk restaurang i Stockholm" width="1200" height="1500" decoding="async" loading="lazy">
-        </div>
-        <div class="press-card__body">
-          <span class="press-card__tag">Utvalt case</span>
-          <h3>Mazra'a: 1,45M visningar och 72 507 interaktioner på TikTok och Instagram</h3>
-          <div class="press-card__meta">Okt 2025 – Nov 2026 · Pågående uppdrag</div>
-        </div>
-      </a>
-
-      <div class="press-col">
-        <a href="case-sushirevolution.html" class="press-card press-card--small fx-up">
-          <div class="press-card__img">
-            <img src="/assets/media/69ee60bfb0e5e2bb7fef71be.webp" alt="Sushi Revolution — Mall of Scandinavia" width="1200" height="1500" decoding="async" loading="lazy">
-          </div>
-          <div class="press-card__body">
-            <span class="press-card__tag">Lansering</span>
-            <h3>Sushi Revolution: 6,23M visningar från helt nya konton</h3>
-            <div class="press-card__meta">Nov 2025 – Nov 2026 · Mall of Scandinavia</div>
-          </div>
-        </a>
-        <a href="case-falafelbaren.html" class="press-card press-card--small fx-up">
-          <div class="press-card__img">
-            <img src="/assets/media/69ee5d50717d5dd4e12827f7.webp" alt="Falafelbaren — Hornsgatan, Stockholm" width="1200" height="1500" decoding="async" loading="lazy">
-          </div>
-          <div class="press-card__body">
-            <span class="press-card__tag">Sociala medier</span>
-            <h3>Falafelbaren: 1,98M visningar och 3 186 nya Instagram-följare</h3>
-            <div class="press-card__meta">Hornsgatan, Stockholm · Pro-paketet</div>
-          </div>
-        </a>
-      </div>
-    </div>
-
-    <div class="sec-press__cta-row fx-up">
-      <a href="kundcase.html" class="pill-btn pill-btn--dark">
-        Se alla kundcase
-        <span class="pill-btn__arrow">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </span>
-      </a>
+<section class="kc" id="kundcase" aria-labelledby="kc-rubrik">
+  <div class="kc__head">
+    <h2 class="kc__rubrik" id="kc-rubrik">Kundcase från Syns Nu</h2>
+    <div class="kc__nav">
+      <button type="button" class="kc__pil" data-kc-prev aria-label="Föregående kundcase" aria-controls="kc-spar" disabled>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+      </button>
+      <button type="button" class="kc__pil" data-kc-next aria-label="Nästa kundcase" aria-controls="kc-spar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </button>
     </div>
   </div>
+  <ul class="kc__spar" id="kc-spar" role="list">
+      <li class="kc-item">
+        <a href="case-fluffy-house.html" class="kc-card">
+          <div class="kc-card__media"><img src="/assets/media/kc-fluffy-house.webp" alt="Fluffy House, fluffiga japanska pannkakor" width="720" height="844" loading="lazy" decoding="async"></div>
+          <span class="kc-card__tag">Case</span>
+          <h3 class="kc-card__title">Fluffy House: från noll till två städer och 10,03M visningar</h3>
+        </a>
+      </li>
+      <li class="kc-item">
+        <a href="case-sushirevolution.html" class="kc-card">
+          <div class="kc-card__media"><img src="/assets/media/kc-sushirevolution.webp" alt="Sushi Revolution i Mall of Scandinavia" width="720" height="844" loading="lazy" decoding="async"></div>
+          <span class="kc-card__tag">Case</span>
+          <h3 class="kc-card__title">Sushi Revolution: 6,23M visningar från helt nya konton</h3>
+        </a>
+      </li>
+      <li class="kc-item">
+        <a href="case-brams-burgers.html" class="kc-card">
+          <div class="kc-card__media"><img src="/assets/media/kc-brams-burgers.webp" alt="Brams Burgers, smashburger i Stockholm" width="720" height="844" loading="lazy" decoding="async"></div>
+          <span class="kc-card__tag">Case</span>
+          <h3 class="kc-card__title">Brams Burgers: från Skärholmen till tre städer och 4,25M visningar</h3>
+        </a>
+      </li>
+      <li class="kc-item">
+        <a href="case-stekt.html" class="kc-card">
+          <div class="kc-card__media"><img src="/assets/media/kc-stekt.webp" alt="Stekt Burgers &amp; Stuff, kö vid disken i restaurangen" width="720" height="844" loading="lazy" decoding="async"></div>
+          <span class="kc-card__tag">Case</span>
+          <h3 class="kc-card__title">Stekt: fem restauranger i samma flöde och 3,82M visningar</h3>
+        </a>
+      </li>
+      <li class="kc-item">
+        <a href="case-rosa-tanten.html" class="kc-card">
+          <div class="kc-card__media"><img src="/assets/media/kc-rosa-tanten.webp" alt="Kebabpizza och kebabtallrik från Rosa Tanten i Uppsala" width="720" height="844" loading="lazy" decoding="async"></div>
+          <span class="kc-card__tag">Case</span>
+          <h3 class="kc-card__title">Rosa Tanten: ett namnbyte blev toppvideon, 3,75M visningar</h3>
+        </a>
+      </li>
+      <li class="kc-item">
+        <a href="case-pong.html" class="kc-card">
+          <div class="kc-card__media"><img src="/assets/media/kc-pong.webp" alt="Matsalen på Pong med röda lyktor" width="720" height="844" loading="lazy" decoding="async"></div>
+          <span class="kc-card__tag">Case</span>
+          <h3 class="kc-card__title">Pong: +447% TikTok-följare och 3,64M visningar</h3>
+        </a>
+      </li>
+      <li class="kc-item">
+        <a href="case-drippn.html" class="kc-card">
+          <div class="kc-card__media"><img src="/assets/media/kc-drippn.webp" alt="Två smashburgare från Dripp'n Burgers i Södertälje" width="720" height="844" loading="lazy" decoding="async"></div>
+          <span class="kc-card__tag">Case</span>
+          <h3 class="kc-card__title">Dripp'n Burgers: grundarens historia drog flest, 2,48M visningar</h3>
+        </a>
+      </li>
+      <li class="kc-item">
+        <a href="case-falafelbaren.html" class="kc-card">
+          <div class="kc-card__media"><img src="/assets/media/kc-falafelbaren.webp" alt="Falafelbaren på Hornsgatan i Stockholm" width="720" height="844" loading="lazy" decoding="async"></div>
+          <span class="kc-card__tag">Case</span>
+          <h3 class="kc-card__title">Falafelbaren: 1,98M visningar och 3 186 nya Instagram-följare</h3>
+        </a>
+      </li>
+      <li class="kc-item">
+        <a href="case-mazraa.html" class="kc-card">
+          <div class="kc-card__media"><img src="/assets/media/kc-mazraa.webp" alt="Mazra'a, palestinsk restaurang i Stockholm" width="720" height="844" loading="lazy" decoding="async"></div>
+          <span class="kc-card__tag">Case</span>
+          <h3 class="kc-card__title">Mazra'a: 1,45M visningar och 72 507 interaktioner</h3>
+        </a>
+      </li>
+      <li class="kc-item">
+        <a href="kundcase.html" class="kc-card kc-card--alla">
+          <div class="kc-card__media kc-card__media--alla">
+            <span class="kc-card__alla-text">Alla kundcase</span>
+            <span class="kc-card__alla-pil" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          </div>
+          <span class="kc-card__tag">Kundcase</span>
+          <h3 class="kc-card__title">Se alla restauranger vi jobbar med</h3>
+        </a>
+      </li>
+  </ul>
 </section>
 
 <!-- ============================================================
@@ -2508,6 +2468,7 @@
 
 <script src="js/lead.js"></script>
 <script src="js/main.js"></script>
+<script src="js/kundkarusell.js" defer></script>
 <script>
   // Extra fx-up observer for the new scroll-reveal class (runs in addition
   // to the .reveal observer in main.js).
