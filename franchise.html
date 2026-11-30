@@ -3,164 +3,86 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Syns Nu Franchise — Äg restaurangmarknadsföringen i din stad</title>
-  <meta name="description" content="Bli partner till Sveriges största marknadsföringsbyrå för restauranger. Vi fyller din kalender med kunder — du filmar. 3 500 kr per inspelning, exklusivt per stad.">
+  <title>Syns Nu Franchise | Äg restaurangmarknadsföringen i din stad</title>
+  <meta name="description" content="Bli partner till Sveriges största marknadsföringsbyrå för restauranger. Vi fyller din kalender med kunder, du filmar. 3 500 kr per inspelning, exklusivt per stad.">
   <meta name="robots" content="noindex, nofollow">
-  <meta property="og:title" content="Syns Nu Franchise — Bli partner i din stad">
-  <meta property="og:description" content="Vi fyller din kalender med restaurangkunder. Du filmar. Vi sköter resten.">
+  <link rel="canonical" href="https://www.synsnumedia.se/franchise">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Syns Nu Media">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="Syns Nu Franchise | Bli partner i din stad">
+  <meta property="og:description" content="Vi fyller din kalender med restaurangkunder. Du filmar. Vi sköter resten.">
+  <meta property="og:url" content="https://www.synsnumedia.se/franchise">
+  <meta property="og:image" content="https://www.synsnumedia.se/assets/media/tjanst/bevis-fluffy.webp">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/global.css">
   <link rel="stylesheet" href="css/pages.css">
   <link rel="stylesheet" href="css/v3.css">
+  <link rel="stylesheet" href="css/tjanst.css">
+  <link rel="stylesheet" href="css/sidor.css">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-
-  <style>
-    /* ───────── Franchise-sida — SaaS-polish ovanpå designsystemet ───────── */
-    .fr-hero{
-      position:relative; overflow:hidden;
-      padding: calc(var(--nav-h) + clamp(48px,7vw,96px)) 0 clamp(56px,7vw,104px);
-      background:
-        radial-gradient(60% 50% at 50% 0%, rgba(26,115,232,.08), transparent 70%),
-        linear-gradient(180deg, var(--g-blue-50) 0%, var(--bg) 60%);
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hur ser avtalet ut?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vi börjar med en testperiod på 3 månader, utan uppsägningstid efter den. Därefter löpande samarbete med 3 månaders uppsägning."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Får jag ta egna restaurangkunder vid sidan om?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nej. Alla restaurangkunder går under Syns Nu. Alla icke-restaurangkunder vi fångar upp i ditt område går däremot rakt till dig."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kan flera byråer få samma stad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nej. Vi jobbar bara med en byrå per område. När din stad är tagen är den tagen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vem betalar marknadsföringen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vi. Syns Nu står för varumärket, kundanskaffningen och annonsbudgeten."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hur många kunder kan jag ta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Målet är 20 återkommande kunder i månaden. Vi börjar smått och rampar upp tillsammans, och klarar du fler tar du gärna fler."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vad händer när jag har anmält mitt intresse?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vi återkommer inom 24 timmar och bokar ett möte där vi går igenom allt tillsammans. Du ställer dina frågor, vi ställer våra. Inga förpliktelser."
+      }
     }
-    .fr-hero__grid{
-      position:absolute; inset:0; z-index:0; pointer-events:none;
-      background-image:
-        linear-gradient(to right, rgba(15,15,16,.035) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(15,15,16,.035) 1px, transparent 1px);
-      background-size:56px 56px;
-      mask-image:linear-gradient(180deg,#000,transparent 75%);
-    }
-    .fr-hero__inner{position:relative; z-index:1; max-width:920px; text-align:center; margin:0 auto;}
-    .fr-hero h1{
-      font-size:clamp(2.2rem,5vw,3.85rem); line-height:1.05; letter-spacing:-0.03em;
-      font-weight:800; margin:1.25rem 0 0;
-      hyphens:manual; -webkit-hyphens:manual; text-wrap:balance;
-    }
-    .fr-hero__sub{
-      font-size:clamp(1.05rem,1.6vw,1.3rem); color:var(--text-2);
-      max-width:640px; margin:1.5rem auto 0; line-height:1.6;
-    }
-    .fr-hero__cta{display:flex; gap:.75rem; justify-content:center; flex-wrap:wrap; margin-top:2.25rem;}
-    .fr-trust{
-      display:flex; flex-wrap:wrap; justify-content:center; gap:.75rem 2rem;
-      margin-top:2.5rem; color:var(--text-3); font-weight:600; font-size:.9rem;
-    }
-    .fr-trust span{display:inline-flex; align-items:center; gap:.5rem;}
-    .fr-trust svg{color:var(--g-blue);}
-
-    /* Stats band */
-    .fr-stats{display:grid; grid-template-columns:repeat(4,1fr); gap:1.25rem;}
-    .fr-stat{
-      background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.14); border-radius:var(--r-xl);
-      padding:1.75rem 1.5rem; text-align:center;
-    }
-    .fr-stat strong{display:block; color:#fff; font-size:clamp(2rem,3.4vw,2.9rem); font-weight:800; letter-spacing:-0.03em; line-height:1;}
-    .fr-stat span{display:block; margin-top:.5rem; color:rgba(255,255,255,.6); font-size:.9rem; font-weight:500;}
-
-    /* Mörka sektioner: gör accent-text läsbar (gradient-text renderar mörk → tvinga ljus) */
-    .section--dark .gradient-text,
-    .fr-upside .gradient-text{ color:#fff; -webkit-text-fill-color:#fff; background:none; }
-
-    /* Two-column model */
-    .fr-split{display:grid; grid-template-columns:1fr 1fr; gap:1.5rem;}
-    .fr-col{border-radius:var(--r-2xl); padding:clamp(1.75rem,3vw,2.5rem); border:1px solid var(--border);}
-    .fr-col--us{background:var(--bg-dark); color:#fff; border-color:transparent;}
-    .fr-col--you{background:var(--bg); box-shadow:var(--shadow-sm);}
-    .fr-col h3{font-size:1.4rem; margin-bottom:1.25rem; font-weight:700;}
-    .fr-col--us h3{color:#fff;}
-    .fr-col ul{list-style:none; padding:0; margin:0; display:grid; gap:.85rem;}
-    .fr-col li{display:flex; gap:.65rem; align-items:flex-start; font-size:1rem; line-height:1.45;}
-    .fr-col--us li{color:rgba(255,255,255,.82);}
-    .fr-col--you li{color:var(--text-2);}
-    .fr-col li svg{flex:none; margin-top:.15rem;}
-    .fr-col--us li svg{color:#7Fb0F5;}
-    .fr-col--you li svg{color:var(--g-blue);}
-
-    /* Bento — vad du får */
-    .fr-bento{display:grid; grid-template-columns:repeat(3,1fr); gap:1.25rem;}
-    .fr-bento .card-pad{
-      background:var(--bg); border:1px solid var(--border); border-radius:var(--r-xl);
-      padding:1.75rem; box-shadow:var(--shadow-xs);
-      transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
-    }
-    .fr-bento .card-pad:hover{transform:translateY(-3px); box-shadow:var(--shadow-md); border-color:var(--border-strong);}
-    .fr-bento h4{font-size:1.1rem; font-weight:700; margin:.85rem 0 .4rem;}
-    .fr-bento p{color:var(--text-3); font-size:.95rem; line-height:1.55;}
-    .fr-ico{width:42px; height:42px; border-radius:var(--r-md); display:grid; place-items:center; background:var(--g-blue-50); color:var(--g-blue);}
-
-    /* Economics highlight */
-    .fr-econ{
-      display:grid; grid-template-columns:repeat(3,1fr); gap:1.25rem; align-items:stretch;
-    }
-    .fr-econ__card{
-      border-radius:var(--r-2xl); padding:clamp(1.75rem,3vw,2.5rem); text-align:center;
-      border:1px solid var(--border); background:var(--bg);
-    }
-    .fr-econ__card--hero{background:var(--g-gradient); color:#fff; border-color:transparent; box-shadow:var(--shadow-lg);}
-    .fr-econ__num{font-size:clamp(2.4rem,4.5vw,3.4rem); font-weight:800; letter-spacing:-0.03em; line-height:1;}
-    .fr-econ__lbl{margin-top:.6rem; color:var(--text-3); font-weight:500;}
-    .fr-econ__card--hero .fr-econ__lbl{color:rgba(255,255,255,.85);}
-
-    /* Steps */
-    .fr-steps{display:grid; grid-template-columns:repeat(4,1fr); gap:1.25rem; counter-reset:s;}
-    .fr-step{background:var(--bg); border:1px solid var(--border); border-radius:var(--r-xl); padding:1.75rem;}
-    .fr-step__n{
-      width:36px; height:36px; border-radius:var(--r-pill); background:var(--text); color:#fff;
-      display:grid; place-items:center; font-weight:700; font-size:.95rem; margin-bottom:1rem;
-    }
-    .fr-step h4{font-size:1.05rem; font-weight:700; margin-bottom:.35rem;}
-    .fr-step p{color:var(--text-3); font-size:.92rem; line-height:1.5;}
-
-    /* Checklist (who we look for / terms) */
-    .fr-check{display:grid; gap:.9rem; margin-top:1.5rem;}
-    .fr-check li{display:flex; gap:.7rem; align-items:flex-start; font-size:1.05rem; color:var(--text-2); line-height:1.45;}
-    .fr-check svg{flex:none; margin-top:.2rem; color:var(--g-blue);}
-
-    /* Upside / dotterbolag band */
-    .fr-upside{
-      background:var(--bg-dark); color:#fff; border-radius:var(--r-2xl);
-      padding:clamp(2rem,4vw,3.5rem); text-align:center;
-      position:relative; overflow:hidden;
-    }
-    .fr-upside::before{
-      content:""; position:absolute; inset:0;
-      background:radial-gradient(60% 80% at 50% 0%, rgba(139,92,246,.25), transparent 65%);
-      pointer-events:none;
-    }
-    .fr-upside > *{position:relative;}
-    .fr-upside h2{color:#fff;}
-    .fr-upside p{color:rgba(255,255,255,.8); max-width:620px; margin:1rem auto 0; font-size:1.05rem; line-height:1.6;}
-    .fr-upside__flow{display:inline-flex; align-items:center; gap:1rem; margin-top:1.75rem; flex-wrap:wrap; justify-content:center;}
-    .fr-pill{background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.16); border-radius:var(--r-pill); padding:.6rem 1.25rem; font-weight:600;}
-    .fr-pill--bright{background:#fff; color:var(--text); border-color:#fff;}
-
-    /* Form intro layout */
-    .fr-formgrid{display:grid; grid-template-columns:1fr 1fr; gap:clamp(1.5rem,4vw,3.5rem); align-items:start;}
-    .fr-formgrid .fr-check{margin-top:1.75rem;}
-
-    .section-head{max-width:680px; margin:0 auto clamp(2.5rem,4vw,3.5rem); text-align:center;}
-    .section-head--left{text-align:left; margin-left:0;}
-    .section-head p{color:var(--text-3); font-size:1.05rem; margin-top:.85rem; line-height:1.6;}
-
-    @media (max-width:900px){
-      .fr-stats{grid-template-columns:repeat(2,1fr);}
-      .fr-split{grid-template-columns:1fr;}
-      .fr-bento{grid-template-columns:1fr 1fr;}
-      .fr-econ{grid-template-columns:1fr;}
-      .fr-steps{grid-template-columns:1fr 1fr;}
-      .fr-formgrid{grid-template-columns:1fr;}
-    }
-    @media (max-width:560px){
-      .fr-stats,.fr-bento,.fr-steps{grid-template-columns:1fr;}
-    }
-  </style>
+  ]
+}
+  </script>
 </head>
 <body>
 
@@ -192,7 +114,7 @@
     </div>
     <div class="nav__cta">
       <a href="https://synsnumedia.com/portal/login" class="nav__login" target="_blank" rel="noopener">Logga in</a>
-      <a href="#intresse" class="btn btn--blue btn--sm">Anmäl ditt intresse</a>
+      <a href="kontakt.html" class="btn btn--kontakt btn--sm">Kontakt</a>
     </div>
     <button id="hamburger" aria-label="Öppna meny" aria-expanded="false" aria-controls="mobile-menu">
       <span></span><span></span><span></span>
@@ -211,344 +133,405 @@
     <a href="jobb.html">Jobb</a>
     <a href="kontakt.html">Kontakt</a>
   </nav>
-  <a href="#intresse" class="btn btn--blue">Anmäl ditt intresse</a>
-  <a href="https://synsnumedia.com/portal/login" target="_blank" rel="noopener" class="btn btn--ghost">Logga in</a>
+  <div class="mobile-menu__knappar"><a href="kontakt.html" class="btn btn--kontakt">Kontakt</a><a href="https://synsnumedia.com/portal/login" target="_blank" rel="noopener" class="btn btn--ghost">Logga in</a></div>
 </div>
 
-<!-- HERO -->
-<section class="fr-hero">
-  <div class="fr-hero__grid" aria-hidden="true"></div>
-  <div class="container">
-    <div class="fr-hero__inner reveal">
-      <span class="eyebrow">Syns Nu Franchise</span>
-      <h1>Äg restaurang&shy;marknads&shy;föringen<br><span class="accent">i din stad</span></h1>
-      <p class="fr-hero__sub">Bli partner till Sveriges största marknadsföringsbyrå för restauranger. Vi fyller din kalender med kunder — du filmar. Vi sköter resten.</p>
-      <div class="fr-hero__cta">
-        <a href="#intresse" class="btn btn--blue btn--lg">Anmäl ditt intresse
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+<main id="main" class="tj sid">
+
+<!-- HERO: kundernas videor med riktiga visningssiffror, rubriken kommer in ord för ord -->
+<section class="tj-hero tj-hero--persika" id="hero" aria-label="Syns Nu Franchise">
+  <div class="tj-hero__bg" data-lager="0.18" aria-hidden="true"></div>
+  <div class="tj-hero__inner">
+    <div class="tj-hero__text" data-lager="-0.06">
+      <h1 class="tj-hero__h1 sid-avstav sid-fr-h1" data-ord>Äg restaurang&shy;marknads&shy;föringen <em class="accent">i din stad</em></h1>
+      <p class="tj-hero__lead tj-in" style="--d:520ms">Bli partner till Sveriges största marknadsföringsbyrå för restauranger. Vi fyller din kalender med kunder, du filmar. Vi sköter resten.</p>
+      <div class="tj-hero__cta tj-in" style="--d:640ms">
+        <a href="#intresse" class="pill-btn pill-btn--dark tj-knapp">
+          Anmäl ditt intresse
+          <span class="pill-btn__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </span>
         </a>
-        <a href="#modell" class="btn btn--ghost btn--lg">Se hur det funkar</a>
+        <a href="#modell" class="tj-lank">Se hur det funkar</a>
       </div>
-      <div class="fr-trust">
-        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> 200+ restauranger</span>
-        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> +30–50% i omsättning</span>
-        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Snart 3 år i branschen</span>
-      </div>
+      <p class="tj-hero__fakta tj-in" style="--d:760ms">200+ restauranger <span aria-hidden="true">·</span> +30–50% i omsättning <span aria-hidden="true">·</span> Snart 3&nbsp;år i&nbsp;branschen</p>
+    </div>
+
+    <div class="tj-hero__reels" aria-label="Videor vi gjort åt våra kunder, med visningar">
+      <figure class="tj-reel tj-reel--a" data-lager="0.10">
+        <div class="tj-reel__ram">
+          <video src="/assets/media/tjanst/reel-sushi.mp4" poster="/assets/media/tjanst/reel-sushi.webp" muted loop playsinline preload="none" width="540" height="960" aria-label="Två kreatörer provar sushi från Sushi Revolution i köpcentret"></video>
+        </div>
+        <figcaption class="sid-reel-etikett"><b>6,23M</b> <span>Sushi Revolution</span></figcaption>
+      </figure>
+      <figure class="tj-reel tj-reel--b" data-lager="-0.04">
+        <div class="tj-reel__ram">
+          <video src="/assets/media/tjanst/reel-pannkakor.mp4" poster="/assets/media/tjanst/reel-pannkakor.webp" muted loop playsinline autoplay preload="metadata" width="540" height="960" aria-label="Fluffiga pannkakor som spritsas med grädde hos Fluffy House"></video>
+        </div>
+        <figcaption class="sid-reel-etikett"><b>10,03M</b> <span>Fluffy House</span></figcaption>
+      </figure>
+      <figure class="tj-reel tj-reel--c" data-lager="0.20">
+        <div class="tj-reel__ram">
+          <video src="/assets/media/tjanst/reel-brams.mp4" poster="/assets/media/tjanst/reel-brams.webp" muted loop playsinline preload="none" width="540" height="960" aria-label="En burgare byggs med lökringar och ost hos Brams Burgers"></video>
+        </div>
+        <figcaption class="sid-reel-etikett"><b>4,25M</b> <span>Brams Burgers</span></figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<!-- VISION -->
-<section class="section">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Visionen</span>
-      <h2>Vi ska äga restaurangbranschens marknadsföring <span class="accent">i hela Sverige</span></h2>
-      <p>Vi har byggt motorn — varumärket, kunderna, systemen och annonsbudgeten. Nu öppnar vi upp den för byråer som vill äga sitt område tillsammans med oss.</p>
+<!-- VISIONEN OCH PROBLEMET: ett block, två delar -->
+<section class="sid-intro" aria-labelledby="vision-rubrik">
+  <div class="tj-wrap sid-intro__grid">
+    <div class="sid-intro__vision">
+      <h2 id="vision-rubrik" data-ord>Vi ska äga restaurang&shy;branschens marknadsföring <em class="accent">i hela Sverige</em></h2>
+      <p>Vi har byggt motorn: varumärket, kunderna, systemen och annonsbudgeten. Nu öppnar vi upp den för byråer som vill äga sitt område tillsammans med oss.</p>
     </div>
+    <aside class="sid-intro__problem reveal" aria-labelledby="problem-rubrik">
+      <h3 id="problem-rubrik">Din videograf är guld värd. <em class="accent">Men hen sitter och väntar.</em></h3>
+      <p>De flesta byråer har kompetensen och utrustningen men kämpar med samma sak: att fylla kalendern med nya, återkommande kunder. Tid och talang går till spillo mellan jobben.</p>
+    </aside>
   </div>
 </section>
 
-<!-- PROBLEM -->
-<section class="section section--soft">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Problemet</span>
-      <h2>Din videograf är guld värd. <span class="accent">Men hen sitter och väntar.</span></h2>
-      <p>De flesta byråer har kompetensen och utrustningen — men kämpar med samma sak: att fylla kalendern med nya, återkommande kunder. Tid och talang går till spillo mellan jobben.</p>
-    </div>
-  </div>
-</section>
-
-<!-- SOLUTION + MODEL -->
-<section class="section" id="modell">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Så funkar modellen</span>
-      <h2>Du sköter kameran. <span class="accent">Vi sköter resten.</span></h2>
+<!-- MODELLEN: vem gör vad -->
+<section class="sid-modell" id="modell" aria-labelledby="modell-rubrik">
+  <div class="tj-wrap">
+    <header class="tj-huvud">
+      <h2 id="modell-rubrik" data-ord>Du sköter kameran. <em class="accent">Vi sköter resten.</em></h2>
       <p>Med Syns Nu Franchise blir du vår lokala produktionsarm. Vi skickar kunderna, du levererar inspelningarna. Tänk det som att vi abonnerar på din videograf.</p>
-    </div>
-    <div class="fr-split reveal">
-      <div class="fr-col fr-col--us">
-        <h3>Syns Nu — motorn</h3>
-        <ul>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Varumärke och kundanskaffning</li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Annonsbudget — vi betalar marknadsföringen</li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> All administration och kundkontakt</li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> All redigering av bild och video</li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Manus, vinklar och scener inför varje inspelning</li>
+    </header>
+    <div class="sid-delning reveal-stagger">
+      <div class="sid-delning__kol sid-delning__kol--vi">
+        <h3>Syns Nu, motorn</h3>
+        <ul class="sid-bocklista sid-bocklista--ljus">
+          <li>Varumärke och kundanskaffning</li>
+          <li>Annonsbudget, vi betalar marknadsföringen</li>
+          <li>All administration och kundkontakt</li>
+          <li>All redigering av bild och video</li>
+          <li>Manus, vinklar och scener inför varje inspelning</li>
         </ul>
       </div>
-      <div class="fr-col fr-col--you">
-        <h3>Du — den lokala produktionsarmen</h3>
-        <ul>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Filmar på plats hos restaurangerna i ditt område</li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Dyker upp startklar — vi har förberett allt</li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Bär Syns Nu-arbetskläder — du blir Syns Nu lokalt</li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Får alla icke-restaurangkunder vi fångar i området</li>
+      <div class="sid-delning__kol sid-delning__kol--du">
+        <h3>Du, den lokala produktionsarmen</h3>
+        <ul class="sid-bocklista">
+          <li>Filmar på plats hos restaurangerna i ditt område</li>
+          <li>Dyker upp startklar, vi har förberett allt</li>
+          <li>Bär Syns Nu-arbetskläder, du blir Syns Nu lokalt</li>
+          <li>Får alla icke-restaurangkunder vi fångar i området</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- WHAT YOU GET -->
-<section class="section section--soft">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Vad du får</span>
-      <h2>Allt du behöver för att <span class="accent">växa stabilt</span></h2>
-    </div>
-    <div class="fr-bento reveal">
-      <div class="card-pad">
-        <div class="fr-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg></div>
-        <h4>Jämn ström av kunder</h4>
-        <p>Återkommande restaurangkunder varje månad — vi står för marknadsföringskostnaderna.</p>
-      </div>
-      <div class="card-pad">
-        <div class="fr-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
-        <h4>En fylld kalender</h4>
-        <p>Håll dina heltidsanställda i rullning istället för att de sitter och rullar tummarna.</p>
-      </div>
-      <div class="card-pad">
-        <div class="fr-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-        <h4>100% av övriga kunder</h4>
-        <p>Alla icke-restaurangkunder vi fångar upp i ditt område går rakt till dig.</p>
-      </div>
-      <div class="card-pad">
-        <div class="fr-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>
-        <h4>Noll administration</h4>
-        <p>Vi sköter all kundkontakt, all bokning och all redigering. Du fokuserar på filmningen.</p>
-      </div>
-      <div class="card-pad">
-        <div class="fr-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
-        <h4>Manus klara i förväg</h4>
-        <p>Vinklar, scener och manus är förberedda inför varje inspelning. Du kommer startklar.</p>
-      </div>
-      <div class="card-pad">
-        <div class="fr-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></div>
-        <h4>Syns Nu i fält</h4>
-        <p>Du representerar Syns Nu med våra arbetskläder — du blir varumärket i din stad.</p>
-      </div>
-    </div>
+<!-- VAD DU FÅR: tre staplade kort i stället för sex små -->
+<section class="tj-ingar" id="vad-du-far" aria-labelledby="far-rubrik">
+  <div class="tj-wrap">
+    <header class="tj-huvud">
+      <h2 id="far-rubrik" data-ord>Allt du behöver för att <em class="accent">växa stabilt</em></h2>
+    </header>
+
+    <ol class="tj-stack sid-stack">
+      <li class="tj-kort tj-kort--1">
+        <div class="tj-kort__yta">
+          <div class="tj-kort__text">
+            <div class="tj-kort__brod sid-par">
+              <div>
+                <h3>Jämn ström av kunder</h3>
+                <p>Återkommande restaurangkunder varje månad. Vi står för marknadsföringskostnaderna.</p>
+              </div>
+              <div>
+                <h4>En fylld kalender</h4>
+                <p>Håll dina heltidsanställda i rullning i stället för att de sitter och rullar tummarna.</p>
+              </div>
+            </div>
+          </div>
+          <div class="tj-kort__bild">
+            <img src="/assets/media/case-stekt-hero.webp" alt="Kö vid disken hos Stekt Burgers &amp; Stuff" width="1200" height="1500" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </li>
+      <li class="tj-kort tj-kort--2">
+        <div class="tj-kort__yta">
+          <div class="tj-kort__text">
+            <div class="tj-kort__brod sid-par">
+              <div>
+                <h3>Noll administration</h3>
+                <p>Vi sköter all kundkontakt, all bokning och all redigering. Du fokuserar på filmningen.</p>
+              </div>
+              <div>
+                <h4>Manus klara i förväg</h4>
+                <p>Vinklar, scener och manus är förberedda inför varje inspelning. Du kommer startklar.</p>
+              </div>
+            </div>
+          </div>
+          <div class="tj-kort__bild">
+            <img src="/assets/media/69ee70ce717d5dd4e12c2c26.webp" alt="Kock som skrattar i köket under en inspelningsdag" width="1200" height="1500" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </li>
+      <li class="tj-kort tj-kort--3">
+        <div class="tj-kort__yta">
+          <div class="tj-kort__text">
+            <div class="tj-kort__brod sid-par">
+              <div>
+                <h3>100% av övriga kunder</h3>
+                <p>Alla icke-restaurangkunder vi fångar upp i ditt område går rakt till dig.</p>
+              </div>
+              <div>
+                <h4>Syns Nu i fält</h4>
+                <p>Du representerar Syns Nu med våra arbetskläder. Du blir varumärket i din stad.</p>
+              </div>
+            </div>
+          </div>
+          <div class="tj-kort__bild">
+            <img src="/assets/media/69ee60bf05d4199001c2ffb6.webp" alt="Sushi Revolutions disk i köpcentret med gäster som beställer" width="1200" height="1500" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </li>
+    </ol>
   </div>
 </section>
 
-<!-- ECONOMICS -->
-<section class="section">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Ekonomin</span>
-      <h2>Vad du <span class="accent">tjänar</span></h2>
+<!-- SÅ GÅR DET TILL: fyra steg på en rad -->
+<section class="sid-steg" id="sa-gar-det-till" aria-labelledby="steg-rubrik">
+  <div class="tj-wrap">
+    <header class="tj-huvud">
+      <h2 id="steg-rubrik" data-ord>Noll administrativ <em class="accent">huvudvärk för dig</em></h2>
+    </header>
+    <ol class="sid-steg__lista reveal-stagger">
+      <li><span class="sid-steg__nr" aria-hidden="true">1</span><h3>Vi bokar kunderna</h3><p>Vi hittar tider i din kalender, precis som med en egen anställd.</p></li>
+      <li><span class="sid-steg__nr" aria-hidden="true">2</span><h3>Du filmar på plats</h3><p>Du dyker upp med utrustningen, förberedd med manus och vinklar.</p></li>
+      <li><span class="sid-steg__nr" aria-hidden="true">3</span><h3>Vi redigerar allt</h3><p>Du lämnar materialet till oss. Vi gör resten och levererar till kunden.</p></li>
+      <li><span class="sid-steg__nr" aria-hidden="true">4</span><h3>Vi växer ihop</h3><p>Vi utvärderar löpande tillsammans så att samarbetet håller över tid.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- EKONOMIN: bara siffrorna som redan stod på sidan -->
+<section class="tj-bevis" id="ekonomin" aria-labelledby="ekonomi-rubrik">
+  <div class="tj-wrap">
+    <header class="tj-huvud tj-huvud--ljus">
+      <h2 id="ekonomi-rubrik" data-ord>Vad du <em class="accent">tjänar</em></h2>
       <p>Vi börjar smått och rampar upp tillsammans. Klarar du fler än 20 kunder i månaden? Ta gärna fler.</p>
-    </div>
-    <div class="fr-econ reveal">
-      <div class="fr-econ__card">
-        <div class="fr-econ__num">3 500 kr</div>
-        <div class="fr-econ__lbl">per inspelning</div>
+    </header>
+    <ul class="tj-lista">
+      <li>
+        <div class="tj-rad tj-rad--fakta">
+          <span class="tj-rad__tal"><span data-tal="3500">3 500</span> kr</span>
+          <span class="tj-rad__namn">Per inspelning<small>Du filmar, vi har förberett manus och sköter redigeringen.</small></span>
+        </div>
+      </li>
+      <li>
+        <div class="tj-rad tj-rad--fakta">
+          <span class="tj-rad__tal">~<span data-tal="70000">70 000</span> kr</span>
+          <span class="tj-rad__namn">Per månad vid målet 20 återkommande kunder<small>Bara på filmningen.</small></span>
+        </div>
+      </li>
+      <li>
+        <div class="tj-rad tj-rad--fakta">
+          <span class="tj-rad__tal"><span data-tal="100">100</span>%</span>
+          <span class="tj-rad__namn">Av alla icke-restaurangkunder<small>Som du får genom oss i ditt område.</small></span>
+        </div>
+      </li>
+    </ul>
+
+    <div class="sid-uppsida reveal">
+      <div>
+        <h3>Från partner <em class="accent">till delägare</em></h3>
+        <p>Presterar du? Då startar vi ett gemensamt dotterbolag i ditt område. Du fakturerar 2 500 kr per inspelning och vi delar 50/50 på all vinst i bolaget.</p>
       </div>
-      <div class="fr-econ__card fr-econ__card--hero">
-        <div class="fr-econ__num">~70 000 kr</div>
-        <div class="fr-econ__lbl">per månad vid målet 20 återkommande kunder — bara på filmningen</div>
-      </div>
-      <div class="fr-econ__card">
-        <div class="fr-econ__num">100%</div>
-        <div class="fr-econ__lbl">av alla icke-restaurangkunder du får genom oss</div>
-      </div>
+      <p class="sid-uppsida__flode" aria-label="Från leverantör till delägare">
+        <span>Leverantör</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        <span class="sid-uppsida__mal">Delägare</span>
+      </p>
     </div>
   </div>
 </section>
 
-<!-- PROOF -->
-<section class="section section--dark">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow" style="color:var(--text);">Varför Syns Nu</span>
-      <h2 style="color:#fff;">Det här är ingen idé. <span class="accent">Det är ett bevisat system.</span></h2>
-    </div>
-    <div class="fr-stats reveal">
-      <div class="fr-stat"><strong>200+</strong><span>restauranger i hela Sverige</span></div>
-      <div class="fr-stat"><strong>+30–50%</strong><span>i omsättning i snitt</span></div>
-      <div class="fr-stat"><strong>~3 år</strong><span>i restaurangbranschen</span></div>
-      <div class="fr-stat"><strong>KK</strong><span>vårt egna system som styr allt</span></div>
-    </div>
-    <p class="reveal" style="text-align:center; color:rgba(255,255,255,.6); margin-top:2rem; font-size:.95rem;">Bakom kunder som Brams Burgers, Stekt, Fluffy House med flera.</p>
-  </div>
-</section>
-
-<!-- HOW IT WORKS -->
-<section class="section section--soft">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Så går det till</span>
-      <h2>Noll administrativ <span class="accent">huvudvärk för dig</span></h2>
-    </div>
-    <div class="fr-steps reveal">
-      <div class="fr-step">
-        <div class="fr-step__n">1</div>
-        <h4>Vi bokar kunderna</h4>
-        <p>Vi hittar tider i din kalender — precis som med en egen anställd.</p>
-      </div>
-      <div class="fr-step">
-        <div class="fr-step__n">2</div>
-        <h4>Du filmar på plats</h4>
-        <p>Du dyker upp med utrustningen, förberedd med manus och vinklar.</p>
-      </div>
-      <div class="fr-step">
-        <div class="fr-step__n">3</div>
-        <h4>Vi redigerar allt</h4>
-        <p>Du lämnar materialet till oss — vi gör resten och levererar till kunden.</p>
-      </div>
-      <div class="fr-step">
-        <div class="fr-step__n">4</div>
-        <h4>Vi växer ihop</h4>
-        <p>Vi utvärderar löpande tillsammans så samarbetet håller över tid.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- EXCLUSIVITY -->
-<section class="section">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Exklusivt per område</span>
-      <h2>En partner <span class="accent">per stad</span></h2>
-      <p>Vi jobbar bara med en byrå per område. När din stad är tagen är den tagen. Du äger din region — och växer med oss i den.</p>
-    </div>
-  </div>
-</section>
-
-<!-- UPSIDE -->
-<section class="section section--soft">
-  <div class="container">
-    <div class="fr-upside reveal">
-      <span class="eyebrow" style="color:var(--text);">Den långsiktiga uppsidan</span>
-      <h2>Från partner <span class="accent">till delägare</span></h2>
-      <p>Presterar du? Då startar vi ett gemensamt dotterbolag i ditt område. Du fakturerar 2 500 kr per inspelning och vi delar 50/50 på all vinst i bolaget.</p>
-      <div class="fr-upside__flow">
-        <span class="fr-pill">Leverantör</span>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        <span class="fr-pill fr-pill--bright">Delägare</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- WHO WE LOOK FOR -->
-<section class="section">
-  <div class="container">
-    <div class="split-grid split-grid--start">
-      <div class="reveal">
-        <span class="eyebrow">Vem vi söker</span>
-        <h2>Är det här <span class="accent">du?</span></h2>
-        <p style="color:var(--text-3); margin-top:1rem; font-size:1.05rem; line-height:1.6;">Vi letar efter rätt partner — inte flest partners. Känner du igen dig är det dig vi vill prata med.</p>
-      </div>
-      <ul class="fr-check reveal">
-        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> En halvt etablerad byrå som kan sin sak och vill växa</li>
-        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Ett team på runt tre personer — med någon som bara vill snurra inspelningar</li>
-        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> En videograf bekväm med både telefon och kamera</li>
-        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Någon som vill ha återkommande kunder utan den administrativa bördan</li>
+<!-- VEM DET PASSAR + EN PARTNER PER STAD -->
+<section class="sid-vem" id="vem" aria-labelledby="vem-rubrik">
+  <div class="tj-wrap sid-vem__grid">
+    <div class="sid-vem__text">
+      <h2 id="vem-rubrik" data-ord>Är det här <em class="accent">du?</em></h2>
+      <p>Vi letar efter rätt partner, inte flest partners. Känner du igen dig är det dig vi vill prata med.</p>
+      <ul class="sid-vem__lista">
+        <li>En halvt etablerad byrå som kan sin sak och vill växa</li>
+        <li>Ett team på runt tre personer, med någon som bara vill snurra inspelningar</li>
+        <li>En videograf bekväm med både telefon och kamera</li>
+        <li>Någon som vill ha återkommande kunder utan den administrativa bördan</li>
       </ul>
     </div>
+    <aside class="sid-stad reveal" aria-labelledby="stad-rubrik">
+      <h3 id="stad-rubrik">En partner <em class="accent">per stad</em></h3>
+      <p>Vi jobbar bara med en byrå per område. När din stad är tagen är den tagen. Du äger din region och växer med oss i den.</p>
+      <a href="#intresse" class="pill-btn pill-btn--dark tj-knapp">
+        Säkra din stad
+        <span class="pill-btn__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </aside>
   </div>
 </section>
 
-<!-- TERMS -->
-<section class="section section--soft">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Villkoren</span>
-      <h2>Enkelt och <span class="accent">rättvist</span></h2>
-    </div>
-    <ul class="fr-check reveal" style="max-width:680px; margin-inline:auto;">
-      <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Vi börjar med en testperiod på 3 månader — ingen uppsägningstid efter den.</li>
-      <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Därefter löpande samarbete med 3 månaders uppsägning.</li>
-      <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Alla restaurangkunder går under Syns Nu — du tar inga egna vid sidan om.</li>
+<!-- BEVIS: kundernas siffror + det som stod i den gamla siffer-raden -->
+<section class="tj-bevis" id="resultat" aria-labelledby="bevis-rubrik">
+  <div class="tj-wrap">
+    <header class="tj-huvud tj-huvud--ljus">
+      <h2 id="bevis-rubrik" data-ord>Det här är ingen idé. <em class="accent">Det är ett bevisat system.</em></h2>
+      <p>Bakom kunder som Brams Burgers, Stekt, Fluffy House med flera. Visningar på TikTok och Instagram, hela historien finns i varje kundcase.</p>
+    </header>
+    <ul class="tj-lista">
+      <li>
+        <a class="tj-rad" href="case-fluffy-house.html">
+          <img class="tj-rad__bild" src="/assets/media/tjanst/bevis-fluffy.webp" alt="" width="400" height="500" loading="lazy" decoding="async">
+          <span class="tj-rad__tal"><span data-tal="10.03" data-dec="2">10,03</span>M</span>
+          <span class="tj-rad__namn">Fluffy House<small>visningar, sep 2025 till nov 2026</small></span>
+          <span class="tj-rad__pil" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </a>
+      </li>
+      <li>
+        <a class="tj-rad" href="case-brams-burgers.html">
+          <img class="tj-rad__bild" src="/assets/media/tjanst/bevis-brams.webp" alt="" width="400" height="500" loading="lazy" decoding="async">
+          <span class="tj-rad__tal"><span data-tal="4.25" data-dec="2">4,25</span>M</span>
+          <span class="tj-rad__namn">Brams Burgers<small>visningar, aug 2025 till nov 2026</small></span>
+          <span class="tj-rad__pil" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </a>
+      </li>
+      <li>
+        <a class="tj-rad" href="case-stekt.html">
+          <img class="tj-rad__bild" src="/assets/media/tjanst/bevis-stekt.webp" alt="" width="400" height="500" loading="lazy" decoding="async">
+          <span class="tj-rad__tal"><span data-tal="3.82" data-dec="2">3,82</span>M</span>
+          <span class="tj-rad__namn">Stekt Burgers &amp; Stuff<small>visningar på TikTok och Instagram Reels</small></span>
+          <span class="tj-rad__pil" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </a>
+      </li>
     </ul>
+    <dl class="sid-fakta">
+      <div><dt>200+</dt><dd>restauranger i hela Sverige</dd></div>
+      <div><dt>+30–50%</dt><dd>i omsättning i snitt</dd></div>
+      <div><dt>~3 år</dt><dd>i restaurangbranschen</dd></div>
+      <div><dt>KK</dt><dd>vårt egna system som styr allt</dd></div>
+    </dl>
   </div>
 </section>
 
-<!-- INTEREST FORM -->
-<section class="section" id="intresse">
-  <div class="container">
-    <div class="fr-formgrid">
-      <div class="reveal">
-        <span class="eyebrow">Nästa steg</span>
-        <h2>Ta din <span class="accent">stad</span></h2>
-        <p style="color:var(--text-2); margin-top:1rem; font-size:1.05rem; line-height:1.6;">Fyll i en intresseanmälan så bokar vi ett möte och går igenom allt tillsammans — du ställer dina frågor, vi ställer våra.</p>
-        <ul class="fr-check">
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Ett område per byrå — säkra ditt först</li>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Inga förpliktelser — bara ett samtal</li>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Vi återkommer inom 24 timmar</li>
-        </ul>
-      </div>
+<!-- FRÅGOR: svaren kommer från villkoren och texterna som stod på sidan -->
+<section class="tj-faq" id="fragor" aria-labelledby="faq-rubrik">
+  <div class="tj-wrap tj-faq__grid">
+    <div class="tj-faq__intro">
+      <h2 id="faq-rubrik" data-ord>Vanliga <em class="accent">frågor</em></h2>
+      <p>Hittar du inte svaret? Ring oss på <a href="tel:+46708425833">070-842 58 33</a> eller mejla <a href="mailto:info@synsnumedia.se">info@synsnumedia.se</a>.</p>
+    </div>
+    <div class="tj-faq__lista">
+      <details class="tj-fraga">
+        <summary>Hur ser avtalet ut?</summary>
+        <div class="tj-fraga__svar"><p>Vi börjar med en testperiod på 3 månader, utan uppsägningstid efter den. Därefter löpande samarbete med 3 månaders uppsägning.</p></div>
+      </details>
+      <details class="tj-fraga">
+        <summary>Får jag ta egna restaurangkunder vid sidan om?</summary>
+        <div class="tj-fraga__svar"><p>Nej. Alla restaurangkunder går under Syns Nu. Alla icke-restaurangkunder vi fångar upp i ditt område går däremot rakt till dig.</p></div>
+      </details>
+      <details class="tj-fraga">
+        <summary>Kan flera byråer få samma stad?</summary>
+        <div class="tj-fraga__svar"><p>Nej. Vi jobbar bara med en byrå per område. När din stad är tagen är den tagen.</p></div>
+      </details>
+      <details class="tj-fraga">
+        <summary>Vem betalar marknadsföringen?</summary>
+        <div class="tj-fraga__svar"><p>Vi. Syns Nu står för varumärket, kundanskaffningen och annonsbudgeten.</p></div>
+      </details>
+      <details class="tj-fraga">
+        <summary>Hur många kunder kan jag ta?</summary>
+        <div class="tj-fraga__svar"><p>Målet är 20 återkommande kunder i månaden. Vi börjar smått och rampar upp tillsammans, och klarar du fler tar du gärna fler.</p></div>
+      </details>
+      <details class="tj-fraga">
+        <summary>Vad händer när jag har anmält mitt intresse?</summary>
+        <div class="tj-fraga__svar"><p>Vi återkommer inom 24 timmar och bokar ett möte där vi går igenom allt tillsammans. Du ställer dina frågor, vi ställer våra. Inga förpliktelser.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
 
-      <div class="contact-form-box reveal">
-        <h3>Anmäl ditt intresse</h3>
-        <p style="color: var(--text-3); font-size: 0.9375rem; margin-top: -0.75rem; margin-bottom: 1.5rem;">Berätta lite om din byrå så hör vi av oss.</p>
-        <form class="lead-form" method="POST">
-          <input type="hidden" name="_subject" value="Ny franchise-intresseanmälan">
-          <input type="hidden" name="source" value="franchise">
-          <div class="form-row">
-            <div class="form-group">
-              <label class="form-label">Namn</label>
-              <input type="text" name="namn" class="form-input" placeholder="Ditt namn" required>
-            </div>
-            <div class="form-group">
-              <label class="form-label">Byråns namn</label>
-              <input type="text" name="byra" class="form-input" placeholder="Din byrå" required>
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label class="form-label">E-post</label>
-              <input type="email" name="email" class="form-input" placeholder="du@byra.se" required>
-            </div>
-            <div class="form-group">
-              <label class="form-label">Telefon</label>
-              <input type="tel" name="telefon" class="form-input" placeholder="070 000 00 00">
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label class="form-label">Stad / område</label>
-              <input type="text" name="stad" class="form-input" placeholder="Var finns ni?" required>
-            </div>
-            <div class="form-group">
-              <label class="form-label">Antal i teamet</label>
-              <select name="team" class="form-input">
-                <option value="">Välj...</option>
-                <option>Bara jag</option>
-                <option>2–3 personer</option>
-                <option>4–6 personer</option>
-                <option>7+ personer</option>
-              </select>
-            </div>
+<!-- INTRESSEANMÄLAN: samma formulär, fält och mottagare som förut -->
+<section class="tj-priser sid-ansok" id="intresse" aria-labelledby="intresse-rubrik">
+  <div class="tj-wrap sid-formgrid">
+    <div class="sid-formgrid__intro">
+      <h2 id="intresse-rubrik" data-ord>Ta din <em class="accent">stad</em></h2>
+      <p>Fyll i en intresseanmälan så bokar vi ett möte och går igenom allt tillsammans. Du ställer dina frågor, vi ställer våra.</p>
+      <ul class="sid-bocklista">
+        <li>Ett område per byrå, säkra ditt först</li>
+        <li>Inga förpliktelser, bara ett samtal</li>
+        <li>Vi återkommer inom 24 timmar</li>
+      </ul>
+    </div>
+
+    <div class="tj-form">
+      <h3>Anmäl ditt intresse</h3>
+      <p class="tj-form__intro">Berätta lite om din byrå så hör vi av oss.</p>
+      <form class="lead-form" method="POST">
+        <input type="hidden" name="_subject" value="Ny franchise-intresseanmälan">
+        <input type="hidden" name="source" value="franchise">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="fr-namn">Namn</label>
+            <input type="text" id="fr-namn" name="namn" class="form-input" placeholder="Ditt namn" autocomplete="name" required>
           </div>
           <div class="form-group">
-            <label class="form-label">Har ni en videograf/fotograf?</label>
-            <select name="videograf" class="form-input">
+            <label class="form-label" for="fr-byra">Byråns namn</label>
+            <input type="text" id="fr-byra" name="byra" class="form-input" placeholder="Din byrå" autocomplete="organization" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="fr-email">E-post</label>
+            <input type="email" id="fr-email" name="email" class="form-input" placeholder="du@byra.se" autocomplete="email" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="fr-telefon">Telefon</label>
+            <input type="tel" id="fr-telefon" name="telefon" class="form-input" placeholder="070 000 00 00" autocomplete="tel">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="fr-stad">Stad / område</label>
+            <input type="text" id="fr-stad" name="stad" class="form-input" placeholder="Var finns ni?" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="fr-team">Antal i teamet</label>
+            <select id="fr-team" name="team" class="form-input">
               <option value="">Välj...</option>
-              <option>Ja — bekväm med både telefon och kamera</option>
-              <option>Ja — främst kamera</option>
-              <option>Ja — främst telefon</option>
-              <option>Nej, men vi kan lösa det</option>
+              <option>Bara jag</option>
+              <option>2–3 personer</option>
+              <option>4–6 personer</option>
+              <option>7+ personer</option>
             </select>
           </div>
-          <div class="form-group">
-            <label class="form-label">Berätta kort om din byrå</label>
-            <textarea name="meddelande" class="form-input" rows="4" placeholder="Vilka kunder har ni idag, vad vill ni uppnå, och varför passar Syns Nu Franchise er?"></textarea>
-          </div>
-          <button type="submit" class="btn btn--blue btn--lg" style="width:100%;">Skicka intresseanmälan
-            <svg class="icon icon--arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </button>
-          <p style="font-size: 0.75rem; color: var(--text-3); text-align: center; margin-top: 0.75rem;">Vi återkommer inom 24 timmar · Inga förpliktelser</p>
-        </form>
-      </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="fr-videograf">Har ni en videograf/fotograf?</label>
+          <select id="fr-videograf" name="videograf" class="form-input">
+            <option value="">Välj...</option>
+            <option>Ja — bekväm med både telefon och kamera</option>
+            <option>Ja — främst kamera</option>
+            <option>Ja — främst telefon</option>
+            <option>Nej, men vi kan lösa det</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="fr-meddelande">Berätta kort om din byrå</label>
+          <textarea id="fr-meddelande" name="meddelande" class="form-input" rows="4" placeholder="Vilka kunder har ni idag, vad vill ni uppnå, och varför passar Syns Nu Franchise er?"></textarea>
+        </div>
+        <button type="submit" class="tj-form__knapp">Skicka intresseanmälan
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+        <p class="tj-form__fot">Vi återkommer inom 24 timmar · Inga förpliktelser</p>
+      </form>
     </div>
   </div>
 </section>
+
+</main>
 
 <!-- FOOTER -->
 
@@ -611,5 +594,20 @@
 
 <script src="js/lead.js"></script>
 <script src="js/main.js"></script>
+<script src="js/tjanst.js"></script>
+<script>
+(function(){
+  var MAP={hero:["#hero","header",".hero"],om:["#om","#about",".about"],
+    meny:["#meny","#menu",".menu"],bilder:["#bilder","#galleri","#gallery",".gallery"],
+    kontakt:["#kontakt","#contact","footer"],stil:["body"],ovrigt:["body"]};
+  window.addEventListener("message",function(e){
+    var d=e.data||{}; if(d.type!=="granska-scroll") return;
+    var sels=MAP[d.section]||[]; for(var i=0;i<sels.length;i++){
+      var el=document.querySelector(sels[i]);
+      if(el){el.scrollIntoView({behavior:"smooth",block:"start"}); break;}
+    }
+  },false);
+})();
+</script>
 </body>
 </html>

@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="css/global.css">
   <link rel="stylesheet" href="css/pages.css">
   <link rel="stylesheet" href="css/v3.css">
-  <link rel="stylesheet" href="css/tjanst.css">
+  <link rel="stylesheet" href="css/sidor.css">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -74,7 +74,7 @@
 }
   </script>
 </head>
-<body>
+<body class="sid-pastell sid-tj-persika">
 
 <!-- NAV -->
 <nav id="nav" role="navigation" aria-label="Huvudnavigering">
@@ -131,306 +131,230 @@
   </div>
 </div>
 
-<main id="main" class="tj">
+<main id="main" class="sid-om sid-tj">
 
-<!-- HERO: tre menybilder som menykort (bild + rättens namn), tre lager i olika takt -->
-<section class="tj-hero tj-hero--persika" id="hero" aria-label="Menybilder för restauranger">
-  <div class="tj-hero__bg" data-lager="0.18" aria-hidden="true"></div>
-  <div class="tj-hero__inner">
-    <div class="tj-hero__text" data-lager="-0.06">
-      <h1 class="tj-hero__h1" data-ord>Menybilder <em class="accent">som säljer</em></h1>
-      <p class="tj-hero__lead tj-in" style="--d:520ms">Vi fotograferar rätterna på er meny, en och en. Bilder för Foodora, Wolt och Uber Eats, beställningen i Qopla, menyskärmarna och menyn på hemsidan.</p>
-      <div class="tj-hero__cta tj-in" style="--d:640ms">
-        <a href="#boka" class="pill-btn pill-btn--dark tj-knapp">
-          Boka matfotografering
-          <span class="pill-btn__arrow" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </span>
-        </a>
-        <a href="#pris" class="tj-lank">Se pris</a>
-      </div>
-      <p class="tj-hero__fakta tj-in" style="--d:760ms">8 000 kr <span aria-hidden="true">·</span> I studio eller på plats</p>
-    </div>
-
-    <div class="tj-hero__reels tj-hero__reels--meny" role="group" aria-label="Menybilder vi tagit åt Stekt Burger &amp; Stuff och O&amp;TAKI">
-      <figure class="tj-reel tj-reel--a" data-lager="0.10">
-        <div class="tj-reel__ram tj-menykort--svart">
-          <img src="/assets/media/tjanst/meny-korean-bowl.webp" alt="Korean Bowl mot svart bakgrund, menybild för O&amp;TAKI" width="720" height="720" decoding="async">
-          <span class="tj-menykort__namn" aria-hidden="true">Korean Bowl</span>
-        </div>
-      </figure>
-      <figure class="tj-reel tj-reel--b" data-lager="-0.04">
-        <div class="tj-reel__ram">
-          <img src="/assets/media/tjanst/meny-stekt-stekaren.webp" alt="Burgaren Stekaren mot vit bakgrund, menybild för Stekt Burger &amp; Stuff" width="720" height="720" decoding="async" fetchpriority="high">
-          <span class="tj-menykort__namn" aria-hidden="true">Stekaren</span>
-        </div>
-      </figure>
-      <figure class="tj-reel tj-reel--c" data-lager="0.20">
-        <div class="tj-reel__ram">
+<!-- RUBRIK + PÅSTÅENDE + PANEL (förlaga: vekst.se/services/strategy-development) -->
+<header class="sid-tj-topp" id="hero">
+  <div class="sid-om-wrap sid-tj-topp__grid">
+    <h1 class="sid-tj-h1">Mat&shy;fotografering för restauranger</h1>
+    <p class="sid-tj-pastaende">Menybilder som säljer.</p>
+  </div>
+  <div class="sid-om-wrap">
+    <div class="sid-tj-panel" role="group" aria-label="Menybilder vi tagit åt Stekt Burger &amp; Stuff och O&amp;TAKI">
+     <div class="sid-tj-trio sid-tj-trio--meny">
+      <figure class="sid-tj-lager sid-tj-lager--1">
+        <div class="sid-tj-menykort">
           <img src="/assets/media/tjanst/meny-stekt-go-biten.webp" alt="Burgaren Go'Biten mot vit bakgrund, menybild för Stekt Burger &amp; Stuff" width="720" height="720" decoding="async">
-          <span class="tj-menykort__namn" aria-hidden="true">Go'Biten</span>
+          <span aria-hidden="true">Go'Biten</span>
         </div>
       </figure>
+      <figure class="sid-tj-lager sid-tj-lager--2">
+        <div class="sid-tj-menykort">
+          <img src="/assets/media/tjanst/meny-korean-bowl.webp" alt="Korean Bowl mot svart bakgrund, menybild för O&amp;TAKI" width="720" height="720" decoding="async">
+          <span aria-hidden="true">Korean Bowl</span>
+        </div>
+      </figure>
+      <figure class="sid-tj-lager sid-tj-lager--3">
+        <div class="sid-tj-menykort">
+          <img src="/assets/media/tjanst/meny-stekt-stekaren.webp" alt="Burgaren Stekaren mot vit bakgrund, menybild för Stekt Burger &amp; Stuff" width="720" height="720" decoding="async" fetchpriority="high">
+          <span aria-hidden="true">Stekaren</span>
+        </div>
+      </figure>
+     </div>
     </div>
+  </div>
+</header>
+
+<!-- TVÅ STYCKEN -->
+<section class="sid-tj-text reveal" id="om" aria-label="Om tjänsten">
+  <div class="sid-om-wrap">
+    <p>Vi fotograferar rätterna på er meny, en och en. Bilder för Foodora, Wolt och Uber Eats, beställningen i Qopla, menyskärmarna och menyn på hemsidan.</p>
+    <p>Vi gör det enkelt att få bilder på rätterna till menyn. Ni bokar, vi sköter resten.</p>
+    <div class="sid-tj-handling">
+      <a class="sid-om-lank" href="#boka">Boka matfotografering <span aria-hidden="true">&rarr;</span></a>
+      <a class="sid-om-lank" href="#pris">Se pris <span aria-hidden="true">&rarr;</span></a>
+    </div>
+    <p class="sid-tj-fakta">8 000 kr <span aria-hidden="true">·</span> I studio eller på plats</p>
   </div>
 </section>
 
-<!-- SÅ GÅR DET TILL: staplade kort, steg och paketets innehåll i samma följd -->
-<section class="tj-ingar" id="ingar" aria-labelledby="ingar-rubrik">
-  <div class="tj-wrap">
-    <header class="tj-huvud">
-      <h2 id="ingar-rubrik" data-ord>Från beställning till <em class="accent">färdiga bilder.</em></h2>
-      <p>Vi gör det enkelt att få bilder på rätterna till menyn. Ni bokar, vi sköter resten.</p>
-    </header>
-
-    <ol class="tj-stack">
-      <li class="tj-kort tj-kort--1">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">01</span>
-            <div class="tj-kort__brod">
-              <h3>Beställning</h3>
-              <p>Fyll i formuläret så återkommer vi med en tid som passar er. Ni berättar vilka rätter på menyn som ska med, vi planerar resten.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild">
-            <img src="/assets/media/69ee5da79fe87a99942ade8c.webp" alt="Kocken på Falafelbaren skrattar i köket" width="1200" height="1500" loading="lazy" decoding="async">
-          </div>
-        </div>
-      </li>
-      <li class="tj-kort tj-kort--2">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">02</span>
-            <div class="tj-kort__brod">
-              <h3>Kreativ styling</h3>
-              <p>Vi tar hand om stylingen och ljuset så att varje rätt ser ut som den smakar. Ni ser bara till att maten ser bra ut.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild">
-            <img src="/assets/media/tjanst/meny-japansk-poke.webp" alt="Japanska Poké bowl med lax och avokado, menybild för O&amp;TAKI" width="1024" height="768" loading="lazy" decoding="async">
-          </div>
-        </div>
-      </li>
-      <li class="tj-kort tj-kort--3">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">03</span>
-            <div class="tj-kort__brod">
-              <h3>Fotografering i studio eller på plats</h3>
-              <p>Våra fotografer kommer till er restaurang, eller så fotograferar vi i studio. Alltid med professionell utrustning.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild">
-            <img src="/assets/media/tjanst/meny-fisk-bento.webp" alt="Fisk Bento låda fotograferad mot svart bakgrund, menybild för O&amp;TAKI" width="1024" height="768" loading="lazy" decoding="async">
-          </div>
-        </div>
-      </li>
-      <li class="tj-kort tj-kort--4">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">04</span>
-            <div class="tj-kort__brod">
-              <h3>Redigering och efterbehandling</h3>
-              <p>Varje bild redigeras innan ni får den, så att färger och ljus blir lika på alla rätter och menyn hänger ihop.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild">
-            <img src="/assets/media/tjanst/meny-lax-teriyaki.webp" alt="Lax Teriyaki i skål, menybild för O&amp;TAKI" width="1024" height="768" loading="lazy" decoding="async">
-          </div>
-        </div>
-      </li>
-      <li class="tj-kort tj-kort--5">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">05</span>
-            <div class="tj-kort__brod">
-              <h3>Snabb leverans</h3>
-              <p>Ni får de färdiga bilderna snabbt, redo för leveransapparna, beställningen, menyskärmarna och hemsidan.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild">
-            <img src="/assets/media/tjanst/meny-sushi-blandade-15.webp" alt="Sushi blandade 15 bitar, menybild för O&amp;TAKI" width="1024" height="768" loading="lazy" decoding="async">
-          </div>
-        </div>
-      </li>
-    </ol>
-  </div>
+<!-- VIT SEKTION: det som ingår som pil-lista, sedan priserna -->
+<div class="sid-tj-vit">
+<section class="sid-om-wrap" id="ingar" aria-labelledby="ingar-rubrik">
+  <h2 class="sid-tj-h2" id="ingar-rubrik">Så går det till</h2>
+  <ul class="sid-tj-pilar reveal">
+      <li>Beställning<span class="sid-tj-pilar__text">Fyll i formuläret så återkommer vi med en tid som passar er. Ni berättar vilka rätter på menyn som ska med, vi planerar resten.</span></li>
+      <li>Kreativ styling<span class="sid-tj-pilar__text">Vi tar hand om stylingen och ljuset så att varje rätt ser ut som den smakar. Ni ser bara till att maten ser bra ut.</span></li>
+      <li>Fotografering i studio eller på plats<span class="sid-tj-pilar__text">Våra fotografer kommer till er restaurang, eller så fotograferar vi i studio. Alltid med professionell utrustning.</span></li>
+      <li>Redigering och efterbehandling<span class="sid-tj-pilar__text">Varje bild redigeras innan ni får den, så att färger och ljus blir lika på alla rätter och menyn hänger ihop.</span></li>
+      <li>Snabb leverans<span class="sid-tj-pilar__text">Ni får de färdiga bilderna snabbt, redo för leveransapparna, beställningen, menyskärmarna och hemsidan.</span></li>
+  </ul>
 </section>
 
-<!-- BEVIS: riktiga menybilder, ett block per kund (ingen länk, inget case).
-     Ny kund: kopiera ett .tj-meny-kund-block, välj tj-bilder--vit eller tj-bilder--svart. -->
-<section class="tj-bevis" id="bilder" aria-labelledby="bevis-rubrik">
-  <div class="tj-wrap">
-    <header class="tj-huvud tj-huvud--ljus">
-      <h2 id="bevis-rubrik" data-ord>Menybilder från <em class="accent">riktiga menyer.</em></h2>
-      <p>Vi fotograferar varje rätt för sig, på den bakgrund som passar varumärket. Vit eller svart, samma ljus på hela menyn.</p>
-    </header>
-
-    <div class="tj-meny-kunder">
-      <section class="tj-meny-kund" aria-labelledby="kund-stekt">
-        <h3 class="tj-meny-kund__namn" id="kund-stekt">Menybilder för Stekt Burger&nbsp;&amp;&nbsp;Stuff <span>Vit bakgrund</span></h3>
-        <div class="tj-bilder tj-bilder--meny tj-bilder--vit">
-          <figure class="tj-bild">
-            <img src="/assets/media/tjanst/meny-stekt-tryffeln.webp" alt="Tryffeln mot vit bakgrund, menybild för Stekt Burger &amp; Stuff" width="720" height="720" loading="lazy" decoding="async">
-            <figcaption>Tryffeln</figcaption>
-          </figure>
-          <figure class="tj-bild">
-            <img src="/assets/media/tjanst/meny-stekt-triple-cheese.webp" alt="Triple Cheese mot vit bakgrund, menybild för Stekt Burger &amp; Stuff" width="720" height="720" loading="lazy" decoding="async">
-            <figcaption>Triple Cheese</figcaption>
-          </figure>
-          <figure class="tj-bild">
-            <img src="/assets/media/tjanst/meny-stekt-chili-cheese.webp" alt="Chili Cheese mot vit bakgrund, menybild för Stekt Burger &amp; Stuff" width="720" height="720" loading="lazy" decoding="async">
-            <figcaption>Chili Cheese</figcaption>
-          </figure>
-          <figure class="tj-bild">
-            <img src="/assets/media/tjanst/meny-stekt-chipoteln.webp" alt="Chipoteln mot vit bakgrund, menybild för Stekt Burger &amp; Stuff" width="720" height="720" loading="lazy" decoding="async">
-            <figcaption>Chipoteln</figcaption>
-          </figure>
-          <figure class="tj-bild">
-            <img src="/assets/media/tjanst/meny-stekt-crispy-chicken.webp" alt="Crispy Chicken mot vit bakgrund, menybild för Stekt Burger &amp; Stuff" width="720" height="720" loading="lazy" decoding="async">
-            <figcaption>Crispy Chicken</figcaption>
-          </figure>
-          <figure class="tj-bild">
-            <img src="/assets/media/tjanst/meny-stekt-halloumin.webp" alt="Halloumin mot vit bakgrund, menybild för Stekt Burger &amp; Stuff" width="720" height="720" loading="lazy" decoding="async">
-            <figcaption>Halloumin</figcaption>
-          </figure>
-          <figure class="tj-bild">
-            <img src="/assets/media/tjanst/meny-stekt-lokringar.webp" alt="Lökringar mot vit bakgrund, menybild för Stekt Burger &amp; Stuff" width="720" height="720" loading="lazy" decoding="async">
-            <figcaption>Lökringar</figcaption>
-          </figure>
-          <figure class="tj-bild">
-            <img src="/assets/media/tjanst/meny-stekt-sotpotatis-fries.webp" alt="Sötpotatis Fries mot vit bakgrund, menybild för Stekt Burger &amp; Stuff" width="720" height="720" loading="lazy" decoding="async">
-            <figcaption>Sötpotatis Fries</figcaption>
-          </figure>
+<section class="sid-om-wrap sid-tj-priser" id="pris" aria-labelledby="priser-rubrik">
+  <h2 class="sid-tj-h2" id="priser-rubrik">Komplett matfotografering för 8 000 kr</h2>
+  <p class="sid-tj-intro">Allt ni behöver för att få bilder på rätterna till menyn, i ett paket.</p>
+  <div class="sid-tj-paket sid-tj-paket--ett reveal">
+      <article class="sid-tj-pris">
+       <div>
+        <div class="sid-tj-pris__topp">
+          <h3 class="sid-tj-pris__namn">Matfotografering</h3>
+          <p class="sid-tj-pris__etikett">Komplett paket</p>
         </div>
-      </section>
-
-      <section class="tj-meny-kund" aria-labelledby="kund-otaki">
-        <h3 class="tj-meny-kund__namn" id="kund-otaki">Menybilder för O&amp;TAKI <span>Svart bakgrund</span></h3>
-        <div class="tj-bilder tj-bilder--meny tj-bilder--svart">
-          <figure class="tj-bild">
-            <img src="/assets/media/tjanst/meny-sushi-blandade-20.webp" alt="Sushi blandade 20 bitar mot svart bakgrund, menybild för O&amp;TAKI" width="1024" height="768" loading="lazy" decoding="async">
-            <figcaption>Sushi blandade 20 bitar</figcaption>
-          </figure>
-          <figure class="tj-bild">
-            <img src="/assets/media/tjanst/meny-california-roll.webp" alt="California Roll mot svart bakgrund, menybild för O&amp;TAKI" width="1024" height="768" loading="lazy" decoding="async">
-            <figcaption>California Roll</figcaption>
-          </figure>
-          <figure class="tj-bild">
-            <img src="/assets/media/tjanst/meny-bento.webp" alt="Bento låda mot svart bakgrund, menybild för O&amp;TAKI" width="1024" height="768" loading="lazy" decoding="async">
-            <figcaption>Bento låda</figcaption>
-          </figure>
-          <figure class="tj-bild">
-            <img src="/assets/media/tjanst/meny-philadelphia-roll.webp" alt="Philadelphia Roll mot svart bakgrund, menybild för O&amp;TAKI" width="1024" height="768" loading="lazy" decoding="async">
-            <figcaption>Philadelphia Roll</figcaption>
-          </figure>
-          <figure class="tj-bild">
-            <img src="/assets/media/tjanst/meny-halstrad-poke.webp" alt="Halstrad Poké bowl mot svart bakgrund, menybild för O&amp;TAKI" width="1024" height="768" loading="lazy" decoding="async">
-            <figcaption>Halstrad Poké bowl</figcaption>
-          </figure>
-          <figure class="tj-bild">
-            <img src="/assets/media/tjanst/meny-halstrad-lax.webp" alt="Halstrad lax mot svart bakgrund, menybild för O&amp;TAKI" width="1024" height="768" loading="lazy" decoding="async">
-            <figcaption>Halstrad lax</figcaption>
-          </figure>
-          <figure class="tj-bild">
-            <img src="/assets/media/tjanst/meny-yakitori.webp" alt="Yakitori mot svart bakgrund, menybild för O&amp;TAKI" width="1024" height="768" loading="lazy" decoding="async">
-            <figcaption>Yakitori</figcaption>
-          </figure>
-          <figure class="tj-bild">
-            <img src="/assets/media/tjanst/meny-varrullar.webp" alt="Vårrullar mot svart bakgrund, menybild för O&amp;TAKI" width="1024" height="768" loading="lazy" decoding="async">
-            <figcaption>Vårrullar</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <!-- Plats för nästa kund (Munchie Chicken): samma block som ovan. -->
-    </div>
-
-    <div class="tj-bevis__fot">
-      <a href="kundcase.html" class="pill-btn tj-knapp reveal">
-        Se alla kundcase
-        <span class="pill-btn__arrow" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- PRIS + BOKNING: samma paket och samma bokningsformulär (contact-form, samma fält) som tidigare -->
-<section class="tj-priser" id="pris" aria-labelledby="priser-rubrik">
-  <div class="tj-wrap">
-    <header class="tj-huvud tj-huvud--mitt">
-      <h2 id="priser-rubrik" data-ord>Komplett matfotografering <em class="accent">för 8 000 kr</em></h2>
-      <p>Allt ni behöver för att få bilder på rätterna till menyn, i ett paket.</p>
-    </header>
-
-    <div class="tj-paket tj-paket--ett">
-      <article class="tj-pris tj-pris--pro reveal">
-        <p class="tj-pris__etikett">Komplett paket</p>
-        <h3 class="tj-pris__namn">Matfotografering</h3>
-        <p class="tj-pris__belopp">8 000 <span>kr</span></p>
-        <ul class="tj-pris__lista">
+        <p class="sid-tj-pris__belopp">8 000 <span>kr</span></p>
+       </div>
+        <ul class="sid-tj-pris__lista">
           <li>Professionell matfotografering</li>
           <li>Kreativ styling av rätterna</li>
           <li>Snabb leverans av högkvalitativa bilder</li>
           <li>Redigering och efterbehandling</li>
           <li>Flexibel fotografering i studio eller på plats</li>
         </ul>
-        <a href="#boka" class="tj-pris__knapp">Boka fotografering</a>
+        <a class="sid-om-lank" href="#boka">Boka fotografering <span aria-hidden="true">&rarr;</span></a>
       </article>
+  </div>
+</section>
+</div>
 
-      <div class="tj-form reveal" id="boka">
-        <h3>Boka er matfotografering</h3>
-        <p class="tj-form__intro">Fyll i formuläret så återkommer vi inom 24 timmar med en tid som passar er.</p>
-        <form method="POST" class="contact-form">
-          <input type="hidden" name="source" value="hemsida">
-          <input type="hidden" name="tjanst" value="Matfotografering">
-          <input type="hidden" name="_subject" value="Ny matfotografering-lead">
-          <div class="form-row">
-            <div class="form-group">
-              <label class="form-label" for="first-name">Förnamn</label>
-              <input type="text" id="first-name" name="namn" class="form-input" required placeholder="Ditt förnamn" autocomplete="given-name">
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="last-name">Efternamn</label>
-              <input type="text" id="last-name" name="efternamn" class="form-input" required placeholder="Ditt efternamn" autocomplete="family-name">
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label class="form-label" for="email">E-post</label>
-              <input type="email" id="email" name="email" class="form-input" required placeholder="din@epost.se" autocomplete="email">
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="phone">Telefon</label>
-              <input type="tel" id="phone" name="telefon" class="form-input" placeholder="070-XXX XX XX" autocomplete="tel">
-            </div>
+<!-- BEVIS: riktiga menybilder, ett block per kund (ingen länk, inget case).
+     Ny kund: kopiera ett .sid-tj-meny-kund-block, med eller utan sid-tj-menybilder--vit. -->
+<section class="sid-tj-sek" id="bilder" aria-labelledby="bevis-rubrik">
+  <div class="sid-om-wrap">
+  <h2 class="sid-tj-h2" id="bevis-rubrik">Menybilder från riktiga menyer.</h2>
+  <p class="sid-tj-intro">Vi fotograferar varje rätt för sig, på den bakgrund som passar varumärket. Vit eller svart, samma ljus på hela menyn.</p>
+  <section class="sid-tj-meny-kund" aria-labelledby="kund-stekt">
+    <h3 id="kund-stekt">Menybilder för Stekt Burger&nbsp;&amp;&nbsp;Stuff <span>Vit bakgrund</span></h3>
+    <div class="sid-tj-menybilder sid-tj-menybilder--vit reveal">
+      <figure>
+        <img src="/assets/media/tjanst/meny-stekt-tryffeln.webp" alt="Tryffeln mot vit bakgrund, menybild för Stekt Burger &amp; Stuff" width="720" height="720" loading="lazy" decoding="async">
+        <figcaption>Tryffeln</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/media/tjanst/meny-stekt-triple-cheese.webp" alt="Triple Cheese mot vit bakgrund, menybild för Stekt Burger &amp; Stuff" width="720" height="720" loading="lazy" decoding="async">
+        <figcaption>Triple Cheese</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/media/tjanst/meny-stekt-chili-cheese.webp" alt="Chili Cheese mot vit bakgrund, menybild för Stekt Burger &amp; Stuff" width="720" height="720" loading="lazy" decoding="async">
+        <figcaption>Chili Cheese</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/media/tjanst/meny-stekt-chipoteln.webp" alt="Chipoteln mot vit bakgrund, menybild för Stekt Burger &amp; Stuff" width="720" height="720" loading="lazy" decoding="async">
+        <figcaption>Chipoteln</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/media/tjanst/meny-stekt-crispy-chicken.webp" alt="Crispy Chicken mot vit bakgrund, menybild för Stekt Burger &amp; Stuff" width="720" height="720" loading="lazy" decoding="async">
+        <figcaption>Crispy Chicken</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/media/tjanst/meny-stekt-halloumin.webp" alt="Halloumin mot vit bakgrund, menybild för Stekt Burger &amp; Stuff" width="720" height="720" loading="lazy" decoding="async">
+        <figcaption>Halloumin</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/media/tjanst/meny-stekt-lokringar.webp" alt="Lökringar mot vit bakgrund, menybild för Stekt Burger &amp; Stuff" width="720" height="720" loading="lazy" decoding="async">
+        <figcaption>Lökringar</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/media/tjanst/meny-stekt-sotpotatis-fries.webp" alt="Sötpotatis Fries mot vit bakgrund, menybild för Stekt Burger &amp; Stuff" width="720" height="720" loading="lazy" decoding="async">
+        <figcaption>Sötpotatis Fries</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="sid-tj-meny-kund" aria-labelledby="kund-otaki">
+    <h3 id="kund-otaki">Menybilder för O&amp;TAKI <span>Svart bakgrund</span></h3>
+    <div class="sid-tj-menybilder reveal">
+      <figure>
+        <img src="/assets/media/tjanst/meny-sushi-blandade-20.webp" alt="Sushi blandade 20 bitar mot svart bakgrund, menybild för O&amp;TAKI" width="1024" height="768" loading="lazy" decoding="async">
+        <figcaption>Sushi blandade 20 bitar</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/media/tjanst/meny-california-roll.webp" alt="California Roll mot svart bakgrund, menybild för O&amp;TAKI" width="1024" height="768" loading="lazy" decoding="async">
+        <figcaption>California Roll</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/media/tjanst/meny-bento.webp" alt="Bento låda mot svart bakgrund, menybild för O&amp;TAKI" width="1024" height="768" loading="lazy" decoding="async">
+        <figcaption>Bento låda</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/media/tjanst/meny-philadelphia-roll.webp" alt="Philadelphia Roll mot svart bakgrund, menybild för O&amp;TAKI" width="1024" height="768" loading="lazy" decoding="async">
+        <figcaption>Philadelphia Roll</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/media/tjanst/meny-halstrad-poke.webp" alt="Halstrad Poké bowl mot svart bakgrund, menybild för O&amp;TAKI" width="1024" height="768" loading="lazy" decoding="async">
+        <figcaption>Halstrad Poké bowl</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/media/tjanst/meny-halstrad-lax.webp" alt="Halstrad lax mot svart bakgrund, menybild för O&amp;TAKI" width="1024" height="768" loading="lazy" decoding="async">
+        <figcaption>Halstrad lax</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/media/tjanst/meny-yakitori.webp" alt="Yakitori mot svart bakgrund, menybild för O&amp;TAKI" width="1024" height="768" loading="lazy" decoding="async">
+        <figcaption>Yakitori</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/media/tjanst/meny-varrullar.webp" alt="Vårrullar mot svart bakgrund, menybild för O&amp;TAKI" width="1024" height="768" loading="lazy" decoding="async">
+        <figcaption>Vårrullar</figcaption>
+      </figure>
+    </div>
+  </section>
+  <!-- Plats för nästa kund (Munchie Chicken): samma block som ovan. -->
+  <p class="sid-tj-alla"><a class="sid-om-lank" href="kundcase.html">Se alla kundcase <span aria-hidden="true">&rarr;</span></a></p>
+  </div>
+</section>
+
+<!-- FORMULÄR: samma fält, namn och dolda fält som tidigare, samma skript (main.js + lead.js) -->
+<section class="sid-tj-sek sid-tj-form-sek" id="boka" aria-labelledby="form-rubrik">
+  <div class="sid-om-wrap sid-om-ansok__grid">
+    <div>
+      <h2 class="sid-tj-h2" id="form-rubrik">Boka er matfotografering</h2>
+      <p>Fyll i formuläret så återkommer vi inom 24 timmar med en tid som passar er.</p>
+    </div>
+    <div class="sid-om-form reveal">
+      <form method="POST" class="contact-form">
+        <input type="hidden" name="source" value="hemsida">
+        <input type="hidden" name="tjanst" value="Matfotografering">
+        <input type="hidden" name="_subject" value="Ny matfotografering-lead">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="first-name">Förnamn</label>
+            <input type="text" id="first-name" name="namn" class="form-input" required placeholder="Ditt förnamn" autocomplete="given-name">
           </div>
           <div class="form-group">
-            <label class="form-label" for="restaurant">Restaurangnamn</label>
-            <input type="text" id="restaurant" name="restaurang" class="form-input" required placeholder="Din restaurang" autocomplete="organization">
+            <label class="form-label" for="last-name">Efternamn</label>
+            <input type="text" id="last-name" name="efternamn" class="form-input" required placeholder="Ditt efternamn" autocomplete="family-name">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="email">E-post</label>
+            <input type="email" id="email" name="email" class="form-input" required placeholder="din@epost.se" autocomplete="email">
           </div>
           <div class="form-group">
-            <label class="form-label" for="message">Meddelande</label>
-            <textarea id="message" name="meddelande" rows="4" class="form-input" placeholder="Berätta gärna vad du vill fotografera..."></textarea>
+            <label class="form-label" for="phone">Telefon</label>
+            <input type="tel" id="phone" name="telefon" class="form-input" placeholder="070-XXX XX XX" autocomplete="tel">
           </div>
-          <button type="submit" class="tj-form__knapp">Boka matfotografering</button>
-        </form>
-      </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="restaurant">Restaurangnamn</label>
+          <input type="text" id="restaurant" name="restaurang" class="form-input" required placeholder="Din restaurang" autocomplete="organization">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="message">Meddelande</label>
+          <textarea id="message" name="meddelande" rows="4" class="form-input" placeholder="Berätta gärna vad du vill fotografera..."></textarea>
+        </div>
+        <button type="submit" class="sid-om-skicka">Boka matfotografering</button>
+      </form>
     </div>
   </div>
 </section>
 
-<!-- FRÅGOR: svaren bygger på fakta från sidan och kontaktsidan -->
-<section class="tj-faq" id="fragor" aria-labelledby="faq-rubrik">
-  <div class="tj-wrap tj-faq__grid">
-    <div class="tj-faq__intro">
-      <h2 id="faq-rubrik" data-ord>Vanliga <em class="accent">frågor</em></h2>
+<!-- FRÅGOR: samma frågor och svar som i FAQPage-schemat -->
+<section class="sid-tj-sek" id="fragor" aria-labelledby="faq-rubrik">
+  <div class="sid-om-wrap sid-tj-faq__grid">
+    <div class="sid-tj-faq__intro">
+      <h2 class="sid-tj-h2" id="faq-rubrik">Vanliga frågor</h2>
       <p>Hittar du inte svaret? Ring oss på <a href="tel:+46708425833">070-842 58 33</a> eller mejla <a href="mailto:info@synsnumedia.se">info@synsnumedia.se</a>.</p>
-      <nav class="tj-andra" aria-label="Andra tjänster">
-        <p class="tj-andra__rubrik">Andra tjänster</p>
+      <nav class="sid-tj-andra" aria-label="Andra tjänster">
+        <p class="sid-tj-andra__rubrik">Andra tjänster</p>
         <ul>
           <li><a href="sociala-medier.html">Sociala medier</a></li>
           <li><a href="hemsida.html">Webbdesign</a></li>
@@ -440,27 +364,44 @@
         </ul>
       </nav>
     </div>
-    <div class="tj-faq__lista">
-      <details class="tj-fraga">
-        <summary>Vad kostar en fotografering?</summary>
-        <div class="tj-fraga__svar"><p>8 000 kr för ett komplett paket: fotografering, styling av rätterna, redigering och efterbehandling.</p></div>
-      </details>
-      <details class="tj-fraga">
-        <summary>Var sker fotograferingen?</summary>
-        <div class="tj-fraga__svar"><p>Där det passar er. Våra fotografer kommer till restaurangen, eller så fotograferar vi i studio.</p></div>
-      </details>
-      <details class="tj-fraga">
-        <summary>Vad behöver vi göra själva?</summary>
-        <div class="tj-fraga__svar"><p>Se till att maten ser bra ut. Ljus, styling och redigering sköter vi.</p></div>
-      </details>
-      <details class="tj-fraga">
-        <summary>Vad får vi när fotograferingen är klar?</summary>
-        <div class="tj-fraga__svar"><p>Färdiga bilder av hög kvalitet, redigerade och redo att använda i menyn: i leveransappar som Foodora, Wolt och Uber Eats, i beställningen, på menyskärmarna och på hemsidan. Leveransen går snabbt.</p></div>
-      </details>
-      <details class="tj-fraga">
-        <summary>Hur bokar vi?</summary>
-        <div class="tj-fraga__svar"><p>Fyll i formuläret så återkommer vi inom 24 timmar med en tid som passar er.</p></div>
-      </details>
+    <div class="sid-tj-faq__lista">
+    <details class="sid-tj-fraga">
+      <summary>Vad kostar en fotografering?</summary>
+      <div class="sid-tj-fraga__svar"><p>8 000 kr för ett komplett paket: fotografering, styling av rätterna, redigering och efterbehandling.</p></div>
+    </details>
+    <details class="sid-tj-fraga">
+      <summary>Var sker fotograferingen?</summary>
+      <div class="sid-tj-fraga__svar"><p>Där det passar er. Våra fotografer kommer till restaurangen, eller så fotograferar vi i studio.</p></div>
+    </details>
+    <details class="sid-tj-fraga">
+      <summary>Vad behöver vi göra själva?</summary>
+      <div class="sid-tj-fraga__svar"><p>Se till att maten ser bra ut. Ljus, styling och redigering sköter vi.</p></div>
+    </details>
+    <details class="sid-tj-fraga">
+      <summary>Vad får vi när fotograferingen är klar?</summary>
+      <div class="sid-tj-fraga__svar"><p>Färdiga bilder av hög kvalitet, redigerade och redo att använda i menyn: i leveransappar som Foodora, Wolt och Uber Eats, i beställningen, på menyskärmarna och på hemsidan. Leveransen går snabbt.</p></div>
+    </details>
+    <details class="sid-tj-fraga">
+      <summary>Hur bokar vi?</summary>
+      <div class="sid-tj-fraga__svar"><p>Fyll i formuläret så återkommer vi inom 24 timmar med en tid som passar er.</p></div>
+    </details>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAKT: text till vänster, två foton till höger (samma block som Om oss) -->
+<section class="sid-tj-sek sid-om-kontakt" id="kontakt" aria-labelledby="tj-kontakt-rubrik">
+  <div class="sid-om-wrap sid-om-kontakt__grid">
+    <div>
+      <h2 class="sid-om-kontakt__rubrik" id="tj-kontakt-rubrik">Kontakta oss för att prata om ert nästa steg.</h2>
+      <ul class="sid-om-kontakt__rader">
+        <li>Mejl: <a href="mailto:info@synsnumedia.se">info@synsnumedia.se</a></li>
+        <li>Telefon: <a href="tel:+46708425833">070-842 58 33</a></li>
+      </ul>
+    </div>
+    <div class="sid-om-kollage">
+      <img class="sid-om-kollage__ruta" src="/assets/media/69ee5da79fe87a99942ade8c.webp" alt="Kocken på Falafelbaren skrattar i köket" width="1200" height="1500" loading="lazy" decoding="async">
+      <img class="sid-om-kollage__cirkel" src="/assets/media/69ee59089fe87a999429e24d.webp" alt="Dukat bord med flera rätter och vin" width="1200" height="1500" loading="lazy" decoding="async">
     </div>
   </div>
 </section>
@@ -528,7 +469,7 @@
 
 <script src="js/lead.js"></script>
 <script src="js/main.js"></script>
-<script src="js/tjanst.js"></script>
+<script src="js/sid-tj.js"></script>
 <script>
 (function(){
   var MAP={hero:["#hero","header",".hero"],om:["#om","#about",".about"],

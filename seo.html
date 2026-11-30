@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="css/global.css">
   <link rel="stylesheet" href="css/pages.css">
   <link rel="stylesheet" href="css/v3.css">
-  <link rel="stylesheet" href="css/tjanst.css">
+  <link rel="stylesheet" href="css/sidor.css">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -72,7 +72,7 @@
 }
   </script>
 </head>
-<body>
+<body class="sid-pastell sid-pastell--lime">
 
 <!-- NAV -->
 <nav id="nav" role="navigation" aria-label="Huvudnavigering">
@@ -127,232 +127,83 @@
   </div>
 </div>
 
-<main id="main" class="tj">
+<main id="main" class="sid-om sid-tj">
 
-<!-- HERO: en kundsajt bak, riktiga sökträffstexter från sajterna vi byggt i mitten, veckans lista fram -->
-<section class="tj-hero tj-hero--lime" id="hero" aria-label="SEO för restauranger">
-  <div class="tj-hero__bg" data-lager="0.18" aria-hidden="true"></div>
-  <div class="tj-hero__inner">
-    <div class="tj-hero__text" data-lager="-0.06">
-      <h1 class="tj-hero__h1" data-ord>Synas på Google när någon <em class="accent">söker mat nära dig</em></h1>
-      <p class="tj-hero__lead tj-in" style="--d:520ms">Vi sköter er restaurangs sökmotoroptimering: teknik, Google-profil och innehåll varje månad. Ni får riktiga siffror på vad som händer, inte tomma löften.</p>
-      <div class="tj-hero__cta tj-in" style="--d:640ms">
-        <a href="kontakt.html" class="pill-btn pill-btn--dark tj-knapp">
-          Boka gratis möte
-          <span class="pill-btn__arrow" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </span>
-        </a>
-        <a href="#priser" class="tj-lank">Se pris</a>
-      </div>
-      <p class="tj-hero__fakta tj-in" style="--d:760ms">1 000 kr/mån <span aria-hidden="true">·</span> Tillägg till er hemsida hos oss</p>
-    </div>
-
-    <div class="tj-hero__sok" aria-label="Sökträffar för sajter vi byggt">
-      <figure class="tj-sajt tj-sajt--bak" data-lager="0.10">
-        <div class="tj-webb">
-          <div class="tj-webb__rad" aria-hidden="true"><i></i><i></i><i></i><span>brams.se</span></div>
-          <img src="/assets/media/tjanst/sajt-brams-d.webp" alt="Startsidan på brams.se" width="1200" height="750" decoding="async">
+<!-- RUBRIK + PÅSTÅENDE + PANEL (förlaga: vekst.se/services/strategy-development) -->
+<header class="sid-tj-topp" id="hero">
+  <div class="sid-om-wrap sid-tj-topp__grid">
+    <h1 class="sid-tj-h1">SEO för restauranger</h1>
+    <p class="sid-tj-pastaende">Synas på Google när någon söker mat nära dig.</p>
+  </div>
+  <div class="sid-om-wrap">
+    <div class="sid-tj-panel" role="group" aria-label="Sökträffar för sajter vi byggt">
+     <div class="sid-tj-trio sid-tj-trio--sok">
+      <figure class="sid-tj-lager sid-tj-lager--1">
+        <div class="sid-tj-sok">
+          <p class="sid-tj-sok__url"><b aria-hidden="true">B</b><span>Brams Burger<small>https://brams.se</small></span></p>
+          <p class="sid-tj-sok__titel">Brams Burger | Hem</p>
+          <p class="sid-tj-sok__text">Halalburgare på briochebröd sedan 2019. Från food truck i Kista till restauranger i Stockholm, Uppsala och Göteborg. Beställ online eller kom förbi.</p>
         </div>
       </figure>
-      <div class="tj-sok-lager" data-lager="-0.04">
-        <div class="tj-sok">
-          <div class="tj-sok__treff">
-            <p class="tj-sok__url"><b aria-hidden="true">F</b><span>Fullmoon Wok<small>https://fullmoonwok.se</small></span></p>
-            <p class="tj-sok__titel">Fullmoon Wok — thaiwok eldad på beställning i Stockholm</p>
-            <p class="tj-sok__text">Thailändsk wok som eldas på hög låga när du beställer. Curry, nudlar, soppor och sallader på Odenplan och Sveavägen i Stockholm. Beställ för avhämtning eller boka catering.</p>
-          </div>
-          <div class="tj-sok__treff">
-            <p class="tj-sok__url"><b aria-hidden="true">K</b><span>Kimli<small>https://kimli.se</small></span></p>
-            <p class="tj-sok__titel">Kimli – Ramen, bao och dumplings i Stockholm | City och Fleminggatan</p>
-            <p class="tj-sok__text">Kinesisk gatumat från familjen Bings kök i Tianjin. Välj restaurang: Kimli Ramen &amp; Bao på Klarabergsgatan 29–31 (öppet alla dagar 11–21) eller House of Kimli Ramen på Fleminggatan 22. Beställ online från båda.</p>
-          </div>
-</div>
-      </div>
-      <div class="tj-lapp-lager" data-lager="0.20">
-        <div class="tj-lapp">
-          <p>Varje vecka går vi igenom</p>
-          <ul>
-            <li>Meta-texter</li>
-            <li>Alt-texter</li>
-            <li>Laddtider</li>
-            <li>Trasiga länkar</li>
-          </ul>
+      <figure class="sid-tj-lager sid-tj-lager--2">
+        <div class="sid-tj-sok">
+          <p class="sid-tj-sok__url"><b aria-hidden="true">K</b><span>Kimli<small>https://kimli.se</small></span></p>
+          <p class="sid-tj-sok__titel">Kimli – Ramen, bao och dumplings i Stockholm | City och Fleminggatan</p>
+          <p class="sid-tj-sok__text">Kinesisk gatumat från familjen Bings kök i Tianjin. Välj restaurang: Kimli Ramen &amp; Bao på Klarabergsgatan 29–31 (öppet alla dagar 11–21) eller House of Kimli Ramen på Fleminggatan 22. Beställ online från båda.</p>
         </div>
-      </div>
+      </figure>
+      <figure class="sid-tj-lager sid-tj-lager--3">
+        <div class="sid-tj-sok">
+          <p class="sid-tj-sok__url"><b aria-hidden="true">F</b><span>Fullmoon Wok<small>https://fullmoonwok.se</small></span></p>
+          <p class="sid-tj-sok__titel">Fullmoon Wok — thaiwok eldad på beställning i Stockholm</p>
+          <p class="sid-tj-sok__text">Thailändsk wok som eldas på hög låga när du beställer. Curry, nudlar, soppor och sallader på Odenplan och Sveavägen i Stockholm. Beställ för avhämtning eller boka catering.</p>
+        </div>
+      </figure>
+     </div>
     </div>
   </div>
-</section>
+</header>
 
-<!-- VAD SOM INGÅR: staplade kort, processen och tjänsten i samma följd -->
-<section class="tj-ingar" id="ingar" aria-labelledby="ingar-rubrik">
-  <div class="tj-wrap">
-    <header class="tj-huvud">
-      <h2 id="ingar-rubrik" data-ord>SEO som sköts <em class="accent">helt åt er.</em></h2>
-      <p>Vi bygger redan er hemsida, så vi har koll på tekniken, domänen och Google-profilen. Därför kan vi jobba med synligheten löpande utan att ni behöver lyfta ett finger.</p>
-    </header>
-
-    <ol class="tj-stack">
-      <li class="tj-kort tj-kort--1">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">01</span>
-            <div class="tj-kort__brod">
-              <h3>Vi sätter nuläget</h3>
-              <p>När vi startar mäter vi var ni står i dag på Google och tar fram de sökord som betyder mest för er restaurang och er stad. Sedan mäter vi allt mot det.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild tj-kort__bild--skarm">
-            <div class="tj-sok">
-              <div class="tj-sok__treff">
-                <p class="tj-sok__url"><b aria-hidden="true">B</b><span>Brams Burger<small>https://brams.se</small></span></p>
-                <p class="tj-sok__titel">Brams Burger | Hem</p>
-                <p class="tj-sok__text">Halalburgare på briochebröd sedan 2019. Från food truck i Kista till restauranger i Stockholm, Uppsala och Göteborg. Beställ online eller kom förbi.</p>
-              </div>
-              <div class="tj-sok__treff">
-                <p class="tj-sok__url"><b aria-hidden="true">S</b><span>Stekt Burger &amp; Stuff<small>https://stektburger.se</small></span></p>
-                <p class="tj-sok__titel">Smashburgare i Stockholm | Stekt Burger &amp; Stuff</p>
-                <p class="tj-sok__text">Smashburgare gjorda när du beställer. Fem restauranger: Täby Centrum, Mall of Scandinavia, Södertälje, Arninge och Kungens Kurva. Burgare från 119 kr.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </li>
-      <li class="tj-kort tj-kort--2">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">02</span>
-            <div class="tj-kort__brod">
-              <h3>Teknisk optimering</h3>
-              <p>Vi går igenom sidan varje vecka: meta-texter, alt-texter, laddtider och trasiga länkar. Hittar vi ett fel rättar vi det direkt i koden.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild tj-kort__bild--skarm">
-            <div class="tj-webb">
-              <div class="tj-webb__rad" aria-hidden="true"><i></i><i></i><i></i><span>stektburger.se</span></div>
-              <img src="/assets/media/tjanst/sajt-stekt-d.webp" alt="Stektburger.se på datorn" width="1200" height="750" loading="lazy" decoding="async">
-            </div>
-          </div>
-        </div>
-      </li>
-      <li class="tj-kort tj-kort--3">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">03</span>
-            <div class="tj-kort__brod">
-              <h3>Lokal Google-närvaro</h3>
-              <p>Er Google-företagsprofil hålls uppdaterad med öppettider, info och inlägg. Vi svarar på recensioner så att fler i området hittar er och litar på er.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild">
-            <img src="/assets/media/69ee6fb3717d5dd4e12bf580.webp" alt="Brams Burgers restaurang från gatan" width="1200" height="1500" loading="lazy" decoding="async">
-          </div>
-        </div>
-      </li>
-      <li class="tj-kort tj-kort--4">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">04</span>
-            <div class="tj-kort__brod">
-              <h3>Innehåll varje månad</h3>
-              <p>Vi skriver texter och sidor kring det folk faktiskt söker på i er stad, så att restaurangen dyker upp på fler sökningar över tid.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild tj-kort__bild--skarm">
-            <div class="tj-webb">
-              <div class="tj-webb__rad" aria-hidden="true"><i></i><i></i><i></i><span>kimli.se</span></div>
-              <img src="/assets/media/tjanst/sajt-kimli-d.webp" alt="Kimli.se med texten Ramen, bao och dumplings med smak av Tianjin" width="1200" height="750" loading="lazy" decoding="async">
-            </div>
-          </div>
-        </div>
-      </li>
-      <li class="tj-kort tj-kort--5">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">05</span>
-            <div class="tj-kort__brod">
-              <h3>Synas i AI-sök</h3>
-              <p>Allt fler söker via ChatGPT, Perplexity och Googles AI-svar. Vi ser till att er restaurang nämns där också, inte bara i den vanliga listan.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild tj-kort__bild--mobil">
-            <div class="tj-mobil">
-              <img src="/assets/media/tjanst/sajt-fullmoon-m.webp" alt="Fullmoonwok.se i mobilen" width="540" height="1169" loading="lazy" decoding="async">
-            </div>
-          </div>
-        </div>
-      </li>
-      <li class="tj-kort tj-kort--6">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">06</span>
-            <div class="tj-kort__brod">
-              <h3>Månadsrapport</h3>
-              <p>Varje månad får ni en tydlig rapport: vad vi gjort, hur ni rör er på Google och vad nästa steg är. Full insyn hela tiden.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild tj-kort__bild--mobil">
-            <div class="tj-mobil">
-              <img src="/assets/media/tjanst/sajt-kimli-m.webp" alt="Kimli.se i mobilen" width="540" height="1169" loading="lazy" decoding="async">
-            </div>
-          </div>
-        </div>
-      </li>
-    </ol>
+<!-- TVÅ STYCKEN -->
+<section class="sid-tj-text reveal" id="om" aria-label="Om tjänsten">
+  <div class="sid-om-wrap">
+    <p>Vi sköter er restaurangs sökmotoroptimering: teknik, Google-profil och innehåll varje månad. Ni får riktiga siffror på vad som händer, inte tomma löften.</p>
+    <p>Vi bygger redan er hemsida, så vi har koll på tekniken, domänen och Google-profilen. Därför kan vi jobba med synligheten löpande utan att ni behöver lyfta ett finger.</p>
+    <div class="sid-tj-handling">
+      <a class="sid-om-lank" href="kontakt.html">Boka gratis möte <span aria-hidden="true">&rarr;</span></a>
+      <a class="sid-om-lank" href="#priser">Se pris <span aria-hidden="true">&rarr;</span></a>
+    </div>
+    <p class="sid-tj-fakta">1 000 kr/mån <span aria-hidden="true">·</span> Tillägg till er hemsida hos oss</p>
   </div>
 </section>
 
-<!-- LÖFTET: det vi kan lova, i siffror från sidan (inga påhittade rankningar) -->
-<section class="tj-bevis" id="lofte" aria-labelledby="bevis-rubrik">
-  <div class="tj-wrap">
-    <header class="tj-huvud tj-huvud--ljus">
-      <h2 id="bevis-rubrik" data-ord>Vi lovar arbete och siffror, <em class="accent">inga tomma garantier.</em></h2>
-      <p>Ingen seriös byrå kan lova förstaplatsen på Google. Det vi lovar är ärligt arbete varje vecka och riktig data ni kan följa.</p>
-    </header>
-
-    <ul class="tj-lista">
-      <li>
-        <div class="tj-rad tj-rad--fakta">
-          <span class="tj-rad__tal"><span data-tal="1000">1 000</span> kr</span>
-          <span class="tj-rad__namn">Fast pris i månaden, allt ingår<small>En vanlig SEO-byrå tar ofta 5 000 till 15 000 kr/mån.</small></span>
-        </div>
-      </li>
-      <li>
-        <div class="tj-rad tj-rad--fakta">
-          <span class="tj-rad__tal tj-rad__tal--ord">Varje vecka</span>
-          <span class="tj-rad__namn">Tekniska fel rättas direkt i koden<small>Vi har redan åtkomst till hemsidan och domänen, så ni får ingen lista att fixa själva.</small></span>
-        </div>
-      </li>
-      <li>
-        <div class="tj-rad tj-rad--fakta">
-          <span class="tj-rad__tal"><span data-tal="3">3</span>–<span data-tal="6">6</span> mån</span>
-          <span class="tj-rad__namn">Så lång tid tar det<small>SEO ger effekt över tre till sex månader, och vi visar utvecklingen hela vägen.</small></span>
-        </div>
-      </li>
-      <li>
-        <div class="tj-rad tj-rad--fakta">
-          <span class="tj-rad__tal tj-rad__tal--ord">Från Google</span>
-          <span class="tj-rad__namn">Siffrorna ni får se<small>Trafik och rankning kommer från Search Console och er företagsprofil, aldrig från påhittade tal.</small></span>
-        </div>
-      </li>
-    </ul>
-  </div>
+<!-- VIT SEKTION: det som ingår som pil-lista, sedan priserna -->
+<div class="sid-tj-vit">
+<section class="sid-om-wrap" id="ingar" aria-labelledby="ingar-rubrik">
+  <h2 class="sid-tj-h2" id="ingar-rubrik">Det här ingår, varje månad</h2>
+  <ul class="sid-tj-pilar reveal">
+      <li>Vi sätter nuläget<span class="sid-tj-pilar__text">När vi startar mäter vi var ni står i dag på Google och tar fram de sökord som betyder mest för er restaurang och er stad. Sedan mäter vi allt mot det.</span></li>
+      <li>Teknisk optimering<span class="sid-tj-pilar__text">Vi går igenom sidan varje vecka: meta-texter, alt-texter, laddtider och trasiga länkar. Hittar vi ett fel rättar vi det direkt i koden.</span></li>
+      <li>Lokal Google-närvaro<span class="sid-tj-pilar__text">Er Google-företagsprofil hålls uppdaterad med öppettider, info och inlägg. Vi svarar på recensioner så att fler i området hittar er och litar på er.</span></li>
+      <li>Innehåll varje månad<span class="sid-tj-pilar__text">Vi skriver texter och sidor kring det folk faktiskt söker på i er stad, så att restaurangen dyker upp på fler sökningar över tid.</span></li>
+      <li>Synas i AI-sök<span class="sid-tj-pilar__text">Allt fler söker via ChatGPT, Perplexity och Googles AI-svar. Vi ser till att er restaurang nämns där också, inte bara i den vanliga listan.</span></li>
+      <li>Månadsrapport<span class="sid-tj-pilar__text">Varje månad får ni en tydlig rapport: vad vi gjort, hur ni rör er på Google och vad nästa steg är. Full insyn hela tiden.</span></li>
+  </ul>
 </section>
 
-<!-- PRIS: samma pris och innehåll som tidigare -->
-<section class="tj-priser" id="priser" aria-labelledby="priser-rubrik">
-  <div class="tj-wrap">
-    <header class="tj-huvud tj-huvud--mitt">
-      <h2 id="priser-rubrik" data-ord>Ett enkelt pris, <em class="accent">allt ingår</em></h2>
-      <p>Tjänsten är ett tillägg till er hemsida hos oss. Ni betalar ett fast pris och vi sköter resten.</p>
-    </header>
-
-    <div class="tj-paket tj-paket--solo">
-      <article class="tj-pris tj-pris--pro reveal">
-        <p class="tj-pris__etikett">SEO-autopilot</p>
-        <h3 class="tj-pris__namn">SEO för restauranger</h3>
-        <p class="tj-pris__belopp">1 000 <span>kr/mån</span></p>
-        <ul class="tj-pris__lista">
+<section class="sid-om-wrap sid-tj-priser" id="priser" aria-labelledby="priser-rubrik">
+  <h2 class="sid-tj-h2" id="priser-rubrik">Ett enkelt pris, allt ingår</h2>
+  <p class="sid-tj-intro">Tjänsten är ett tillägg till er hemsida hos oss. Ni betalar ett fast pris och vi sköter resten.</p>
+  <div class="sid-tj-paket sid-tj-paket--ett reveal">
+      <article class="sid-tj-pris">
+       <div>
+        <div class="sid-tj-pris__topp">
+          <h3 class="sid-tj-pris__namn">SEO för restauranger</h3>
+          <p class="sid-tj-pris__etikett">SEO-autopilot</p>
+        </div>
+        <p class="sid-tj-pris__belopp">1 000 <span>kr/mån</span></p>
+       </div>
+        <ul class="sid-tj-pris__lista">
           <li>Teknisk optimering varje vecka</li>
           <li>Google-profil &amp; recensionssvar</li>
           <li>Nytt innehåll varje månad</li>
@@ -360,20 +211,55 @@
           <li>Mätning mot baslinje</li>
           <li>Månadsrapport med riktiga siffror</li>
         </ul>
-        <a href="kontakt.html" class="tj-pris__knapp">Kom igång</a>
+        <a class="sid-om-lank" href="kontakt.html">Kom igång <span aria-hidden="true">&rarr;</span></a>
       </article>
-    </div>
+  </div>
+</section>
+</div>
+
+<!-- BEVIS: riktiga siffror och sajter som en lugn lista -->
+<section class="sid-tj-sek" id="lofte" aria-labelledby="bevis-rubrik">
+  <div class="sid-om-wrap">
+  <h2 class="sid-tj-h2" id="bevis-rubrik">Vi lovar arbete och siffror, inga tomma garantier.</h2>
+  <p class="sid-tj-intro">Ingen seriös byrå kan lova förstaplatsen på Google. Det vi lovar är ärligt arbete varje vecka och riktig data ni kan följa.</p>
+  <ul class="sid-tj-bevis reveal">
+    <li>
+      <div class="sid-tj-bevis__rad sid-tj-bevis__rad--fakta">
+        <span class="sid-tj-bevis__tal">1 000 kr</span>
+        <span class="sid-tj-bevis__namn">Fast pris i månaden, allt ingår<small>En vanlig SEO-byrå tar ofta 5 000 till 15 000 kr/mån.</small></span>
+      </div>
+    </li>
+    <li>
+      <div class="sid-tj-bevis__rad sid-tj-bevis__rad--fakta">
+        <span class="sid-tj-bevis__tal sid-tj-bevis__tal--ord">Varje vecka</span>
+        <span class="sid-tj-bevis__namn">Tekniska fel rättas direkt i koden<small>Vi har redan åtkomst till hemsidan och domänen, så ni får ingen lista att fixa själva.</small></span>
+      </div>
+    </li>
+    <li>
+      <div class="sid-tj-bevis__rad sid-tj-bevis__rad--fakta">
+        <span class="sid-tj-bevis__tal">3–6 mån</span>
+        <span class="sid-tj-bevis__namn">Så lång tid tar det<small>SEO ger effekt över tre till sex månader, och vi visar utvecklingen hela vägen.</small></span>
+      </div>
+    </li>
+    <li>
+      <div class="sid-tj-bevis__rad sid-tj-bevis__rad--fakta">
+        <span class="sid-tj-bevis__tal sid-tj-bevis__tal--ord">Från Google</span>
+        <span class="sid-tj-bevis__namn">Siffrorna ni får se<small>Trafik och rankning kommer från Search Console och er företagsprofil, aldrig från påhittade tal.</small></span>
+      </div>
+    </li>
+  </ul>
+
   </div>
 </section>
 
-<!-- FRÅGOR: samma frågor och svar som tidigare -->
-<section class="tj-faq" id="fragor" aria-labelledby="faq-rubrik">
-  <div class="tj-wrap tj-faq__grid">
-    <div class="tj-faq__intro">
-      <h2 id="faq-rubrik" data-ord>Bra att <em class="accent">veta</em></h2>
+<!-- FRÅGOR: samma frågor och svar som i FAQPage-schemat -->
+<section class="sid-tj-sek" id="fragor" aria-labelledby="faq-rubrik">
+  <div class="sid-om-wrap sid-tj-faq__grid">
+    <div class="sid-tj-faq__intro">
+      <h2 class="sid-tj-h2" id="faq-rubrik">Bra att veta</h2>
       <p>Hittar du inte svaret? Ring oss på <a href="tel:+46708425833">070-842 58 33</a> eller mejla <a href="mailto:info@synsnumedia.se">info@synsnumedia.se</a>.</p>
-      <nav class="tj-andra" aria-label="Andra tjänster">
-        <p class="tj-andra__rubrik">Andra tjänster</p>
+      <nav class="sid-tj-andra" aria-label="Andra tjänster">
+        <p class="sid-tj-andra__rubrik">Andra tjänster</p>
         <ul>
           <li><a href="sociala-medier.html">Sociala medier</a></li>
           <li><a href="hemsida.html">Webbdesign</a></li>
@@ -383,23 +269,40 @@
         </ul>
       </nav>
     </div>
-    <div class="tj-faq__lista">
-      <details class="tj-fraga">
-        <summary>Kan ni garantera att vi hamnar först på Google?</summary>
-        <div class="tj-fraga__svar"><p>Nej, och ingen seriös byrå kan det. Vi garanterar arbete varje vecka och riktig data ni kan följa. De flesta kunder ser tydlig effekt inom tre till sex månader.</p></div>
-      </details>
-      <details class="tj-fraga">
-        <summary>Måste vi ha hemsidan hos er?</summary>
-        <div class="tj-fraga__svar"><p>Tjänsten fungerar bäst när vi byggt er hemsida, eftersom vi då har full åtkomst och kan rätta saker direkt. Har ni hemsidan någon annanstans tittar vi på det från fall till fall.</p></div>
-      </details>
-      <details class="tj-fraga">
-        <summary>Vad behöver vi göra själva?</summary>
-        <div class="tj-fraga__svar"><p>Nästan ingenting. Vi sköter teknik, Google-profil och innehåll åt er. Ibland behöver vi en bekräftelse på er Google-profil, annars är det helt avlastat.</p></div>
-      </details>
-      <details class="tj-fraga">
-        <summary>Hur vet vi att det fungerar?</summary>
-        <div class="tj-fraga__svar"><p>Ni får en rapport varje månad med siffror direkt från Google Search Console och er företagsprofil. Ni ser exakt vad vi gjort och hur synligheten utvecklas mot startläget.</p></div>
-      </details>
+    <div class="sid-tj-faq__lista">
+    <details class="sid-tj-fraga">
+      <summary>Kan ni garantera att vi hamnar först på Google?</summary>
+      <div class="sid-tj-fraga__svar"><p>Nej, och ingen seriös byrå kan det. Vi garanterar arbete varje vecka och riktig data ni kan följa. De flesta kunder ser tydlig effekt inom tre till sex månader.</p></div>
+    </details>
+    <details class="sid-tj-fraga">
+      <summary>Måste vi ha hemsidan hos er?</summary>
+      <div class="sid-tj-fraga__svar"><p>Tjänsten fungerar bäst när vi byggt er hemsida, eftersom vi då har full åtkomst och kan rätta saker direkt. Har ni hemsidan någon annanstans tittar vi på det från fall till fall.</p></div>
+    </details>
+    <details class="sid-tj-fraga">
+      <summary>Vad behöver vi göra själva?</summary>
+      <div class="sid-tj-fraga__svar"><p>Nästan ingenting. Vi sköter teknik, Google-profil och innehåll åt er. Ibland behöver vi en bekräftelse på er Google-profil, annars är det helt avlastat.</p></div>
+    </details>
+    <details class="sid-tj-fraga">
+      <summary>Hur vet vi att det fungerar?</summary>
+      <div class="sid-tj-fraga__svar"><p>Ni får en rapport varje månad med siffror direkt från Google Search Console och er företagsprofil. Ni ser exakt vad vi gjort och hur synligheten utvecklas mot startläget.</p></div>
+    </details>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAKT: text till vänster, två foton till höger (samma block som Om oss) -->
+<section class="sid-tj-sek sid-om-kontakt" id="kontakt" aria-labelledby="tj-kontakt-rubrik">
+  <div class="sid-om-wrap sid-om-kontakt__grid">
+    <div>
+      <h2 class="sid-om-kontakt__rubrik" id="tj-kontakt-rubrik">Kontakta oss för att prata om ert nästa steg.</h2>
+      <ul class="sid-om-kontakt__rader">
+        <li>Mejl: <a href="mailto:info@synsnumedia.se">info@synsnumedia.se</a></li>
+        <li>Telefon: <a href="tel:+46708425833">070-842 58 33</a></li>
+      </ul>
+    </div>
+    <div class="sid-om-kollage">
+      <img class="sid-om-kollage__ruta" src="/assets/media/case-stekt-4.webp" alt="Stekt Burger &amp; Stuff sett från gatan" width="1200" height="1500" loading="lazy" decoding="async">
+      <img class="sid-om-kollage__cirkel" src="/assets/media/69ee6fb3717d5dd4e12bf580.webp" alt="Brams Burgers restaurang från gatan" width="1200" height="1500" loading="lazy" decoding="async">
     </div>
   </div>
 </section>
@@ -467,7 +370,7 @@
 
 <script src="js/lead.js"></script>
 <script src="js/main.js"></script>
-<script src="js/tjanst.js"></script>
+<script src="js/sid-tj.js"></script>
 <script>
 (function(){
   var MAP={hero:["#hero","header",".hero"],om:["#om","#about",".about"],

@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="css/global.css">
   <link rel="stylesheet" href="css/pages.css">
   <link rel="stylesheet" href="css/v3.css">
-  <link rel="stylesheet" href="css/tjanst.css">
+  <link rel="stylesheet" href="css/sidor.css">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -74,7 +74,7 @@
 }
   </script>
 </head>
-<body>
+<body class="sid-pastell sid-pastell--lime">
 
 <!-- NAV -->
 <nav id="nav" role="navigation" aria-label="Huvudnavigering">
@@ -129,305 +129,235 @@
   </div>
 </div>
 
-<main id="main" class="tj">
+<main id="main" class="sid-om sid-tj">
 
-<!-- HERO: två kundsajter och en kundvideo i mobilen, tre lager i olika takt -->
-<section class="tj-hero tj-hero--lime" id="hero" aria-label="Erbjudande för Qopla-restauranger">
-  <div class="tj-hero__bg" data-lager="0.18" aria-hidden="true"></div>
-  <div class="tj-hero__inner">
-    <div class="tj-hero__text" data-lager="-0.06">
-      <h1 class="tj-hero__h1" data-ord>Erbjudande för <em class="accent">Qopla-restauranger</em></h1>
-      <p class="tj-hero__lead tj-in" style="--d:520ms">Som Qopla-kund får ni Syns Nu Medias marknadsföring, hemsidor och menyfotografering till ett exklusivt partnerpris.</p>
-      <div class="tj-hero__cta tj-in" style="--d:640ms">
-        <a href="#erbjudande" class="pill-btn pill-btn--dark tj-knapp">
-          Se erbjudandet
-          <span class="pill-btn__arrow" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </span>
-        </a>
-        <a href="kontakt.html" class="tj-lank">Boka möte</a>
-      </div>
-      <p class="tj-hero__fakta tj-in" style="--d:760ms">Exklusivt för Qopla-kunder <span aria-hidden="true">·</span> Hemsida 500 kr/mån</p>
-    </div>
-
-    <div class="tj-hero__sajter" aria-label="Sajter och video vi gjort åt våra kunder">
-      <figure class="tj-sajt tj-sajt--bak" data-lager="0.10">
-        <div class="tj-webb">
-          <div class="tj-webb__rad" aria-hidden="true"><i></i><i></i><i></i><span>thw.se</span></div>
+<!-- RUBRIK + PÅSTÅENDE + PANEL (förlaga: vekst.se/services/strategy-development) -->
+<header class="sid-tj-topp" id="hero">
+  <div class="sid-om-wrap sid-tj-topp__grid">
+    <h1 class="sid-tj-h1">Erbjudande för Qopla-restau&shy;ranger</h1>
+    <p class="sid-tj-pastaende">Som Qopla-kund får ni Syns Nu Medias marknadsföring, hemsidor och menyfotografering till ett exklusivt partnerpris.</p>
+  </div>
+  <div class="sid-om-wrap">
+    <div class="sid-tj-panel" role="group" aria-label="Hemsidor vi byggt åt Qopla-restauranger">
+     <div class="sid-tj-trio sid-tj-trio--webb">
+      <figure class="sid-tj-lager sid-tj-lager--1">
+        <div class="sid-tj-webb">
+          <div class="sid-tj-webb__rad" aria-hidden="true"><i></i><i></i><i></i><span>thw.se</span></div>
           <img src="/assets/qopla-card-thw.webp" alt="Startsidan på thw.se, Thai House Wok" width="760" height="475" decoding="async">
         </div>
       </figure>
-      <figure class="tj-sajt tj-sajt--fram" data-lager="-0.04">
-        <div class="tj-webb">
-          <div class="tj-webb__rad" aria-hidden="true"><i></i><i></i><i></i><span>fluffyhouse.se</span></div>
+      <figure class="sid-tj-lager sid-tj-lager--2">
+        <div class="sid-tj-webb">
+          <div class="sid-tj-webb__rad" aria-hidden="true"><i></i><i></i><i></i><span>fullmoonwok.se</span></div>
+          <img src="/assets/media/tjanst/qopla-fullmoon.webp" alt="Fullmoonwok.se med rubriken Eldad på hög låga, lagad när du beställer" width="760" height="475" decoding="async">
+        </div>
+      </figure>
+      <figure class="sid-tj-lager sid-tj-lager--3">
+        <div class="sid-tj-webb">
+          <div class="sid-tj-webb__rad" aria-hidden="true"><i></i><i></i><i></i><span>fluffyhouse.se</span></div>
           <img src="/assets/qopla-card-fluffy.webp" alt="Startsidan på fluffyhouse.se med japanska fluffy pancakes" width="760" height="475" decoding="async" fetchpriority="high">
         </div>
       </figure>
-      <figure class="tj-sajt tj-sajt--mobil" data-lager="0.20">
-        <div class="tj-mobil">
-          <video src="/assets/media/tjanst/reel-pannkakor.mp4" poster="/assets/media/tjanst/reel-pannkakor.webp" muted loop playsinline autoplay preload="metadata" width="540" height="960" aria-label="Fluffiga pannkakor som spritsas med grädde hos Fluffy House"></video>
-        </div>
-      </figure>
+     </div>
     </div>
   </div>
-</section>
+</header>
 
-<!-- VAD SOM INGÅR: tre tjänster och hur man kommer igång -->
-<section class="tj-ingar" id="ingar" aria-labelledby="ingar-rubrik">
-  <div class="tj-wrap">
-    <header class="tj-huvud">
-      <h2 id="ingar-rubrik" data-ord>Allt restaurangen behöver, <em class="accent">under ett tak.</em></h2>
-      <p>Som Qopla-partner får ni tillgång till alla våra tjänster till ett rabatterat pris.</p>
-    </header>
-
-    <ol class="tj-stack">
-      <li class="tj-kort tj-kort--1">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">01</span>
-            <div class="tj-kort__brod">
-              <h3>Sociala medier</h3>
-              <p>Instagram, TikTok och Facebook: professionellt innehåll, publicering och community management varje månad.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild tj-kort__bild--video">
-            <video src="/assets/media/tjanst/reel-brams.mp4" poster="/assets/media/tjanst/reel-brams.webp" muted loop playsinline preload="none" width="540" height="960" aria-label="En burgare byggs med lökringar och ost hos Brams Burgers"></video>
-          </div>
-        </div>
-      </li>
-      <li class="tj-kort tj-kort--2">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">02</span>
-            <div class="tj-kort__brod">
-              <h3>Webbdesign och SEO</h3>
-              <p>En ny restauranghemsida med lokal SEO. Den kopplas ihop med Qoplas boknings- och beställningssystem, så att gästerna kan beställa direkt.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild tj-kort__bild--skarm">
-            <div class="tj-webb">
-              <div class="tj-webb__rad" aria-hidden="true"><i></i><i></i><i></i><span>fullmoonwok.se</span></div>
-              <img src="/assets/media/tjanst/qopla-fullmoon.webp" alt="Fullmoonwok.se med rubriken Eldad på hög låga, lagad när du beställer" width="760" height="475" loading="lazy" decoding="async">
-            </div>
-          </div>
-        </div>
-      </li>
-      <li class="tj-kort tj-kort--3">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">03</span>
-            <div class="tj-kort__brod">
-              <h3>Menyfotografering</h3>
-              <p>Bilder på hela menyn för ett fast pris. Bilderna fungerar också i Qoplas digitala meny.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild">
-            <img src="/assets/media/69ee60bfb0e5e2bb7fef71c2.webp" alt="Sushi, friterade bitar och sås hos Sushi Revolution" width="1200" height="1500" loading="lazy" decoding="async">
-          </div>
-        </div>
-      </li>
-      <li class="tj-kort tj-kort--4">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">04</span>
-            <div class="tj-kort__brod">
-              <h3>Kostnadsfritt strategimöte</h3>
-              <p>Fyll i formuläret så kontaktar vi er inom 24 timmar. Sedan går vi igenom restaurangen tillsammans och väljer vad som ger mest.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild">
-            <img src="/assets/media/69ef7b2c0d66f2a6659d7c14.webp" alt="Personalen på Fluffy House förbereder pannkakor i köket" width="1200" height="1500" loading="lazy" decoding="async">
-          </div>
-        </div>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<!-- BEVIS: siffror från kundcasen och sajterna live -->
-<section class="tj-bevis" id="bilder" aria-labelledby="bevis-rubrik">
-  <div class="tj-wrap">
-    <header class="tj-huvud tj-huvud--ljus">
-      <h2 id="bevis-rubrik" data-ord>Restauranger vi <em class="accent">redan jobbar med.</em></h2>
-      <p>Visningar från två av kundcasen och hemsidor vi byggt, live just nu.</p>
-    </header>
-
-    <ul class="tj-lista">
-      <li>
-        <a class="tj-rad" href="case-fluffy-house.html">
-          <img class="tj-rad__bild" src="/assets/media/tjanst/bevis-fluffy.webp" alt="" width="400" height="500" loading="lazy" decoding="async">
-          <span class="tj-rad__tal"><span data-tal="10.03" data-dec="2">10,03</span>M</span>
-          <span class="tj-rad__namn">Fluffy House<small>visningar på TikTok och Instagram, sep 2025 till nov 2026</small></span>
-          <span class="tj-rad__pil" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-        </a>
-      </li>
-      <li>
-        <a class="tj-rad" href="case-brams-burgers.html">
-          <img class="tj-rad__bild" src="/assets/media/tjanst/bevis-brams.webp" alt="" width="400" height="500" loading="lazy" decoding="async">
-          <span class="tj-rad__tal"><span data-tal="4.25" data-dec="2">4,25</span>M</span>
-          <span class="tj-rad__namn">Brams Burgers<small>visningar på TikTok och Instagram, aug 2025 till nov 2026</small></span>
-          <span class="tj-rad__pil" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-        </a>
-      </li>
-      <li>
-        <a class="tj-rad tj-rad--sajt" href="https://fluffyhouse.se" target="_blank" rel="noopener">
-          <img class="tj-rad__bild" src="/assets/qopla-card-fluffy.webp" alt="" width="760" height="475" loading="lazy" decoding="async">
-          <span class="tj-rad__tal tj-rad__tal--ord">fluffyhouse.se</span>
-          <span class="tj-rad__namn">Fluffy House<small>hemsidan vi byggt, japanska fluffy pancakes</small></span>
-          <span class="tj-rad__pil" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-          <span class="tj-dolj">(öppnas i ny flik)</span>
-        </a>
-      </li>
-      <li>
-        <a class="tj-rad tj-rad--sajt" href="https://thw.se" target="_blank" rel="noopener">
-          <img class="tj-rad__bild" src="/assets/qopla-card-thw.webp" alt="" width="760" height="475" loading="lazy" decoding="async">
-          <span class="tj-rad__tal tj-rad__tal--ord">thw.se</span>
-          <span class="tj-rad__namn">Thai House Wok<small>hemsidan vi byggt, thaimat i Stockholm</small></span>
-          <span class="tj-rad__pil" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-          <span class="tj-dolj">(öppnas i ny flik)</span>
-        </a>
-      </li>
-      <li>
-        <a class="tj-rad tj-rad--sajt" href="https://kebabdudes.com" target="_blank" rel="noopener">
-          <img class="tj-rad__bild" src="/assets/qopla-card-kebabdudes.webp" alt="" width="760" height="475" loading="lazy" decoding="async">
-          <span class="tj-rad__tal tj-rad__tal--ord">kebabdudes.com</span>
-          <span class="tj-rad__namn">Kebab Dudes<small>hemsidan vi byggt, kebab i Jakobsberg</small></span>
-          <span class="tj-rad__pil" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-          <span class="tj-dolj">(öppnas i ny flik)</span>
-        </a>
-      </li>
-    </ul>
-
-    <div class="tj-bevis__fot">
-      <figure class="tj-citat reveal">
-        <blockquote>”Otroligt bra videos och bilder som de fixar. Kan rekommendera starkt för dig som behöver hemsida eller nån som kan ta hand om dina sociala medier.”</blockquote>
-        <figcaption>George, Dripp'n Burgers</figcaption>
-      </figure>
-      <a href="kundcase.html" class="pill-btn tj-knapp reveal">
-        Se alla kundcase
-        <span class="pill-btn__arrow" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </span>
-      </a>
+<!-- TVÅ STYCKEN -->
+<section class="sid-tj-text reveal" id="om" aria-label="Om tjänsten">
+  <div class="sid-om-wrap">
+    <p>Som Qopla-partner får ni tillgång till alla våra tjänster till ett rabatterat pris.</p>
+    <p>Fyll i formuläret så kontaktar vi er inom 24 timmar. Sedan går vi igenom restaurangen tillsammans och väljer vad som ger mest.</p>
+    <div class="sid-tj-handling">
+      <a class="sid-om-lank" href="#erbjudande">Se erbjudandet <span aria-hidden="true">&rarr;</span></a>
+      <a class="sid-om-lank" href="kontakt.html">Boka möte <span aria-hidden="true">&rarr;</span></a>
     </div>
+    <p class="sid-tj-fakta">Exklusivt för Qopla-kunder <span aria-hidden="true">·</span> Hemsida 500 kr/mån</p>
   </div>
 </section>
 
-<!-- PRISER: samma tre partnerpriser, ordinarie pris genomstruket -->
-<section class="tj-priser" id="erbjudande" aria-labelledby="priser-rubrik">
-  <div class="tj-wrap">
-    <header class="tj-huvud tj-huvud--mitt">
-      <h2 id="priser-rubrik" data-ord>Qopla-<em class="accent">partnerpriser</em></h2>
-      <p>Exklusiva priser för Qopla-kunder. Ordinarie pris står överstruket.</p>
-    </header>
+<!-- VIT SEKTION: det som ingår som pil-lista, sedan priserna -->
+<div class="sid-tj-vit">
+<section class="sid-om-wrap" id="ingar" aria-labelledby="ingar-rubrik">
+  <h2 class="sid-tj-h2" id="ingar-rubrik">Det här ingår i erbjudandet</h2>
+  <ul class="sid-tj-pilar reveal">
+      <li>Sociala medier<span class="sid-tj-pilar__text">Instagram, TikTok och Facebook: professionellt innehåll, publicering och community management varje månad.</span></li>
+      <li>Webbdesign och SEO<span class="sid-tj-pilar__text">En ny restauranghemsida med lokal SEO. Den kopplas ihop med Qoplas boknings- och beställningssystem, så att gästerna kan beställa direkt.</span></li>
+      <li>Menyfotografering<span class="sid-tj-pilar__text">Bilder på hela menyn för ett fast pris. Bilderna fungerar också i Qoplas digitala meny.</span></li>
+      <li>Kostnadsfritt strategimöte<span class="sid-tj-pilar__text">Fyll i formuläret så kontaktar vi er inom 24 timmar. Sedan går vi igenom restaurangen tillsammans och väljer vad som ger mest.</span></li>
+  </ul>
+</section>
 
-    <div class="tj-paket reveal-stagger">
-      <article class="tj-pris">
-        <h3 class="tj-pris__namn">Menyfotografering</h3>
-        <p class="tj-pris__ord"><span class="tj-dolj">Ordinarie pris </span>8 000 kr</p>
-        <p class="tj-pris__belopp">5 000 <span>kr</span></p>
-        <p class="tj-pris__spar">Du sparar 3 000 kr</p>
-        <ul class="tj-pris__lista">
+<section class="sid-om-wrap sid-tj-priser" id="erbjudande" aria-labelledby="priser-rubrik">
+  <h2 class="sid-tj-h2" id="priser-rubrik">Qopla-partnerpriser</h2>
+  <p class="sid-tj-intro">Exklusiva priser för Qopla-kunder. Ordinarie pris står överstruket.</p>
+  <div class="sid-tj-paket reveal">
+      <article class="sid-tj-pris">
+       <div>
+        <div class="sid-tj-pris__topp">
+          <h3 class="sid-tj-pris__namn">Menyfotografering</h3>
+        </div>
+        <p class="sid-tj-pris__ord"><span class="sid-tj-dolj">Ordinarie pris </span>8 000 kr</p>
+        <p class="sid-tj-pris__belopp">5 000 <span>kr</span></p>
+        <p class="sid-tj-pris__not">Du sparar 3 000 kr</p>
+       </div>
+        <ul class="sid-tj-pris__lista">
           <li>Professionell matfotografering</li>
           <li>Bilder på hela menyn för fast pris</li>
           <li>Snabb leverans av bilderna</li>
           <li>Redigering och efterbehandling</li>
           <li>Fotografering på plats</li>
         </ul>
-        <a href="#qopla-form" class="tj-pris__knapp" onclick="document.querySelector('[name=paket]').value='Menyfotografering — 5 000 kr'">Boka fotografering</a>
+        <a class="sid-om-lank" href="#qopla-form" onclick="document.querySelector('[name=paket]').value='Menyfotografering — 5 000 kr'">Boka fotografering <span aria-hidden="true">&rarr;</span></a>
       </article>
-
-      <article class="tj-pris tj-pris--pro">
-        <p class="tj-pris__etikett tj-pris__etikett--lang">Populärast bland Qopla-kunder</p>
-        <h3 class="tj-pris__namn">Sociala medier</h3>
-        <p class="tj-pris__ord"><span class="tj-dolj">Ordinarie pris </span>12 500 kr/mån</p>
-        <p class="tj-pris__belopp">11 250 <span>kr/mån</span></p>
-        <p class="tj-pris__spar">Rabatterat pris i 3 mån</p>
-        <ul class="tj-pris__lista">
+      <article class="sid-tj-pris">
+       <div>
+        <div class="sid-tj-pris__topp">
+          <h3 class="sid-tj-pris__namn">Sociala medier</h3>
+          <p class="sid-tj-pris__etikett">Populärast bland Qopla-kunder</p>
+        </div>
+        <p class="sid-tj-pris__ord"><span class="sid-tj-dolj">Ordinarie pris </span>12 500 kr/mån</p>
+        <p class="sid-tj-pris__belopp">11 250 <span>kr/mån</span></p>
+        <p class="sid-tj-pris__not">Rabatterat pris i 3 mån</p>
+       </div>
+        <ul class="sid-tj-pris__lista">
           <li>4 videos i månaden</li>
           <li>4 bilder i månaden</li>
           <li>1 inspelningstillfälle per månad</li>
           <li>Social Media Strategi</li>
           <li>Marknadsföring</li>
         </ul>
-        <a href="#qopla-form" class="tj-pris__knapp" onclick="document.querySelector('[name=paket]').value='Sociala Medier — 11 250 kr/mån'">Välj Sociala Medier</a>
+        <a class="sid-om-lank" href="#qopla-form" onclick="document.querySelector('[name=paket]').value='Sociala Medier — 11 250 kr/mån'">Välj Sociala Medier <span aria-hidden="true">&rarr;</span></a>
       </article>
-
-      <article class="tj-pris">
-        <h3 class="tj-pris__namn">Hemsida</h3>
-        <p class="tj-pris__ord"><span class="tj-dolj">Ordinarie pris </span>1 000 kr/mån</p>
-        <p class="tj-pris__belopp">500 <span>kr/mån</span></p>
-        <p class="tj-pris__spar">Du sparar 500 kr/mån</p>
-        <ul class="tj-pris__lista">
+      <article class="sid-tj-pris">
+       <div>
+        <div class="sid-tj-pris__topp">
+          <h3 class="sid-tj-pris__namn">Hemsida</h3>
+        </div>
+        <p class="sid-tj-pris__ord"><span class="sid-tj-dolj">Ordinarie pris </span>1 000 kr/mån</p>
+        <p class="sid-tj-pris__belopp">500 <span>kr/mån</span></p>
+        <p class="sid-tj-pris__not">Du sparar 500 kr/mån</p>
+       </div>
+        <ul class="sid-tj-pris__lista">
           <li>Skräddarsydd design</li>
           <li>1-5 sidor</li>
           <li>SEO-optimerad</li>
           <li>Qopla-beställningsintegration</li>
           <li>Löpande support och uppdateringar</li>
         </ul>
-        <a href="#qopla-form" class="tj-pris__knapp" onclick="document.querySelector('[name=paket]').value='Hemsida — 500 kr/mån'">Välj Hemsida</a>
+        <a class="sid-om-lank" href="#qopla-form" onclick="document.querySelector('[name=paket]').value='Hemsida — 500 kr/mån'">Välj Hemsida <span aria-hidden="true">&rarr;</span></a>
       </article>
-    </div>
-    <p class="tj-priser__not">* Sociala medier-rabatten gäller de första 3 månaderna för Qopla-kunder. Hemsidan har 24 månaders bindningstid.</p>
+  </div>
+  <p class="sid-tj-priser__not">* Sociala medier-rabatten gäller de första 3 månaderna för Qopla-kunder. Hemsidan har 24 månaders bindningstid.</p>
+</section>
+</div>
+
+<!-- BEVIS: riktiga siffror och sajter som en lugn lista -->
+<section class="sid-tj-sek" id="bilder" aria-labelledby="bevis-rubrik">
+  <div class="sid-om-wrap">
+  <h2 class="sid-tj-h2" id="bevis-rubrik">Restauranger vi redan jobbar med.</h2>
+  <p class="sid-tj-intro">Visningar från två av kundcasen och hemsidor vi byggt, live just nu.</p>
+  <ul class="sid-tj-bevis reveal">
+    <li>
+      <a class="sid-tj-bevis__rad" href="case-fluffy-house.html">
+        <span class="sid-tj-bevis__tal">10,03M</span>
+        <span class="sid-tj-bevis__namn"><span>Fluffy House</span><small>visningar på TikTok och Instagram, sep 2025 till nov 2026</small></span>
+        <span class="sid-tj-bevis__pil" aria-hidden="true">&rarr;</span>
+      </a>
+    </li>
+    <li>
+      <a class="sid-tj-bevis__rad" href="case-brams-burgers.html">
+        <span class="sid-tj-bevis__tal">4,25M</span>
+        <span class="sid-tj-bevis__namn"><span>Brams Burgers</span><small>visningar på TikTok och Instagram, aug 2025 till nov 2026</small></span>
+        <span class="sid-tj-bevis__pil" aria-hidden="true">&rarr;</span>
+      </a>
+    </li>
+    <li>
+      <a class="sid-tj-bevis__rad" href="https://fluffyhouse.se" target="_blank" rel="noopener">
+        <span class="sid-tj-bevis__tal sid-tj-bevis__tal--ord">fluffyhouse.se</span>
+        <span class="sid-tj-bevis__namn"><span>Fluffy House</span><small>hemsidan vi byggt, japanska fluffy pancakes</small><span class="sid-tj-dolj"> (öppnas i ny flik)</span></span>
+        <span class="sid-tj-bevis__pil" aria-hidden="true">&rarr;</span>
+      </a>
+    </li>
+    <li>
+      <a class="sid-tj-bevis__rad" href="https://thw.se" target="_blank" rel="noopener">
+        <span class="sid-tj-bevis__tal sid-tj-bevis__tal--ord">thw.se</span>
+        <span class="sid-tj-bevis__namn"><span>Thai House Wok</span><small>hemsidan vi byggt, thaimat i Stockholm</small><span class="sid-tj-dolj"> (öppnas i ny flik)</span></span>
+        <span class="sid-tj-bevis__pil" aria-hidden="true">&rarr;</span>
+      </a>
+    </li>
+    <li>
+      <a class="sid-tj-bevis__rad" href="https://kebabdudes.com" target="_blank" rel="noopener">
+        <span class="sid-tj-bevis__tal sid-tj-bevis__tal--ord">kebabdudes.com</span>
+        <span class="sid-tj-bevis__namn"><span>Kebab Dudes</span><small>hemsidan vi byggt, kebab i Jakobsberg</small><span class="sid-tj-dolj"> (öppnas i ny flik)</span></span>
+        <span class="sid-tj-bevis__pil" aria-hidden="true">&rarr;</span>
+      </a>
+    </li>
+  </ul>
+  <figure class="sid-tj-citat reveal">
+    <blockquote>”Otroligt bra videos och bilder som de fixar. Kan rekommendera starkt för dig som behöver hemsida eller nån som kan ta hand om dina sociala medier.”</blockquote>
+    <figcaption>George, Dripp'n Burgers</figcaption>
+  </figure>
+  <p class="sid-tj-alla"><a class="sid-om-lank" href="kundcase.html">Se alla kundcase <span aria-hidden="true">&rarr;</span></a></p>
   </div>
 </section>
 
-<!-- FORMULÄR: samma fält, samma källa (qopla) och samma skript som tidigare -->
-<section class="tj-priser tj-priser--form" id="qopla-form" aria-labelledby="form-rubrik">
-  <div class="tj-wrap">
-    <div class="tj-paket tj-paket--form">
-      <div class="tj-form reveal">
-        <h3 id="form-rubrik">Aktivera erbjudandet</h3>
-        <p class="tj-form__intro">Fyll i formuläret så kontaktar vi dig inom 24 timmar för att boka ett kostnadsfritt strategimöte.</p>
-        <form class="lead-form" method="POST">
-          <input type="hidden" name="_subject" value="Ny Qopla-lead">
-          <input type="hidden" name="source" value="qopla">
-          <div class="form-row">
-            <div class="form-group">
-              <label class="form-label" for="q-namn">Namn</label>
-              <input type="text" id="q-namn" name="namn" class="form-input" placeholder="Ditt namn" autocomplete="name" required>
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="q-restaurang">Restaurangnamn</label>
-              <input type="text" id="q-restaurang" name="restaurang" class="form-input" placeholder="Din restaurang" autocomplete="organization" required>
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label class="form-label" for="q-email">E-post</label>
-              <input type="email" id="q-email" name="email" class="form-input" placeholder="din@email.se" autocomplete="email" required>
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="q-telefon">Telefon</label>
-              <input type="tel" id="q-telefon" name="telefon" class="form-input" placeholder="070 000 00 00" autocomplete="tel">
-            </div>
+<!-- FORMULÄR: samma fält, namn och dolda fält som tidigare, samma skript (main.js + lead.js) -->
+<section class="sid-tj-sek sid-tj-form-sek" id="qopla-form" aria-labelledby="form-rubrik">
+  <div class="sid-om-wrap sid-om-ansok__grid">
+    <div>
+      <h2 class="sid-tj-h2" id="form-rubrik">Aktivera erbjudandet</h2>
+      <p>Fyll i formuläret så kontaktar vi dig inom 24 timmar för att boka ett kostnadsfritt strategimöte.</p>
+    </div>
+    <div class="sid-om-form reveal">
+      <form class="lead-form" method="POST">
+        <input type="hidden" name="_subject" value="Ny Qopla-lead">
+        <input type="hidden" name="source" value="qopla">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="q-namn">Namn</label>
+            <input type="text" id="q-namn" name="namn" class="form-input" placeholder="Ditt namn" autocomplete="name" required>
           </div>
           <div class="form-group">
-            <label class="form-label" for="q-paket">Vilket paket intresserar dig?</label>
-            <select id="q-paket" name="paket" class="form-input">
-              <option>Menyfotografering — 5 000 kr</option>
-              <option>Sociala Medier — 11 250 kr/mån</option>
-              <option>Hemsida — 500 kr/mån</option>
-              <option>Alla tjänster</option>
-            </select>
+            <label class="form-label" for="q-restaurang">Restaurangnamn</label>
+            <input type="text" id="q-restaurang" name="restaurang" class="form-input" placeholder="Din restaurang" autocomplete="organization" required>
           </div>
-          <button type="submit" class="tj-form__knapp">Aktivera erbjudandet
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </button>
-        </form>
-      </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="q-email">E-post</label>
+            <input type="email" id="q-email" name="email" class="form-input" placeholder="din@email.se" autocomplete="email" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="q-telefon">Telefon</label>
+            <input type="tel" id="q-telefon" name="telefon" class="form-input" placeholder="070 000 00 00" autocomplete="tel">
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="q-paket">Vilket paket intresserar dig?</label>
+          <select id="q-paket" name="paket" class="form-input">
+            <option>Menyfotografering — 5 000 kr</option>
+            <option>Sociala Medier — 11 250 kr/mån</option>
+            <option>Hemsida — 500 kr/mån</option>
+            <option>Alla tjänster</option>
+          </select>
+        </div>
+        <button type="submit" class="sid-om-skicka">Aktivera erbjudandet
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+      </form>
     </div>
   </div>
 </section>
 
-<!-- FRÅGOR: svaren bygger på villkoren på sidan -->
-<section class="tj-faq" id="fragor" aria-labelledby="faq-rubrik">
-  <div class="tj-wrap tj-faq__grid">
-    <div class="tj-faq__intro">
-      <h2 id="faq-rubrik" data-ord>Vanliga <em class="accent">frågor</em></h2>
+<!-- FRÅGOR: samma frågor och svar som i FAQPage-schemat -->
+<section class="sid-tj-sek" id="fragor" aria-labelledby="faq-rubrik">
+  <div class="sid-om-wrap sid-tj-faq__grid">
+    <div class="sid-tj-faq__intro">
+      <h2 class="sid-tj-h2" id="faq-rubrik">Vanliga frågor</h2>
       <p>Hittar du inte svaret? Ring oss på <a href="tel:+46708425833">070-842 58 33</a> eller mejla <a href="mailto:info@synsnumedia.se">info@synsnumedia.se</a>.</p>
-      <nav class="tj-andra" aria-label="Andra tjänster">
-        <p class="tj-andra__rubrik">Andra tjänster</p>
+      <nav class="sid-tj-andra" aria-label="Andra tjänster">
+        <p class="sid-tj-andra__rubrik">Andra tjänster</p>
         <ul>
           <li><a href="sociala-medier.html">Sociala medier</a></li>
           <li><a href="hemsida.html">Webbdesign</a></li>
@@ -437,27 +367,44 @@
         </ul>
       </nav>
     </div>
-    <div class="tj-faq__lista">
-      <details class="tj-fraga">
-        <summary>Vem kan ta del av erbjudandet?</summary>
-        <div class="tj-fraga__svar"><p>Restauranger som är kunder hos Qopla. Priserna på sidan är exklusiva för Qopla-kunder.</p></div>
-      </details>
-      <details class="tj-fraga">
-        <summary>Hur länge gäller rabatten på sociala medier?</summary>
-        <div class="tj-fraga__svar"><p>Sociala medier-rabatten gäller de första 3 månaderna för Qopla-kunder. Ordinarie pris är 12 500 kr/mån.</p></div>
-      </details>
-      <details class="tj-fraga">
-        <summary>Vad gäller för hemsidan?</summary>
-        <div class="tj-fraga__svar"><p>Hemsidan kostar 500 kr/mån i stället för 1 000 kr/mån. Hemsidan har 24 månaders bindningstid.</p></div>
-      </details>
-      <details class="tj-fraga">
-        <summary>Fungerar hemsidan med Qopla?</summary>
-        <div class="tj-fraga__svar"><p>Ja. Hemsidan kopplas ihop med Qoplas boknings- och beställningssystem, och matbilderna fungerar också i Qoplas digitala meny.</p></div>
-      </details>
-      <details class="tj-fraga">
-        <summary>Vad händer när vi skickar formuläret?</summary>
-        <div class="tj-fraga__svar"><p>Vi kontaktar er inom 24 timmar för att boka ett kostnadsfritt strategimöte.</p></div>
-      </details>
+    <div class="sid-tj-faq__lista">
+    <details class="sid-tj-fraga">
+      <summary>Vem kan ta del av erbjudandet?</summary>
+      <div class="sid-tj-fraga__svar"><p>Restauranger som är kunder hos Qopla. Priserna på sidan är exklusiva för Qopla-kunder.</p></div>
+    </details>
+    <details class="sid-tj-fraga">
+      <summary>Hur länge gäller rabatten på sociala medier?</summary>
+      <div class="sid-tj-fraga__svar"><p>Sociala medier-rabatten gäller de första 3 månaderna för Qopla-kunder. Ordinarie pris är 12 500 kr/mån.</p></div>
+    </details>
+    <details class="sid-tj-fraga">
+      <summary>Vad gäller för hemsidan?</summary>
+      <div class="sid-tj-fraga__svar"><p>Hemsidan kostar 500 kr/mån i stället för 1 000 kr/mån. Hemsidan har 24 månaders bindningstid.</p></div>
+    </details>
+    <details class="sid-tj-fraga">
+      <summary>Fungerar hemsidan med Qopla?</summary>
+      <div class="sid-tj-fraga__svar"><p>Ja. Hemsidan kopplas ihop med Qoplas boknings- och beställningssystem, och matbilderna fungerar också i Qoplas digitala meny.</p></div>
+    </details>
+    <details class="sid-tj-fraga">
+      <summary>Vad händer när vi skickar formuläret?</summary>
+      <div class="sid-tj-fraga__svar"><p>Vi kontaktar er inom 24 timmar för att boka ett kostnadsfritt strategimöte.</p></div>
+    </details>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAKT: text till vänster, två foton till höger (samma block som Om oss) -->
+<section class="sid-tj-sek sid-om-kontakt" id="kontakt" aria-labelledby="tj-kontakt-rubrik">
+  <div class="sid-om-wrap sid-om-kontakt__grid">
+    <div>
+      <h2 class="sid-om-kontakt__rubrik" id="tj-kontakt-rubrik">Kontakta oss för att prata om ert nästa steg.</h2>
+      <ul class="sid-om-kontakt__rader">
+        <li>Mejl: <a href="mailto:info@synsnumedia.se">info@synsnumedia.se</a></li>
+        <li>Telefon: <a href="tel:+46708425833">070-842 58 33</a></li>
+      </ul>
+    </div>
+    <div class="sid-om-kollage">
+      <img class="sid-om-kollage__ruta" src="/assets/media/69ef7b2c0d66f2a6659d7c14.webp" alt="Personalen på Fluffy House förbereder pannkakor i köket" width="1200" height="1500" loading="lazy" decoding="async">
+      <img class="sid-om-kollage__cirkel" src="/assets/media/69ee60bfb0e5e2bb7fef71c2.webp" alt="Sushi, friterade bitar och sås hos Sushi Revolution" width="1200" height="1500" loading="lazy" decoding="async">
     </div>
   </div>
 </section>
@@ -525,7 +472,7 @@
 
 <script src="js/lead.js"></script>
 <script src="js/main.js"></script>
-<script src="js/tjanst.js"></script>
+<script src="js/sid-tj.js"></script>
 <script>
 (function(){
   var MAP={hero:["#hero","header",".hero"],om:["#om","#about",".about"],

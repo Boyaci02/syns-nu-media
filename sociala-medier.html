@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="css/global.css">
   <link rel="stylesheet" href="css/pages.css">
   <link rel="stylesheet" href="css/v3.css">
-  <link rel="stylesheet" href="css/tjanst.css">
+  <link rel="stylesheet" href="css/sidor.css">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -74,7 +74,7 @@
 }
   </script>
 </head>
-<body>
+<body class="sid-pastell">
 
 <!-- NAV -->
 <nav id="nav" role="navigation" aria-label="Huvudnavigering">
@@ -129,223 +129,70 @@
   </div>
 </div>
 
-<main id="main" class="tj">
+<main id="main" class="sid-om sid-tj">
 
-<!-- HERO: kundvideor i telefonformat, rubriken kommer in ord för ord, tre lager rör sig i olika takt vid scroll -->
-<section class="tj-hero" id="hero" aria-label="Sociala medier för restauranger">
-  <div class="tj-hero__bg" data-lager="0.18" aria-hidden="true"></div>
-  <div class="tj-hero__inner">
-    <div class="tj-hero__text" data-lager="-0.06">
-      <h1 class="tj-hero__h1" data-ord>Din restaurang på <em class="accent">varje feed,</em> varje dag</h1>
-      <p class="tj-hero__lead tj-in" style="--d:520ms">Vi filmar hos er, klipper, publicerar och svarar era följare på Instagram, TikTok och Facebook. Ni lagar maten.</p>
-      <div class="tj-hero__cta tj-in" style="--d:640ms">
-        <a href="kontakt.html" class="pill-btn pill-btn--dark tj-knapp">
-          Boka gratis möte
-          <span class="pill-btn__arrow" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </span>
-        </a>
-        <a href="#priser" class="tj-lank">Se priser</a>
-      </div>
-      <p class="tj-hero__fakta tj-in" style="--d:760ms">Från 7 500 kr/mån <span aria-hidden="true">·</span> 3 månaders bindningstid</p>
+<!-- RUBRIK + PÅSTÅENDE + PANEL (förlaga: vekst.se/services/strategy-development) -->
+<header class="sid-tj-topp" id="hero">
+  <div class="sid-om-wrap sid-tj-topp__grid">
+    <h1 class="sid-tj-h1">Sociala medier för restauranger</h1>
+    <p class="sid-tj-pastaende">Din restaurang på varje feed, varje dag.</p>
+  </div>
+  <div class="sid-om-wrap">
+    <div class="sid-tj-panel" role="group" aria-label="Videor vi gjort åt våra kunder">
+     <div class="sid-tj-trio sid-tj-trio--reels">
+      <figure class="sid-tj-lager sid-tj-lager--1">
+        <div class="sid-tj-reel"><video src="/assets/media/tjanst/reel-burgare.mp4" poster="/assets/media/tjanst/reel-burgare.webp" muted loop playsinline preload="none" width="540" height="960" aria-label="Smashburgare som byggs i köket"></video></div>
+      </figure>
+      <figure class="sid-tj-lager sid-tj-lager--2">
+        <div class="sid-tj-reel"><video src="/assets/media/tjanst/reel-sushi.mp4" poster="/assets/media/tjanst/reel-sushi.webp" muted loop playsinline preload="none" width="540" height="960" aria-label="Två kreatörer provar sushi från Sushi Revolution i köpcentret"></video></div>
+      </figure>
+      <figure class="sid-tj-lager sid-tj-lager--3">
+        <div class="sid-tj-reel"><video src="/assets/media/tjanst/reel-pannkakor.mp4" poster="/assets/media/tjanst/reel-pannkakor.webp" muted loop playsinline autoplay preload="metadata" width="540" height="960" aria-label="Fluffiga pannkakor som spritsas med grädde hos Fluffy House"></video></div>
+      </figure>
+     </div>
     </div>
+  </div>
+</header>
 
-    <div class="tj-hero__reels" aria-label="Videor vi gjort åt våra kunder">
-      <figure class="tj-reel tj-reel--a" data-lager="0.10">
-        <div class="tj-reel__ram">
-          <video src="/assets/media/tjanst/reel-burgare.mp4" poster="/assets/media/tjanst/reel-burgare.webp" muted loop playsinline preload="none" width="540" height="960" aria-label="Smashburgare som byggs i köket"></video>
-        </div>
-      </figure>
-      <figure class="tj-reel tj-reel--b" data-lager="-0.04">
-        <div class="tj-reel__ram">
-          <video src="/assets/media/tjanst/reel-pannkakor.mp4" poster="/assets/media/tjanst/reel-pannkakor.webp" muted loop playsinline autoplay preload="metadata" width="540" height="960" aria-label="Fluffiga pannkakor som spritsas med grädde hos Fluffy House"></video>
-        </div>
-      </figure>
-      <figure class="tj-reel tj-reel--c" data-lager="0.20">
-        <div class="tj-reel__ram">
-          <video src="/assets/media/tjanst/reel-sushi.mp4" poster="/assets/media/tjanst/reel-sushi.webp" muted loop playsinline preload="none" width="540" height="960" aria-label="Två kreatörer provar sushi från Sushi Revolution i köpcentret"></video>
-        </div>
-      </figure>
+<!-- TVÅ STYCKEN -->
+<section class="sid-tj-text reveal" id="om" aria-label="Om tjänsten">
+  <div class="sid-om-wrap">
+    <p>Vi filmar hos er, klipper, publicerar och svarar era följare på Instagram, TikTok och Facebook. Ni lagar maten.</p>
+    <p>Från strategi till publicering. Vi sköter hela flödet, så att ni syns med rätt budskap i rätt kanal.</p>
+    <div class="sid-tj-handling">
+      <a class="sid-om-lank" href="kontakt.html">Boka gratis möte <span aria-hidden="true">&rarr;</span></a>
+      <a class="sid-om-lank" href="#priser">Se priser <span aria-hidden="true">&rarr;</span></a>
     </div>
+    <p class="sid-tj-fakta">Från 7 500 kr/mån <span aria-hidden="true">·</span> 3 månaders bindningstid</p>
   </div>
 </section>
 
-<!-- VAD SOM INGÅR: staplade kort som lägger sig över varandra vid scroll -->
-<section class="tj-ingar" id="ingar" aria-labelledby="ingar-rubrik">
-  <div class="tj-wrap">
-    <header class="tj-huvud">
-      <h2 id="ingar-rubrik" data-ord>Allt som ingår, <em class="accent">varje månad.</em></h2>
-      <p>Från strategi till publicering. Vi sköter hela flödet, så att ni syns med rätt budskap i rätt kanal.</p>
-    </header>
-
-    <ol class="tj-stack">
-      <li class="tj-kort tj-kort--1">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">01</span>
-            <div class="tj-kort__brod">
-              <h3>Strategi</h3>
-              <p>En plan som utgår från er restaurang, era gäster och konkurrensen i området. Vi vet vad som fungerar i restaurangbranschen och bygger månaden kring det.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild">
-            <img src="/assets/media/69ee59089fe87a999429e24d.webp" alt="Dukat bord med flera rätter och vin" width="1200" height="1500" loading="lazy" decoding="async">
-          </div>
-        </div>
-      </li>
-      <li class="tj-kort tj-kort--2">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">02</span>
-            <div class="tj-kort__brod">
-              <h3>Inspelning på plats</h3>
-              <p>En inspelningsdag i månaden hos er. Vi står för idé, manus och filmning och fotograferar rätter, miljö och personal. Riktigt innehåll, inga bildbanker.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild">
-            <img src="/assets/media/69ee70ce717d5dd4e12c2c26.webp" alt="Kock som skrattar i köket under en inspelningsdag" width="1200" height="1500" loading="lazy" decoding="async">
-          </div>
-        </div>
-      </li>
-      <li class="tj-kort tj-kort--3">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">03</span>
-            <div class="tj-kort__brod">
-              <h3>Redigering för TikTok och Reels</h3>
-              <p>Korta videor som visar er restaurangs personlighet och rätter. Vi klipper för hur varje plattform fungerar, så att klippet fångar från första sekunden.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild tj-kort__bild--video">
-            <video src="/assets/media/tjanst/reel-kebab.mp4" poster="/assets/media/tjanst/reel-kebab.webp" muted loop playsinline preload="none" width="540" height="960" aria-label="Kort video från en kebabrestaurang, klippt för Reels"></video>
-          </div>
-        </div>
-      </li>
-      <li class="tj-kort tj-kort--4">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">04</span>
-            <div class="tj-kort__brod">
-              <h3>Publicering</h3>
-              <p>Färdiga videor och bilder går ut på TikTok, Instagram och Facebook vid rätt tid. Vill ni nå fler kör vi riktade annonser mot matälskare i ert område.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild">
-            <img src="/assets/media/69ea91b1717d5dd4e173eb96.webp" alt="Mobil som visar en restaurangs flöde på Instagram" width="700" height="1000" loading="lazy" decoding="async">
-          </div>
-        </div>
-      </li>
-      <li class="tj-kort tj-kort--5">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">05</span>
-            <div class="tj-kort__brod">
-              <h3>Vi svarar era gäster</h3>
-              <p>Kommentarer och meddelanden besvaras löpande, så att ingen fråga blir hängande. Snabba svar bygger förtroende och ger fler bokningar.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild">
-            <img src="/assets/media/69ef7626481c62debadf58b9.webp" alt="Personalen på Fluffy House samlad vid öppningen" width="1200" height="1500" loading="lazy" decoding="async">
-          </div>
-        </div>
-      </li>
-      <li class="tj-kort tj-kort--6">
-        <div class="tj-kort__yta">
-          <div class="tj-kort__text">
-            <span class="tj-kort__nr">06</span>
-            <div class="tj-kort__brod">
-              <h3>Månadsrapport</h3>
-              <p>Varje månad får ni en tydlig rapport med räckvidd, följartillväxt, engagemang och vad vi planerar härnäst.</p>
-            </div>
-          </div>
-          <div class="tj-kort__bild">
-            <img src="/assets/media/case-stekt-hero.webp" alt="Kö vid disken hos Stekt Burgers &amp; Stuff" width="1200" height="1500" loading="lazy" decoding="async">
-          </div>
-        </div>
-      </li>
-    </ol>
-  </div>
+<!-- VIT SEKTION: det som ingår som pil-lista, sedan priserna -->
+<div class="sid-tj-vit">
+<section class="sid-om-wrap" id="ingar" aria-labelledby="ingar-rubrik">
+  <h2 class="sid-tj-h2" id="ingar-rubrik">Det här ingår varje månad</h2>
+  <ul class="sid-tj-pilar reveal">
+      <li>Strategi<span class="sid-tj-pilar__text">En plan som utgår från er restaurang, era gäster och konkurrensen i området. Vi vet vad som fungerar i restaurangbranschen och bygger månaden kring det.</span></li>
+      <li>Inspelning på plats<span class="sid-tj-pilar__text">En inspelningsdag i månaden hos er. Vi står för idé, manus och filmning och fotograferar rätter, miljö och personal. Riktigt innehåll, inga bildbanker.</span></li>
+      <li>Redigering för TikTok och Reels<span class="sid-tj-pilar__text">Korta videor som visar er restaurangs personlighet och rätter. Vi klipper för hur varje plattform fungerar, så att klippet fångar från första sekunden.</span></li>
+      <li>Publicering<span class="sid-tj-pilar__text">Färdiga videor och bilder går ut på TikTok, Instagram och Facebook vid rätt tid. Vill ni nå fler kör vi riktade annonser mot matälskare i ert område.</span></li>
+      <li>Vi svarar era gäster<span class="sid-tj-pilar__text">Kommentarer och meddelanden besvaras löpande, så att ingen fråga blir hängande. Snabba svar bygger förtroende och ger fler bokningar.</span></li>
+      <li>Månadsrapport<span class="sid-tj-pilar__text">Varje månad får ni en tydlig rapport med räckvidd, följartillväxt, engagemang och vad vi planerar härnäst.</span></li>
+  </ul>
 </section>
 
-<!-- BEVIS: riktiga siffror från kundcasen, tickar upp när raden kommer in -->
-<section class="tj-bevis" id="resultat" aria-labelledby="bevis-rubrik">
-  <div class="tj-wrap">
-    <header class="tj-huvud tj-huvud--ljus">
-      <h2 id="bevis-rubrik" data-ord>Siffror från riktiga konton, <em class="accent">inte uppskattningar.</em></h2>
-      <p>Visningar på TikTok och Instagram för några av restaurangerna vi jobbar med. Hela historien finns i varje kundcase.</p>
-    </header>
-
-    <ul class="tj-lista">
-      <li>
-        <a class="tj-rad" href="case-fluffy-house.html">
-          <img class="tj-rad__bild" src="/assets/media/tjanst/bevis-fluffy.webp" alt="" width="400" height="500" loading="lazy" decoding="async">
-          <span class="tj-rad__tal"><span data-tal="10.03" data-dec="2">10,03</span>M</span>
-          <span class="tj-rad__namn">Fluffy House<small>visningar, sep 2025 till nov 2026</small></span>
-          <span class="tj-rad__pil" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-        </a>
-      </li>
-      <li>
-        <a class="tj-rad" href="case-sushirevolution.html">
-          <img class="tj-rad__bild" src="/assets/media/tjanst/bevis-sushi.webp" alt="" width="400" height="500" loading="lazy" decoding="async">
-          <span class="tj-rad__tal"><span data-tal="6.23" data-dec="2">6,23</span>M</span>
-          <span class="tj-rad__namn">Sushi Revolution<small>visningar från helt nya konton, nov 2025 till nov 2026</small></span>
-          <span class="tj-rad__pil" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-        </a>
-      </li>
-      <li>
-        <a class="tj-rad" href="case-brams-burgers.html">
-          <img class="tj-rad__bild" src="/assets/media/tjanst/bevis-brams.webp" alt="" width="400" height="500" loading="lazy" decoding="async">
-          <span class="tj-rad__tal"><span data-tal="4.25" data-dec="2">4,25</span>M</span>
-          <span class="tj-rad__namn">Brams Burgers<small>visningar, aug 2025 till nov 2026</small></span>
-          <span class="tj-rad__pil" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-        </a>
-      </li>
-      <li>
-        <a class="tj-rad" href="case-falafelbaren.html">
-          <img class="tj-rad__bild" src="/assets/media/tjanst/bevis-falafel.webp" alt="" width="400" height="500" loading="lazy" decoding="async">
-          <span class="tj-rad__tal"><span data-tal="1.98" data-dec="2">1,98</span>M</span>
-          <span class="tj-rad__namn">Falafelbaren<small>visningar, dec 2025 till nov 2026, Pro-paketet</small></span>
-          <span class="tj-rad__pil" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-        </a>
-      </li>
-      <li>
-        <a class="tj-rad" href="case-mazraa.html">
-          <img class="tj-rad__bild" src="/assets/media/tjanst/bevis-mazraa.webp" alt="" width="400" height="500" loading="lazy" decoding="async">
-          <span class="tj-rad__tal"><span data-tal="1.45" data-dec="2">1,45</span>M</span>
-          <span class="tj-rad__namn">Mazra'a<small>visningar, okt 2025 till nov 2026</small></span>
-          <span class="tj-rad__pil" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-        </a>
-      </li>
-    </ul>
-
-    <div class="tj-bevis__fot">
-      <figure class="tj-citat reveal">
-        <blockquote>”Fantastiskt team bakom företaget! Från starten har det känts genomgående bra ända till slutresultatet. Kreativa idéer, hög kvalitet samt toppen kundbemötande.”</blockquote>
-        <figcaption>Garo, ägare, Östermalmsgrillen</figcaption>
-      </figure>
-      <a href="kundcase.html" class="pill-btn tj-knapp reveal">
-        Se alla kundcase
-        <span class="pill-btn__arrow" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- PRISER: samma tre paket och innehåll som tidigare, Pro framhävt -->
-<section class="tj-priser" id="priser" aria-labelledby="priser-rubrik">
-  <div class="tj-wrap">
-    <header class="tj-huvud tj-huvud--mitt">
-      <h2 id="priser-rubrik" data-ord>Välj det paket <em class="accent">som passar er</em></h2>
-      <p>3 månaders bindningstid. Våra kunder stannar kvar för att det ger resultat.</p>
-    </header>
-
-    <div class="tj-paket reveal-stagger">
-      <article class="tj-pris">
-        <h3 class="tj-pris__namn">Basic Plan</h3>
-        <p class="tj-pris__belopp">7 500 <span>kr/mån</span></p>
-        <ul class="tj-pris__lista">
+<section class="sid-om-wrap sid-tj-priser" id="priser" aria-labelledby="priser-rubrik">
+  <h2 class="sid-tj-h2" id="priser-rubrik">Välj det paket som passar er</h2>
+  <p class="sid-tj-intro">3 månaders bindningstid. Våra kunder stannar kvar för att det ger resultat.</p>
+  <div class="sid-tj-paket reveal">
+      <article class="sid-tj-pris">
+       <div>
+        <div class="sid-tj-pris__topp">
+          <h3 class="sid-tj-pris__namn">Basic Plan</h3>
+        </div>
+        <p class="sid-tj-pris__belopp">7 500 <span>kr/mån</span></p>
+       </div>
+        <ul class="sid-tj-pris__lista">
           <li>1 inspelning/mån</li>
           <li>2 videos/mån</li>
           <li>6 bilder/mån</li>
@@ -353,14 +200,17 @@
           <li>Google Optimering</li>
           <li>Hantering av Google Profil</li>
         </ul>
-        <a href="kontakt.html" class="tj-pris__knapp">Kom igång</a>
+        <a class="sid-om-lank" href="kontakt.html">Kom igång <span aria-hidden="true">&rarr;</span></a>
       </article>
-
-      <article class="tj-pris tj-pris--pro">
-        <p class="tj-pris__etikett">Mest Populär</p>
-        <h3 class="tj-pris__namn">Pro Plan</h3>
-        <p class="tj-pris__belopp">12 500 <span>kr/mån</span></p>
-        <ul class="tj-pris__lista">
+      <article class="sid-tj-pris">
+       <div>
+        <div class="sid-tj-pris__topp">
+          <h3 class="sid-tj-pris__namn">Pro Plan</h3>
+          <p class="sid-tj-pris__etikett">Mest Populär</p>
+        </div>
+        <p class="sid-tj-pris__belopp">12 500 <span>kr/mån</span></p>
+       </div>
+        <ul class="sid-tj-pris__lista">
           <li>1 inspelning/mån</li>
           <li>4 videos/mån</li>
           <li>4 bilder/mån</li>
@@ -369,13 +219,16 @@
           <li>Marknadsföring</li>
           <li>Advanced targeting AI</li>
         </ul>
-        <a href="kontakt.html" class="tj-pris__knapp">Boka nu</a>
+        <a class="sid-om-lank" href="kontakt.html">Boka nu <span aria-hidden="true">&rarr;</span></a>
       </article>
-
-      <article class="tj-pris">
-        <h3 class="tj-pris__namn">Premium Plan</h3>
-        <p class="tj-pris__belopp">20 000 <span>kr/mån</span></p>
-        <ul class="tj-pris__lista">
+      <article class="sid-tj-pris">
+       <div>
+        <div class="sid-tj-pris__topp">
+          <h3 class="sid-tj-pris__namn">Premium Plan</h3>
+        </div>
+        <p class="sid-tj-pris__belopp">20 000 <span>kr/mån</span></p>
+       </div>
+        <ul class="sid-tj-pris__lista">
           <li>1 inspelning/mån</li>
           <li>8 videos/mån</li>
           <li>6 bilder/mån</li>
@@ -384,20 +237,70 @@
           <li>Marknadsföring</li>
           <li>Advanced targeting AI</li>
         </ul>
-        <a href="kontakt.html" class="tj-pris__knapp">Kontakta oss</a>
+        <a class="sid-om-lank" href="kontakt.html">Kontakta oss <span aria-hidden="true">&rarr;</span></a>
       </article>
-    </div>
+  </div>
+</section>
+</div>
+
+<!-- BEVIS: riktiga siffror och sajter som en lugn lista -->
+<section class="sid-tj-sek" id="resultat" aria-labelledby="bevis-rubrik">
+  <div class="sid-om-wrap">
+  <h2 class="sid-tj-h2" id="bevis-rubrik">Siffror från riktiga konton, inte uppskattningar.</h2>
+  <p class="sid-tj-intro">Visningar på TikTok och Instagram för några av restaurangerna vi jobbar med. Hela historien finns i varje kundcase.</p>
+  <ul class="sid-tj-bevis reveal">
+    <li>
+      <a class="sid-tj-bevis__rad" href="case-fluffy-house.html">
+        <span class="sid-tj-bevis__tal">10,03M</span>
+        <span class="sid-tj-bevis__namn"><span>Fluffy House</span><small>visningar, sep 2025 till nov 2026</small></span>
+        <span class="sid-tj-bevis__pil" aria-hidden="true">&rarr;</span>
+      </a>
+    </li>
+    <li>
+      <a class="sid-tj-bevis__rad" href="case-sushirevolution.html">
+        <span class="sid-tj-bevis__tal">6,23M</span>
+        <span class="sid-tj-bevis__namn"><span>Sushi Revolution</span><small>visningar från helt nya konton, nov 2025 till nov 2026</small></span>
+        <span class="sid-tj-bevis__pil" aria-hidden="true">&rarr;</span>
+      </a>
+    </li>
+    <li>
+      <a class="sid-tj-bevis__rad" href="case-brams-burgers.html">
+        <span class="sid-tj-bevis__tal">4,25M</span>
+        <span class="sid-tj-bevis__namn"><span>Brams Burgers</span><small>visningar, aug 2025 till nov 2026</small></span>
+        <span class="sid-tj-bevis__pil" aria-hidden="true">&rarr;</span>
+      </a>
+    </li>
+    <li>
+      <a class="sid-tj-bevis__rad" href="case-falafelbaren.html">
+        <span class="sid-tj-bevis__tal">1,98M</span>
+        <span class="sid-tj-bevis__namn"><span>Falafelbaren</span><small>visningar, dec 2025 till nov 2026, Pro-paketet</small></span>
+        <span class="sid-tj-bevis__pil" aria-hidden="true">&rarr;</span>
+      </a>
+    </li>
+    <li>
+      <a class="sid-tj-bevis__rad" href="case-mazraa.html">
+        <span class="sid-tj-bevis__tal">1,45M</span>
+        <span class="sid-tj-bevis__namn"><span>Mazra'a</span><small>visningar, okt 2025 till nov 2026</small></span>
+        <span class="sid-tj-bevis__pil" aria-hidden="true">&rarr;</span>
+      </a>
+    </li>
+  </ul>
+  <figure class="sid-tj-citat reveal">
+    <blockquote>”Fantastiskt team bakom företaget! Från starten har det känts genomgående bra ända till slutresultatet. Kreativa idéer, hög kvalitet samt toppen kundbemötande.”</blockquote>
+    <figcaption>Garo, ägare, Östermalmsgrillen</figcaption>
+  </figure>
+  <p class="sid-tj-alla"><a class="sid-om-lank" href="kundcase.html">Se alla kundcase <span aria-hidden="true">&rarr;</span></a></p>
   </div>
 </section>
 
-<!-- FRÅGOR: svaren kommer från kontaktsidans FAQ -->
-<section class="tj-faq" id="fragor" aria-labelledby="faq-rubrik">
-  <div class="tj-wrap tj-faq__grid">
-    <div class="tj-faq__intro">
-      <h2 id="faq-rubrik" data-ord>Vanliga <em class="accent">frågor</em></h2>
+<!-- FRÅGOR: samma frågor och svar som i FAQPage-schemat -->
+<section class="sid-tj-sek" id="fragor" aria-labelledby="faq-rubrik">
+  <div class="sid-om-wrap sid-tj-faq__grid">
+    <div class="sid-tj-faq__intro">
+      <h2 class="sid-tj-h2" id="faq-rubrik">Vanliga frågor</h2>
       <p>Hittar du inte svaret? Ring oss på <a href="tel:+46708425833">070-842 58 33</a> eller mejla <a href="mailto:info@synsnumedia.se">info@synsnumedia.se</a>.</p>
-      <nav class="tj-andra" aria-label="Andra tjänster">
-        <p class="tj-andra__rubrik">Andra tjänster</p>
+      <nav class="sid-tj-andra" aria-label="Andra tjänster">
+        <p class="sid-tj-andra__rubrik">Andra tjänster</p>
         <ul>
           <li><a href="hemsida.html">Webbdesign</a></li>
           <li><a href="seo.html">SEO</a></li>
@@ -407,27 +310,44 @@
         </ul>
       </nav>
     </div>
-    <div class="tj-faq__lista">
-      <details class="tj-fraga">
-        <summary>Är det bindningstid?</summary>
-        <div class="tj-fraga__svar"><p>Ja, 3 månader. Vi tror på samarbeten som hinner ge riktiga resultat, och våra kunder stannar kvar för att det fungerar.</p></div>
-      </details>
-      <details class="tj-fraga">
-        <summary>Hur snabbt ser vi resultat?</summary>
-        <div class="tj-fraga__svar"><p>De flesta kunder ser tydliga resultat inom 30 till 60 dagar. Sociala medier kan ge effekt redan de första veckorna.</p></div>
-      </details>
-      <details class="tj-fraga">
-        <summary>Hur går inspelningen till?</summary>
-        <div class="tj-fraga__svar"><p>Vi kommer till restaurangen en gång i månaden och fotograferar och filmar rätter, miljö och personal. Ljus, styling och redigering sköter vi. Ni ser till att maten ser bra ut.</p></div>
-      </details>
-      <details class="tj-fraga">
-        <summary>Får vi godkänna innehållet innan det publiceras?</summary>
-        <div class="tj-fraga__svar"><p>Ja. Vi delar en innehållskalender i förväg och ni godkänner allt innan det går ut. Många väljer att lita helt på oss efter ett par månader, men ni bestämmer alltid.</p></div>
-      </details>
-      <details class="tj-fraga">
-        <summary>Jobbar ni med alla typer av restauranger?</summary>
-        <div class="tj-fraga__svar"><p>Ja. Pizzerior, sushi, fine dining, caféer, kebab, hamburgare, asiatisk mat och mer. Vi är specialiserade på restaurangbranschen, inte på ett visst kök.</p></div>
-      </details>
+    <div class="sid-tj-faq__lista">
+    <details class="sid-tj-fraga">
+      <summary>Är det bindningstid?</summary>
+      <div class="sid-tj-fraga__svar"><p>Ja, 3 månader. Vi tror på samarbeten som hinner ge riktiga resultat, och våra kunder stannar kvar för att det fungerar.</p></div>
+    </details>
+    <details class="sid-tj-fraga">
+      <summary>Hur snabbt ser vi resultat?</summary>
+      <div class="sid-tj-fraga__svar"><p>De flesta kunder ser tydliga resultat inom 30 till 60 dagar. Sociala medier kan ge effekt redan de första veckorna.</p></div>
+    </details>
+    <details class="sid-tj-fraga">
+      <summary>Hur går inspelningen till?</summary>
+      <div class="sid-tj-fraga__svar"><p>Vi kommer till restaurangen en gång i månaden och fotograferar och filmar rätter, miljö och personal. Ljus, styling och redigering sköter vi. Ni ser till att maten ser bra ut.</p></div>
+    </details>
+    <details class="sid-tj-fraga">
+      <summary>Får vi godkänna innehållet innan det publiceras?</summary>
+      <div class="sid-tj-fraga__svar"><p>Ja. Vi delar en innehållskalender i förväg och ni godkänner allt innan det går ut. Många väljer att lita helt på oss efter ett par månader, men ni bestämmer alltid.</p></div>
+    </details>
+    <details class="sid-tj-fraga">
+      <summary>Jobbar ni med alla typer av restauranger?</summary>
+      <div class="sid-tj-fraga__svar"><p>Ja. Pizzerior, sushi, fine dining, caféer, kebab, hamburgare, asiatisk mat och mer. Vi är specialiserade på restaurangbranschen, inte på ett visst kök.</p></div>
+    </details>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAKT: text till vänster, två foton till höger (samma block som Om oss) -->
+<section class="sid-tj-sek sid-om-kontakt" id="kontakt" aria-labelledby="tj-kontakt-rubrik">
+  <div class="sid-om-wrap sid-om-kontakt__grid">
+    <div>
+      <h2 class="sid-om-kontakt__rubrik" id="tj-kontakt-rubrik">Kontakta oss för att prata om ert nästa steg.</h2>
+      <ul class="sid-om-kontakt__rader">
+        <li>Mejl: <a href="mailto:info@synsnumedia.se">info@synsnumedia.se</a></li>
+        <li>Telefon: <a href="tel:+46708425833">070-842 58 33</a></li>
+      </ul>
+    </div>
+    <div class="sid-om-kollage">
+      <img class="sid-om-kollage__ruta" src="/assets/media/69ee70ce717d5dd4e12c2c26.webp" alt="Kock som skrattar i köket under en inspelningsdag" width="1200" height="1500" loading="lazy" decoding="async">
+      <img class="sid-om-kollage__cirkel" src="/assets/media/69ef7626481c62debadf58b9.webp" alt="Personalen på Fluffy House samlad vid öppningen" width="1200" height="1500" loading="lazy" decoding="async">
     </div>
   </div>
 </section>
@@ -496,7 +416,7 @@
 
 <script src="js/lead.js"></script>
 <script src="js/main.js"></script>
-<script src="js/tjanst.js"></script>
+<script src="js/sid-tj.js"></script>
 <script>
 (function(){
   var MAP={hero:["#hero","header",".hero"],om:["#om","#about",".about"],
