@@ -22,7 +22,7 @@
     efternamn: 'Efternamn', byra: 'Byrå', stad: 'Stad', team: 'Team', videograf: 'Videograf',
     hemsida_status: 'Hemsida i dag', city: 'Stad', role: 'Roll', portfolio: 'Portfolio',
     hemsida: 'Hemsida', poang: 'Poäng', prestanda: 'Prestanda', seo: 'SEO', mobil: 'Mobil',
-    tillganglighet: 'Tillgänglighet'
+    tillganglighet: 'Tillgänglighet', google: 'Google-profil', brister: 'Att åtgärda'
   };
 
   function sida() {

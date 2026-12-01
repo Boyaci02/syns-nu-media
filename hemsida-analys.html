@@ -179,10 +179,11 @@
   .an-tid p { margin: 0; font-size: 0.875rem; color: var(--text-2); display: flex; justify-content: space-between; gap: 12px; }
 
   .an-scen { position: relative; min-height: 520px; border-radius: 28px; background: #fff; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 24px; padding: 32px; }
-  .an-scen::after { content: ''; position: absolute; left: 0; right: 0; height: 120px; top: -120px; pointer-events: none;
-    background: linear-gradient(180deg, transparent, rgba(229,238,158,0.55) 85%, rgba(59,69,17,0.5) 100%); animation: an-skanna 2.6s var(--an-ease) infinite; }
+  .an-scen::after { content: ''; position: absolute; left: 0; right: 0; height: 2px; top: 0; pointer-events: none; z-index: 3;
+    background: linear-gradient(90deg, transparent, var(--an-oliv) 20%, var(--an-oliv) 80%, transparent); box-shadow: 0 0 24px 6px rgba(229,238,158,0.7);
+    opacity: 0.55; animation: an-skanna 3.2s cubic-bezier(0.45, 0, 0.55, 1) infinite alternate; }
   .an-scen.klar::after { display: none; }
-  @keyframes an-skanna { from { transform: translateY(0); } to { transform: translateY(760px); } }
+  @keyframes an-skanna { from { transform: translateY(8px); } to { transform: translateY(calc(var(--scen-h, 520px) - 10px)); } }
   .an-scen__kol { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
   .an-kort { background: #fff; border: 1px solid var(--an-linje); border-radius: 20px; padding: 20px 22px; opacity: 0; transform: translateY(10px); transition: opacity 500ms var(--an-ease), transform 500ms var(--an-ease); }
   .an-kort.syns { opacity: 1; transform: none; }
@@ -208,7 +209,7 @@
   .an-minimatare { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
 
   .an-quiz { background: var(--an-lime-bg); border-radius: 20px; padding: 22px; }
-  .an-quiz__topp { display: flex; justify-content: space-between; gap: 12px; font-size: 0.8125rem; color: var(--text-2); margin-bottom: 10px; }
+  .an-quiz__topp { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; font-size: 0.8125rem; color: var(--text-2); margin-bottom: 10px; }
   .an-quiz h2 { font-size: 1.125rem; font-weight: 500; letter-spacing: -0.01em; margin: 0 0 14px; }
   .an-quiz__val { display: grid; gap: 8px; }
   .an-quiz__val button { text-align: left; background: #fff; border: 1px solid rgba(15,15,16,0.08); border-radius: 14px; padding: 12px 16px; font-size: 0.9375rem; min-height: 46px;
@@ -801,6 +802,8 @@
     $('#an-telefon').style.display = S.namnLage ? 'none' : '';
     $('#an-telefon').classList.remove('syns');
     $('#an-scen').classList.remove('klar');
+    var scen = $('#an-scen');
+    requestAnimationFrame(function () { scen.style.setProperty('--scen-h', scen.offsetHeight + 'px'); });
     setTimeout(function () { $('#an-snip').classList.add('syns'); $('#an-gkort').classList.add('syns'); $('#an-telefon').classList.add('syns'); }, 150);
     $('#an-snip-innehall').innerHTML = '<div class="an-skel" style="width:40%"></div><div class="an-skel" style="width:85%;height:16px"></div><div class="an-skel" style="width:95%"></div><div class="an-skel" style="width:70%"></div>';
     $('#an-gkort-innehall').innerHTML = '<div class="an-skel" style="width:55%;height:16px"></div><div class="an-skel" style="width:35%"></div><div class="an-skel" style="width:65%"></div>';
@@ -918,7 +921,7 @@
       return;
     }
     var q = fragor[S.fraga];
-    box.innerHTML = '<div class="an-quiz__topp"><span>Medan vi mäter: ' + (S.fraga + 1) + ' av ' + fragor.length + ' (frivilligt)</span><button type="button" class="an-lank" id="an-hoppa" style="font-size:13px">Hoppa över</button></div>' +
+    box.innerHTML = '<div class="an-quiz__topp"><span>Medan vi mäter: ' + (S.fraga + 1) + ' av ' + fragor.length + ' (frivilligt)</span><button type="button" class="an-lank" id="an-hoppa" style="font-size:13px;white-space:nowrap">Hoppa över</button></div>' +
       '<h2>' + esc(q.title) + '</h2><div class="an-quiz__val">' + q.options.map(function (o, i) { return '<button type="button" data-i="' + i + '">' + esc(o.label) + '</button>'; }).join('') + '</div>';
     box.querySelectorAll('.an-quiz__val button').forEach(function (b) {
       b.addEventListener('click', function () {
