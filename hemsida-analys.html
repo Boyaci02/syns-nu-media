@@ -1,1923 +1,1367 @@
 <!DOCTYPE html>
 <html lang="sv">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Hur säljande är din restaurangs hemsida? | Syns Nu Media</title>
-<meta name="description" content="Få en gratis personlig analys av din restaurangs hemsida på 60 sekunder." />
-
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gratis hemsideanalys för restauranger | Syns Nu Media</title>
+<meta name="description" content="Mät din restaurangs hemsida och Google-profil gratis. Riktiga siffror från Google PageSpeed och Google Maps: hastighet, synlighet, meny, öppettider och recensioner.">
+<link rel="canonical" href="https://www.synsnumedia.se/hemsida-analys">
+<meta property="og:title" content="Gratis hemsideanalys för restauranger | Syns Nu Media">
+<meta property="og:description" content="Riktiga mätningar av din hemsida och Google-profil, med en lista på vad som kostar dig gäster.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.synsnumedia.se/hemsida-analys">
+<meta property="og:site_name" content="Syns Nu Media">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:image" content="https://www.synsnumedia.se/assets/media/tjanst/sajt-kimli-d.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/v3.css">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
-
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Hemsideanalys för restauranger",
+  "url": "https://www.synsnumedia.se/hemsida-analys",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Webbläsare",
+  "inLanguage": "sv",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "SEK" },
+  "provider": { "@type": "Organization", "name": "Syns Nu Media", "url": "https://www.synsnumedia.se", "telephone": "+46708425833", "email": "info@synsnumedia.se" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Varifrån kommer siffrorna?", "acceptedAnswer": { "@type": "Answer", "text": "Hastighet, SEO och tillgänglighet mäts med Googles PageSpeed Insights. Betyg, recensioner och öppettider hämtas från Google Maps. Resten läser vi direkt från din hemsida. Kan något inte hämtas står det så, vi fyller aldrig i en siffra själva." } },
+    { "@type": "Question", "name": "Kostar analysen något?", "acceptedAnswer": { "@type": "Answer", "text": "Nej. Analysen är gratis och du binder dig inte till något." } },
+    { "@type": "Question", "name": "Varför skiljer sig hastigheten mellan två mätningar?", "acceptedAnswer": { "@type": "Answer", "text": "Googles test laddar sidan på nytt varje gång, och nätet varierar lite. Några poäng upp eller ner är normalt. Samma adress mäts om tidigast efter ett dygn." } }
+  ]
+}
+</script>
 <style>
+  /* ============================================================
+     HEMSIDEANALYS v2 (Emanuel 1/12 2026)
+     Förlaga för struktur: Owner.com restaurant grader (analys-referens/NOTER.md).
+     Formspråk: Syns Nus Vekst-sidor (lime pastell, djup olivpanel, lätt rubrik).
+     Allt med prefix .an- så att inget krockar med global.css.
+     ============================================================ */
   :root {
-    --bg: #FFFFFF;
-    --bg-soft: #F7F7F5;
-    --bg-dark: #0A0A0B;
-    --line: #EAEAE6;
-    --line-strong: #D4D4D0;
-    --text: #0F0F10;
-    --text-dim: #52525B;
-    --text-muted: #A1A1AA;
-    --danger: #C4452F;
-    --warning: #D97706;
-    --success: #10B981;
-    --r-pill: 9999px;
-    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-  }
-
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-
-  html, body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-    overflow-x: hidden;
-  }
-
-  body { line-height: 1.5; font-size: 16px; }
-
-  .container {
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 32px 24px;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-  }
-
-  header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding-bottom: 32px;
-    margin-bottom: 24px;
-    flex-wrap: wrap;
-    gap: 16px;
-  }
-
-  .logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
-  .logo img { height: 26px; width: auto; display: block; }
-
-  .header-tag {
-    font-size: 13px;
-    color: var(--text-muted);
-    font-weight: 500;
-  }
-
-  .gradient-text {
-    font-family: 'Instrument Serif', Georgia, 'Times New Roman', serif;
-    font-style: italic;
-    font-weight: 400;
-    letter-spacing: -0.015em;
-    color: var(--text);
-  }
-
-  .screen {
-    display: none;
-    flex: 1;
-    flex-direction: column;
-    animation: fadeIn 0.4s var(--ease-out);
-  }
-  .screen.active { display: flex; }
-
-  @keyframes fadeIn {
-    from { opacity: 0; transform: translateY(8px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-
-  /* INTRO */
-  .intro { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 40px 0; }
-
-  .eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 0.375rem 0.75rem;
-    background: var(--bg-soft);
-    border: 1px solid var(--line);
-    border-radius: var(--r-pill);
-    font-size: 12px;
-    color: var(--text-dim);
-    margin-bottom: 20px;
-    font-weight: 500;
-    align-self: flex-start;
-  }
-
-  .eyebrow-dot {
-    width: 6px; height: 6px; border-radius: 50%;
-    background: var(--text);
-    animation: pulse 2s ease-in-out infinite;
-  }
-  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
-
-  h1 {
-    font-weight: 600;
-    font-size: clamp(34px, 6vw, 56px);
-    line-height: 1.05;
-    letter-spacing: -0.035em;
-    margin-bottom: 24px;
-    word-break: break-word;
-    hyphens: auto;
-  }
-
-  .lede {
-    font-size: 18px;
-    line-height: 1.55;
-    color: var(--text-dim);
-    max-width: 560px;
-    margin-bottom: 40px;
-  }
-
-  .meta-row {
-    display: flex;
-    gap: 28px;
-    margin-bottom: 40px;
-    flex-wrap: wrap;
-  }
-
-  .meta-item {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 14px;
-    color: var(--text-dim);
-    font-weight: 500;
-  }
-
-  .meta-item svg { width: 18px; height: 18px; color: var(--text); stroke-width: 2; }
-
-  /* BUTTONS */
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    padding: 14px 24px;
-    font-family: inherit;
-    font-size: 15px;
-    font-weight: 600;
-    border: none;
-    border-radius: var(--r-pill);
-    cursor: pointer;
-    transition: all 0.2s var(--ease-out);
-    text-decoration: none;
-    letter-spacing: -0.01em;
-  }
-
-  .btn-primary { background: var(--text); color: var(--bg); }
-  .btn-primary:hover {
-    background: #27272A;
-    transform: translateY(-1px);
-    box-shadow: 0 8px 24px -8px rgba(0,0,0,0.25);
-  }
-  .btn-primary:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
-
-  .btn-secondary {
-    background: transparent;
-    color: var(--text);
-    border: 1px solid var(--line-strong);
-  }
-  .btn-secondary:hover { background: var(--bg-soft); border-color: var(--text); }
-
-  .btn-arrow { transition: transform 0.2s ease; }
-  .btn:hover .btn-arrow { transform: translateX(3px); }
-
-  .cta-row { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
-
-  .trust-text { font-size: 13px; color: var(--text-muted); }
-
-  /* QUESTION */
-  .progress-wrap { margin-bottom: 56px; }
-  .progress-meta {
-    display: flex; justify-content: space-between; align-items: center;
-    margin-bottom: 12px; font-size: 12px; color: var(--text-muted);
-    letter-spacing: 0.04em; font-weight: 600; text-transform: uppercase;
-  }
-  .progress-bar { height: 4px; background: var(--line); border-radius: 2px; overflow: hidden; }
-  .progress-fill {
-    height: 100%;
-    background: var(--text);
-    transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-    width: 0%;
-    border-radius: 2px;
-  }
-
-  .question { flex: 1; display: flex; flex-direction: column; padding: 20px 0 40px; }
-
-  .question-number {
-    font-size: 12px;
-    color: var(--text-dim);
-    margin-bottom: 14px;
-    letter-spacing: 0.04em;
-    font-weight: 600;
-    text-transform: uppercase;
-  }
-
-  .question-title {
-    font-weight: 600;
-    font-size: clamp(24px, 4vw, 34px);
-    line-height: 1.2;
-    letter-spacing: -0.025em;
-    margin-bottom: 12px;
-    word-break: break-word;
-    hyphens: auto;
-  }
-
-  .question-sub { font-size: 15px; color: var(--text-dim); margin-bottom: 36px; line-height: 1.5; }
-
-  .options { display: flex; flex-direction: column; gap: 10px; margin-bottom: 32px; }
-
-  .option {
-    background: var(--bg);
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    padding: 18px 20px;
-    cursor: pointer;
-    text-align: left;
-    color: var(--text);
-    font-family: inherit;
-    font-size: 15px;
-    font-weight: 500;
-    transition: all 0.2s var(--ease-out);
-    display: flex; align-items: center; gap: 14px;
-    width: 100%;
-  }
-
-  .option:hover { border-color: var(--text); background: var(--bg-soft); transform: translateX(2px); }
-  .option.selected { border-color: var(--text); background: var(--bg-soft); }
-
-  .option-marker {
-    width: 26px; height: 26px; min-width: 26px;
-    border-radius: 6px;
-    border: 1.5px solid var(--line-strong);
-    display: grid; place-items: center;
-    transition: all 0.15s ease;
-    font-size: 11px; color: var(--text-dim); font-weight: 600;
-  }
-
-  .option:hover .option-marker,
-  .option.selected .option-marker {
-    border-color: var(--text); background: var(--text); color: var(--bg);
-  }
-
-  .nav-row { display: flex; justify-content: space-between; align-items: center; margin-top: auto; }
-
-  .back-btn {
-    background: none; border: none;
-    color: var(--text-dim);
-    font-family: inherit; font-size: 14px; cursor: pointer;
-    display: flex; align-items: center; gap: 6px;
-    padding: 8px 0; font-weight: 500;
-  }
-  .back-btn:hover { color: var(--text); }
-  .back-btn:disabled { opacity: 0; pointer-events: none; }
-
-  /* URL CAPTURE */
-  .url-capture { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 40px 0; }
-
-  .url-capture h2 {
-    font-weight: 600;
-    font-size: clamp(26px, 4.5vw, 38px);
-    line-height: 1.15;
-    letter-spacing: -0.025em;
-    margin-bottom: 12px;
-  }
-
-  .url-capture .lede { font-size: 16px; margin-bottom: 32px; }
-
-  .url-input-wrap { position: relative; margin-bottom: 16px; }
-
-  .url-input {
-    width: 100%;
-    background: var(--bg);
-    border: 1px solid var(--line-strong);
-    border-radius: 14px;
-    padding: 18px 20px 18px 48px;
-    color: var(--text);
-    font-family: inherit;
-    font-size: 16px;
-    transition: border-color 0.15s ease, box-shadow 0.15s ease;
-  }
-  .url-input:focus {
-    outline: none;
-    border-color: var(--text);
-    box-shadow: 0 0 0 3px rgba(15, 15, 16, 0.08);
-  }
-
-  .url-icon {
-    position: absolute; left: 18px; top: 50%;
-    transform: translateY(-50%);
-    color: var(--text-muted);
-    pointer-events: none;
-  }
-
-  .url-error { color: var(--danger); font-size: 13px; margin-bottom: 16px; display: none; }
-  .url-error.visible { display: block; }
-
-  .url-skip {
-    background: none; border: none;
-    color: var(--text-muted);
-    font-family: inherit; font-size: 13px;
-    cursor: pointer; text-decoration: underline;
-    padding: 0; display: block; margin-top: 14px;
-  }
-  .url-skip:hover { color: var(--text-dim); }
-
-  /* =========================================================
-     SCANNER PRO — browser preview + scan line + gauges + log
-     ========================================================= */
-  .scanner-wrap {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    padding: 24px 0 40px;
-    gap: 20px;
-  }
-
-  .scanner-header {
-    text-align: center;
-    margin-bottom: 4px;
-  }
-
-  .scanner-title {
-    font-weight: 600;
-    font-size: clamp(22px, 3vw, 28px);
-    letter-spacing: -0.02em;
-    margin-bottom: 6px;
-  }
-
-  .scanner-sub {
-    font-size: 14px;
-    color: var(--text-dim);
-  }
-
-  /* Browser preview */
-  .browser-preview {
-    position: relative;
-    background: var(--bg);
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    overflow: hidden;
-    box-shadow: 0 20px 48px -20px rgba(15,15,16,0.18);
-  }
-
-  .browser-chrome {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 10px 14px;
-    background: #F5F5F2;
-    border-bottom: 1px solid var(--line);
-  }
-  .browser-chrome .dot {
-    width: 10px; height: 10px; border-radius: 50%;
-    background: #D4D4D0;
-  }
-  .browser-chrome .dot.r { background: #FF5F57; }
-  .browser-chrome .dot.y { background: #FEBC2E; }
-  .browser-chrome .dot.g { background: #28C840; }
-
-  .browser-url {
-    flex: 1;
-    padding: 5px 12px;
-    background: white;
-    border-radius: 6px;
-    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-size: 12px;
-    color: var(--text-dim);
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-    min-width: 0;
-  }
-
-  .browser-body {
-    position: relative;
-    height: 260px;
-    overflow: hidden;
-    background: linear-gradient(180deg, #FAFAF8 0%, #F4F3EE 100%);
-  }
-
-  /* Skeleton fake content */
-  .skel {
-    position: absolute;
-    background: rgba(15,15,16,0.06);
-    border-radius: 4px;
-    overflow: hidden;
-  }
-  .skel::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.5), transparent);
-    animation: shimmer 2s linear infinite;
-  }
-  @keyframes shimmer {
-    from { transform: translateX(-100%); }
-    to { transform: translateX(100%); }
-  }
-
-  .skel.hero { top: 20px; left: 20px; right: 20px; height: 40px; background: rgba(15,15,16,0.1); }
-  .skel.sub  { top: 72px; left: 20px; width: 65%; height: 14px; }
-  .skel.sub2 { top: 94px; left: 20px; width: 40%; height: 14px; }
-  .skel.img1 { top: 130px; left: 20px; width: 120px; height: 90px; }
-  .skel.img2 { top: 130px; left: 150px; width: 120px; height: 90px; }
-  .skel.img3 { top: 130px; left: 280px; width: 120px; height: 90px; }
-  .skel.line { top: 235px; left: 20px; right: 20px; height: 10px; }
-
-  /* Issue markers that appear during scan */
-  .issue-marker {
-    position: absolute;
-    width: 22px;
-    height: 22px;
-    border-radius: 50%;
-    background: var(--danger);
-    color: white;
-    display: grid;
-    place-items: center;
-    font-size: 12px;
-    font-weight: 700;
-    opacity: 0;
-    transform: scale(0);
-    animation: pop 400ms var(--ease-out) forwards;
-    box-shadow: 0 0 0 4px rgba(196,69,47,0.2);
-    z-index: 2;
-  }
-  .issue-marker::after {
-    content: '';
-    position: absolute;
-    inset: -8px;
-    border-radius: 50%;
-    border: 1px solid var(--danger);
-    opacity: 0.5;
-    animation: pulse-ring 1.6s ease-out infinite;
-  }
-  @keyframes pop {
-    to { opacity: 1; transform: scale(1); }
-  }
-  @keyframes pulse-ring {
-    0% { transform: scale(0.8); opacity: 0.6; }
-    100% { transform: scale(2.2); opacity: 0; }
-  }
-
-  /* Scan line */
-  .scan-line {
-    position: absolute;
-    left: 0; right: 0; top: 0;
-    height: 2px;
-    background: linear-gradient(
-      90deg,
-      transparent 0%,
-      rgba(15,15,16,0.6) 50%,
-      transparent 100%
-    );
-    box-shadow: 0 0 18px rgba(15,15,16,0.8), 0 0 40px rgba(15,15,16,0.35);
-    animation: scanSweep 2.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
-    pointer-events: none;
-    z-index: 3;
-  }
-  .scan-line::before {
-    content: '';
-    position: absolute;
-    top: -100px; left: 0; right: 0; height: 100px;
-    background: linear-gradient(180deg, transparent 0%, rgba(15,15,16,0.05) 100%);
-  }
-  @keyframes scanSweep {
-    0%   { transform: translateY(0); opacity: 0; }
-    10%  { opacity: 1; }
-    90%  { opacity: 1; }
-    100% { transform: translateY(260px); opacity: 0; }
-  }
-
-  /* Gauges row */
-  .gauges {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
-  }
-
-  .gauge {
-    background: var(--bg);
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    padding: 14px 12px;
-    text-align: center;
-  }
-
-  .gauge__ring {
-    width: 60px; height: 60px;
-    margin: 0 auto 8px;
-    position: relative;
-  }
-
-  .gauge__ring svg {
-    width: 100%; height: 100%;
-    transform: rotate(-90deg);
-  }
-
-  .gauge__ring .track {
-    fill: none;
-    stroke: var(--line);
-    stroke-width: 5;
-  }
-
-  .gauge__ring .fill {
-    fill: none;
-    stroke: var(--text);
-    stroke-width: 5;
-    stroke-linecap: round;
-    stroke-dasharray: 163;
-    stroke-dashoffset: 163;
-    transition: stroke-dashoffset 1.2s var(--ease-out);
-  }
-
-  .gauge__ring.good .fill { stroke: var(--success); }
-  .gauge__ring.medium .fill { stroke: var(--warning); }
-  .gauge__ring.bad .fill { stroke: var(--danger); }
-
-  .gauge__num {
-    position: absolute;
-    inset: 0;
-    display: grid;
-    place-items: center;
-    font-weight: 600;
-    font-size: 15px;
-    letter-spacing: -0.03em;
-  }
-
-  .gauge__label {
-    font-size: 11px;
-    font-weight: 600;
-    color: var(--text-dim);
-    letter-spacing: 0.02em;
-  }
-
-  /* Terminal log */
-  .scan-log {
-    background: var(--bg-dark);
-    color: #E5E5E0;
-    border-radius: 12px;
-    padding: 16px 18px;
-    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    font-size: 12.5px;
-    line-height: 1.7;
-    max-height: 180px;
-    overflow: hidden;
-    position: relative;
-  }
-  .scan-log::after {
-    content: '';
-    position: absolute;
-    inset: auto 0 0 0;
-    height: 60px;
-    background: linear-gradient(180deg, transparent 0%, var(--bg-dark) 100%);
-    pointer-events: none;
-  }
-
-  .log-line {
-    display: flex;
-    gap: 10px;
-    opacity: 0;
-    transform: translateY(4px);
-    transition: opacity 300ms ease, transform 300ms ease;
-  }
-  .log-line.visible { opacity: 1; transform: none; }
-  .log-line .prompt { color: var(--success); flex-shrink: 0; }
-  .log-line .dim { color: rgba(229,229,224,0.5); }
-  .log-line .warn { color: var(--warning); font-weight: 600; }
-  .log-line .err { color: #F97066; font-weight: 600; }
-  .log-line .ok { color: var(--success); font-weight: 600; }
-
-  /* Stats ticker */
-  .stats-ticker {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 10px;
-  }
-
-  .tick {
-    background: var(--bg-soft);
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    padding: 12px 14px;
-    text-align: center;
-  }
-  .tick__num {
-    font-size: 20px;
-    font-weight: 600;
-    letter-spacing: -0.02em;
-    line-height: 1;
-    margin-bottom: 3px;
-  }
-  .tick__label {
-    font-size: 10px;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--text-muted);
-    font-weight: 600;
-  }
-
-  /* LOADING (no URL path) */
-  .loading-screen {
-    flex: 1;
-    display: none;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 80px 0;
-  }
-  .loading-screen.active { display: flex; }
-
-  .spinner {
-    width: 44px; height: 44px;
-    border: 2px solid var(--line);
-    border-top-color: var(--text);
-    border-radius: 50%;
-    animation: spin 0.8s linear infinite;
-    margin-bottom: 32px;
-  }
-  @keyframes spin { to { transform: rotate(360deg); } }
-
-  .loading-title { font-size: 20px; font-weight: 600; margin-bottom: 8px; letter-spacing: -0.015em; }
-  .loading-step { font-size: 14px; color: var(--text-dim); height: 20px; transition: opacity 0.3s ease; }
-
-  /* =========================================================
-     RESULT / PREVIEW / GATE
-     ========================================================= */
-  .result-hero { text-align: center; padding: 24px 0 40px; }
-
-  .score-circle { width: 200px; height: 200px; margin: 0 auto 32px; position: relative; }
-  .score-circle svg { transform: rotate(-90deg); width: 100%; height: 100%; }
-  .score-circle .track { fill: none; stroke: var(--line); stroke-width: 6; }
-  .score-circle .fill {
-    fill: none; stroke: var(--text); stroke-width: 6; stroke-linecap: round;
-    transition: stroke-dashoffset 1.5s cubic-bezier(0.4, 0, 0.2, 1);
-  }
-  .score-text { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
-  .score-num { font-weight: 600; font-size: 64px; line-height: 1; letter-spacing: -0.045em; }
-  .score-label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--text-muted); margin-top: 6px; font-weight: 600; }
-
-  .verdict { font-size: 26px; font-weight: 600; margin-bottom: 12px; letter-spacing: -0.025em; }
-  .verdict-sub { font-size: 16px; color: var(--text-dim); line-height: 1.5; max-width: 500px; margin: 0 auto 20px; }
-
-  .issue-summary {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 8px 14px;
-    background: rgba(196,69,47,0.08);
-    border: 1px solid rgba(196,69,47,0.2);
-    color: var(--danger);
-    border-radius: var(--r-pill);
-    font-size: 13px;
-    font-weight: 600;
-  }
-  .issue-summary svg { width: 14px; height: 14px; }
-
-  /* Gauges summary (reuse from scanner, shown again in result) */
-  .result-gauges {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
-    margin-bottom: 32px;
-  }
-
-  /* Insights list */
-  .insights-title {
-    font-size: 22px;
-    font-weight: 600;
-    letter-spacing: -0.02em;
-    margin-bottom: 16px;
-  }
-
-  .insights { margin-bottom: 32px; }
-
-  .insight {
-    background: var(--bg);
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    padding: 18px 20px;
-    display: flex;
-    gap: 14px;
-    margin-bottom: 10px;
-  }
-  .insight-icon {
-    width: 28px; height: 28px; min-width: 28px;
-    border-radius: 8px;
-    display: grid; place-items: center;
-    font-weight: 700; font-size: 14px;
-  }
-  .insight.warning .insight-icon { background: rgba(196, 69, 47, 0.1); color: var(--danger); }
-  .insight.good .insight-icon { background: rgba(16, 185, 129, 0.12); color: var(--success); }
-  .insight-title { font-weight: 600; font-size: 15px; margin-bottom: 4px; }
-  .insight-text { font-size: 14px; color: var(--text-dim); line-height: 1.5; }
-
-  /* Gated content wrapper — blurred until form is submitted */
-  .locked {
-    position: relative;
-    margin-bottom: 32px;
-  }
-  .locked__content {
-    filter: blur(8px);
-    pointer-events: none;
-    user-select: none;
-    opacity: 0.55;
-    transition: filter 700ms var(--ease-out), opacity 700ms var(--ease-out);
-  }
-  .locked.unlocked .locked__content {
-    filter: blur(0);
-    pointer-events: auto;
-    user-select: auto;
-    opacity: 1;
-  }
-  .locked__overlay {
-    position: absolute;
-    inset: -1px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    gap: 12px;
-    background: linear-gradient(180deg, rgba(255,255,255,0.4) 0%, rgba(255,255,255,0.9) 50%, rgba(255,255,255,0.98) 100%);
-    backdrop-filter: blur(2px);
-    border-radius: 14px;
-    padding: 40px 24px;
-    text-align: center;
-    transition: opacity 500ms var(--ease-out);
-  }
-  .locked.unlocked .locked__overlay {
-    opacity: 0;
-    pointer-events: none;
-  }
-  .locked__icon {
-    width: 44px; height: 44px;
-    border-radius: 50%;
-    background: var(--text);
-    color: white;
-    display: grid; place-items: center;
-  }
-  .locked__label {
-    font-size: 13px;
-    font-weight: 600;
-    color: var(--text-dim);
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-  }
-  .locked__title {
-    font-weight: 600;
-    font-size: 18px;
-    letter-spacing: -0.02em;
-    margin-top: -4px;
-  }
-  .locked__sub {
-    font-size: 14px;
-    color: var(--text-dim);
-    max-width: 360px;
-  }
-
-  /* OFFER */
-  .offer {
-    background: var(--text);
-    color: white;
-    border-radius: 18px;
-    padding: 36px 32px;
-    margin-bottom: 32px;
-    position: relative;
-    overflow: hidden;
-  }
-  .offer::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background:
-      radial-gradient(ellipse at 80% 10%, rgba(139, 92, 246, 0.15), transparent 50%),
-      radial-gradient(ellipse at 20% 90%, rgba(236, 72, 153, 0.1), transparent 50%);
-    pointer-events: none;
-  }
-  .offer > * { position: relative; }
-
-  .offer-badge {
-    display: inline-block;
-    background: rgba(255,255,255,0.15);
-    color: white;
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    padding: 5px 10px;
-    border-radius: 4px;
-    margin-bottom: 16px;
-  }
-
-  .offer-title {
-    font-size: 26px; font-weight: 600; line-height: 1.2;
-    margin-bottom: 12px; letter-spacing: -0.025em; color: white;
-  }
-  .offer-text { font-size: 15px; color: rgba(255,255,255,0.75); line-height: 1.55; margin-bottom: 24px; }
-  .offer-features { list-style: none; margin-bottom: 28px; }
-  .offer-features li {
-    padding: 8px 0; padding-left: 28px; font-size: 14px;
-    position: relative; font-weight: 500; color: rgba(255,255,255,0.9);
-  }
-  .offer-features li::before {
-    content: '';
-    position: absolute; left: 0; top: 11px;
-    width: 16px; height: 16px; border-radius: 50%;
-    background: rgba(255,255,255,0.15) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><polyline points='20 6 9 17 4 12'/></svg>") center/10px no-repeat;
-  }
-  .price-row { display: flex; align-items: baseline; gap: 8px; margin-bottom: 4px; }
-  .price { font-size: 44px; font-weight: 600; letter-spacing: -0.04em; color: white; }
-  .price-unit { font-size: 16px; color: rgba(255,255,255,0.7); font-weight: 500; }
-  .offer .trust-text { color: rgba(255,255,255,0.6); }
-
-  /* LEAD-GATE FORM (prominent, primary CTA) */
-  .gate-form {
-    background: var(--bg);
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    padding: 32px;
-    margin-bottom: 32px;
-    position: relative;
-  }
-  .gate-form--hero {
-    background: var(--bg-soft);
-    border: 2px solid var(--text);
-    box-shadow: 0 20px 48px -20px rgba(15,15,16,0.18);
-  }
-
-  .gate-label {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 6px 12px;
-    background: var(--text);
-    color: white;
-    border-radius: var(--r-pill);
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    margin-bottom: 16px;
-  }
-
-  .form-title { font-size: 24px; font-weight: 600; margin-bottom: 8px; letter-spacing: -0.025em; }
-  .form-sub { font-size: 14px; color: var(--text-dim); margin-bottom: 24px; line-height: 1.5; }
-
-  .form-grid { display: grid; gap: 14px; margin-bottom: 20px; }
-  @media (min-width: 640px) { .form-grid { grid-template-columns: 1fr 1fr; } }
-
-  .form-field label {
-    display: block;
-    font-size: 12px;
-    color: var(--text-dim);
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    margin-bottom: 8px;
-    font-weight: 600;
-  }
-
-  .form-field input {
-    width: 100%;
-    background: var(--bg);
-    border: 1px solid var(--line-strong);
-    border-radius: 10px;
-    padding: 14px 16px;
-    color: var(--text);
-    font-family: inherit;
-    font-size: 15px;
-    transition: border-color 0.15s ease, box-shadow 0.15s ease;
-  }
-  .form-field input:focus {
-    outline: none;
-    border-color: var(--text);
-    box-shadow: 0 0 0 3px rgba(15, 15, 16, 0.08);
-  }
-  .form-field input::placeholder { color: var(--text-muted); }
-
-  .form-submit { width: 100%; padding: 16px; font-size: 16px; }
-  .form-trust { text-align: center; font-size: 12px; color: var(--text-muted); margin-top: 14px; }
-
-  .unlock-hint {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    justify-content: center;
-    margin-top: 10px;
-    font-size: 13px;
-    color: var(--text-dim);
-    font-weight: 500;
-  }
-  .unlock-hint svg { width: 14px; height: 14px; }
-
-  /* THANKS (inline after unlock) */
-  .thanks-inline {
-    display: none;
-    background: var(--bg-soft);
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    padding: 32px;
-    margin-bottom: 24px;
-    text-align: center;
-    animation: fadeIn 0.5s var(--ease-out);
-  }
-  .thanks-inline.active { display: block; }
-  .thanks-inline .check-circle {
-    width: 56px; height: 56px;
-    border-radius: 50%;
-    background: var(--success);
-    color: white;
-    display: grid; place-items: center;
-    margin: 0 auto 18px;
-    font-size: 26px;
-    animation: scaleIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
-  }
-  @keyframes scaleIn { from { transform: scale(0); } to { transform: scale(1); } }
-  .thanks-inline h3 { font-size: 22px; font-weight: 600; margin-bottom: 8px; letter-spacing: -0.02em; }
-  .thanks-inline p { font-size: 14px; color: var(--text-dim); line-height: 1.5; }
-
-  footer {
-    text-align: center;
-    padding: 24px 0;
-    margin-top: 40px;
-    font-size: 12px;
-    color: var(--text-muted);
-    border-top: 1px solid var(--line);
-  }
-  footer a { color: var(--text-muted); text-decoration: none; }
-  footer a:hover { color: var(--text); }
-
-  @media (max-width: 600px) {
-    .container { padding: 20px 18px; }
-    .gate-form, .offer { padding: 24px 20px; }
-    .meta-row { gap: 16px 20px; }
-    .score-circle { width: 160px; height: 160px; }
-    .score-num { font-size: 52px; }
-    .gauges, .result-gauges { grid-template-columns: repeat(2, 1fr); }
-    .stats-ticker { grid-template-columns: 1fr 1fr; }
-    .stats-ticker .tick:nth-child(3) { grid-column: 1 / -1; }
-    header { padding-bottom: 20px; margin-bottom: 16px; }
-    .header-tag { font-size: 12px; }
-    .offer-title { font-size: 22px; }
-    .price { font-size: 36px; }
-    .browser-body { height: 200px; }
-    .skel.img3 { display: none; }
-    .scan-log { max-height: 140px; font-size: 11.5px; }
+    --an-lime-bg: #F2F6D2;
+    --an-oliv: #3B4511;
+    --an-oliv-2: #2E360D;
+    --an-kort: #FFFFFF;
+    --an-linje: rgba(15,15,16,0.10);
+    --an-bra: #10B981; --an-bra-text: #047857;
+    --an-mellan: #F59E0B; --an-mellan-text: #B45309;
+    --an-dalig: #E5484D; --an-dalig-text: #B42318;
+    --an-gra: #A1A1AA;
+    --an-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  body { background: var(--bg-soft); }
+  ::selection { background: var(--lime); color: var(--text); }
+  #main input { caret-color: var(--an-oliv); }
+  .an-grind input { caret-color: var(--lime); }
+  .an-betyg, .an-quiz, .an-tack, body.an-start-bg #skarm-start { --text-3: #52525B; }
+  #main button:focus-visible, #main a:focus-visible, #main summary:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; border-radius: 8px; }
+  .an-panel button:focus-visible, .an-panel a:focus-visible, .an-grind button:focus-visible, .an-erbjud a:focus-visible { outline-color: var(--lime); }
+  body.an-start-bg { background: var(--an-lime-bg); }
+  [id^="skarm-"] h1, [id^="skarm-"] h2, [id^="skarm-"] h3 { hyphens: manual; -webkit-hyphens: manual; }
+  .an-wrap { width: 100%; max-width: 1240px; margin-inline: auto; padding-inline: 24px; }
+  .an-skarm { display: none; }
+  .an-skarm.aktiv { display: block; animation: an-in 500ms var(--an-ease) both; }
+  @keyframes an-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  .an-dolj { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+  /* ---------- START ---------- */
+  .an-topp { padding: calc(var(--nav-h) + clamp(40px, 6vw, 88px)) 0 0; }
+  .an-topp__grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 24px clamp(40px, 6vw, 96px); align-items: end; }
+  .an-h1 { font-size: clamp(2.5rem, 5.6vw, 5rem); font-weight: 400; letter-spacing: -0.035em; line-height: 1.02; margin: 0; max-width: 14ch; text-wrap: balance; }
+  .an-h1 .ord { display: inline-block; opacity: 0; transform: translateY(0.4em); animation: an-ord 700ms var(--an-ease) forwards; animation-delay: calc(var(--i) * 60ms + 80ms); }
+  @keyframes an-ord { to { opacity: 1; transform: none; } }
+  .an-pastaende { font-size: clamp(1.0625rem, 1.4vw, 1.25rem); line-height: 1.5; color: var(--text); max-width: 34ch; margin: 0 0 0.35em; text-wrap: pretty; }
+
+  .an-panel { position: relative; margin-top: clamp(36px, 4.4vw, 64px); border-radius: 32px; background: var(--an-oliv); color: #fff; overflow: hidden;
+    padding: clamp(40px, 6vw, 88px) clamp(20px, 5vw, 72px); isolation: isolate; }
+  .an-panel::before { content: ''; position: absolute; right: -6%; bottom: -30%; width: clamp(240px, 32vw, 460px); aspect-ratio: 1; z-index: -1;
+    background: url('/assets/brand/hash-white.svg') center/contain no-repeat; opacity: 0.06; pointer-events: none; }
+  .an-panel__rubrik { font-size: clamp(1.375rem, 2.2vw, 1.875rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.2; color: #fff; margin: 0 0 8px; max-width: 30ch; }
+  .an-panel__under { color: rgba(255,255,255,0.72); font-size: 1rem; margin: 0 0 28px; max-width: 52ch; }
+  .an-sok { display: flex; gap: 8px; background: #fff; border-radius: 999px; padding: 8px; max-width: 760px; box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+    transition: box-shadow 200ms var(--an-ease), transform 200ms var(--an-ease); }
+  .an-sok:focus-within { box-shadow: 0 0 0 4px rgba(229,238,158,0.55), 0 20px 60px rgba(0,0,0,0.25); }
+  .an-sok__ikon { display: grid; place-items: center; width: 44px; flex: none; color: var(--text-3); }
+  .an-sok__ikon svg { width: 20px; height: 20px; }
+  .an-sok input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; font-size: 1.0625rem; color: var(--text); padding: 12px 4px; }
+  .an-sok input::placeholder { color: #71717A; }
+  .an-sok__falt2 { display: none; }
+  .an-namnlage .an-sok__falt2 { display: block; border-left: 1px solid var(--an-linje); padding-left: 14px; max-width: 34%; }
+  .an-knapp { display: inline-flex; align-items: center; justify-content: center; gap: 10px; border-radius: 999px; background: var(--lime); color: var(--text);
+    font-weight: 600; font-size: 1rem; padding: 0 28px; min-height: 52px; white-space: nowrap; cursor: pointer;
+    transition: transform 180ms var(--an-ease), background 180ms var(--an-ease); }
+  .an-knapp:hover { background: #EEF4B4; transform: translateY(-1px); }
+  .an-knapp:active { transform: translateY(1px); }
+  .an-knapp:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+  .an-knapp svg { width: 18px; height: 18px; transition: transform 180ms var(--an-ease); }
+  .an-knapp:hover svg { transform: translateX(3px); }
+  .an-knapp--svart { background: var(--text); color: var(--lime); }
+  .an-knapp--svart:hover { background: #27272A; }
+  .an-knapp--svart:focus-visible { outline-color: var(--text); }
+  .an-fel { color: #FFD7D2; font-size: 0.9375rem; margin: 12px 0 0 8px; min-height: 1.4em; }
+  .an-byt { margin-top: 14px; color: rgba(255,255,255,0.8); font-size: 0.9375rem; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: rgba(255,255,255,0.35);
+    padding: 8px 4px; transition: text-decoration-color 180ms; }
+  .an-byt:hover { text-decoration-color: #fff; color: #fff; }
+  .an-piller { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 36px; list-style: none; padding: 0; }
+  .an-piller li { display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px 8px 8px; border-radius: 999px; background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12); color: rgba(255,255,255,0.9); font-size: 0.9375rem; }
+  .an-piller li span { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--lime); color: var(--an-oliv); }
+  .an-piller li:nth-child(2) span { background: var(--lavendel); }
+  .an-piller li:nth-child(3) span { background: var(--persika); }
+  .an-piller svg { width: 15px; height: 15px; }
+
+  .an-matt { padding: clamp(64px, 9vw, 120px) 0 clamp(48px, 7vw, 96px); }
+  .an-matt__rubrik { font-size: clamp(1.75rem, 3.2vw, 2.75rem); font-weight: 400; letter-spacing: -0.03em; line-height: 1.1; margin: 0 0 12px; max-width: 22ch; }
+  .an-matt__ingress { color: var(--text-2); max-width: 60ch; margin: 0 0 clamp(32px, 4vw, 48px); font-size: 1.0625rem; }
+  .an-tre { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .an-tre article { background: #fff; border-radius: 24px; padding: 28px; transition: transform 220ms var(--an-ease), box-shadow 220ms var(--an-ease); }
+  .an-tre article:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(15,15,16,0.07); }
+  .an-tre .nr { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--lime); font-weight: 600; font-size: 0.9375rem; margin-bottom: 20px; }
+  .an-tre article:nth-child(2) .nr { background: var(--lavendel); }
+  .an-tre article:nth-child(3) .nr { background: var(--persika); }
+  .an-tre h3 { font-size: 1.25rem; font-weight: 500; letter-spacing: -0.015em; margin: 0 0 8px; }
+  .an-tre p { margin: 0 0 16px; font-size: 0.9375rem; }
+  .an-tre ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 0.9375rem; color: var(--text); }
+  .an-tre li { display: flex; gap: 10px; align-items: baseline; }
+  .an-tre li::before { content: ''; flex: none; width: 6px; height: 6px; border-radius: 50%; background: var(--an-oliv); transform: translateY(-2px); }
+  .an-kalla { margin-top: 24px; font-size: 0.875rem; color: var(--text-2); }
+
+  .an-faq { padding-bottom: clamp(64px, 8vw, 112px); }
+  .an-faq h2 { font-size: clamp(1.5rem, 2.4vw, 2rem); font-weight: 400; letter-spacing: -0.025em; margin: 0 0 20px; }
+  .an-faq details { border-top: 1px solid var(--an-linje); }
+  .an-faq details:last-child { border-bottom: 1px solid var(--an-linje); }
+  .an-faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 16px; padding: 20px 0; font-size: 1.0625rem; font-weight: 500; }
+  .an-faq summary::-webkit-details-marker { display: none; }
+  .an-faq summary::after { content: '+'; font-size: 1.5rem; line-height: 1; transition: transform 200ms var(--an-ease); }
+  .an-faq details[open] summary::after { transform: rotate(45deg); }
+  .an-faq details p { margin: 0 0 20px; max-width: 70ch; }
+
+  /* ---------- SKANNING ---------- */
+  .an-skanning { padding: calc(var(--nav-h) + clamp(24px, 4vw, 48px)) 0 clamp(48px, 6vw, 80px); }
+  .an-skanning__grid { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 24px; align-items: start; }
+  .an-steg { background: #fff; border-radius: 28px; padding: 32px 28px 24px; position: sticky; top: 24px; }
+  .an-steg h1 { font-size: 1.375rem; font-weight: 500; letter-spacing: -0.02em; margin: 0 0 4px; }
+  .an-steg__url { font-size: 0.875rem; color: var(--text-3); margin: 0 0 24px; overflow-wrap: anywhere; }
+  .an-steg ol { list-style: none; margin: 0; padding: 0; }
+  .an-steg li { position: relative; display: flex; gap: 14px; align-items: flex-start; padding: 0 0 18px; color: var(--text-3); font-size: 0.9375rem; transition: color 300ms; }
+  .an-steg li:not(:last-child)::after { content: ''; position: absolute; left: 10px; top: 24px; bottom: 2px; width: 1px; background: var(--an-linje); }
+  .an-steg li .pr { flex: none; width: 21px; height: 21px; border-radius: 50%; border: 1.5px solid #D4D4D0; display: grid; place-items: center; background: #fff; position: relative; z-index: 1; transition: background 250ms, border-color 250ms; }
+  .an-steg li .pr svg { width: 12px; height: 12px; opacity: 0; transform: scale(0.5); transition: opacity 250ms, transform 300ms var(--an-ease); }
+  .an-steg li.pagar { color: var(--text); }
+  .an-steg li.pagar .pr { border-color: var(--text); border-right-color: transparent; animation: an-snurr 800ms linear infinite; }
+  .an-steg li.klar { color: var(--text); }
+  .an-steg li.klar .pr { background: var(--text); border-color: var(--text); color: #fff; }
+  .an-steg li.klar .pr svg { opacity: 1; transform: none; }
+  .an-steg li.miss .pr { background: #F4F4F2; border-color: #D4D4D0; color: var(--text-3); }
+  .an-steg li.miss .pr svg { opacity: 1; transform: none; }
+  .an-steg li small { display: block; color: var(--text-3); font-size: 0.8125rem; margin-top: 2px; }
+  @keyframes an-snurr { to { transform: rotate(360deg); } }
+  .an-tid { margin-top: 8px; background: var(--bg-soft); border-radius: 16px; padding: 14px 16px; }
+  .an-tid__bar { height: 4px; border-radius: 4px; background: #E4E4DF; overflow: hidden; margin-bottom: 10px; }
+  .an-tid__bar i { display: block; height: 100%; width: 100%; background: var(--text); border-radius: 4px; transform-origin: left center; transform: scaleX(0.03); transition: transform 600ms var(--an-ease); }
+  .an-tid p { margin: 0; font-size: 0.875rem; color: var(--text-2); display: flex; justify-content: space-between; gap: 12px; }
+
+  .an-scen { position: relative; min-height: 520px; border-radius: 28px; background: #fff; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 24px; padding: 32px; }
+  .an-scen::after { content: ''; position: absolute; left: 0; right: 0; height: 120px; top: -120px; pointer-events: none;
+    background: linear-gradient(180deg, transparent, rgba(229,238,158,0.55) 85%, rgba(59,69,17,0.5) 100%); animation: an-skanna 2.6s var(--an-ease) infinite; }
+  .an-scen.klar::after { display: none; }
+  @keyframes an-skanna { from { transform: translateY(0); } to { transform: translateY(760px); } }
+  .an-scen__kol { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+  .an-kort { background: #fff; border: 1px solid var(--an-linje); border-radius: 20px; padding: 20px 22px; opacity: 0; transform: translateY(10px); transition: opacity 500ms var(--an-ease), transform 500ms var(--an-ease); }
+  .an-kort.syns { opacity: 1; transform: none; }
+  .an-kort__etikett { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.02em; color: var(--text-3); margin: 0 0 12px; }
+  .an-skel { background: linear-gradient(90deg, #F1F1EE 0%, #F8F8F6 50%, #F1F1EE 100%); background-size: 200% 100%; animation: an-skimmer 1.4s linear infinite; border-radius: 8px; height: 12px; margin: 8px 0; }
+  @keyframes an-skimmer { to { background-position: -200% 0; } }
+  .an-snip__url { display: flex; align-items: center; gap: 10px; font-size: 0.8125rem; color: #202124; }
+  .an-snip__url b { display: grid; place-items: center; width: 28px; height: 28px; flex: none; border-radius: 50%; background: #F3F1EC; font-size: 0.75rem; }
+  .an-snip__url small { display: block; color: #4D5156; font-size: 0.75rem; overflow-wrap: anywhere; }
+  .an-snip__titel { margin: 10px 0 4px; font-size: 1.125rem; color: #1A0DAB; line-height: 1.3; font-weight: 400; }
+  .an-snip__text { margin: 0; font-size: 0.875rem; color: #4D5156; line-height: 1.5; }
+  .an-snip__saknas { color: var(--an-dalig-text); font-style: italic; }
+  .an-gkort__namn { font-size: 1.125rem; font-weight: 500; margin: 0 0 6px; }
+  .an-stjarnor { display: inline-flex; align-items: center; gap: 6px; font-size: 0.9375rem; color: var(--text-2); }
+  .an-stjarnor svg { width: 16px; height: 16px; color: #F59E0B; }
+  .an-gkort__adr { margin: 6px 0 0; font-size: 0.875rem; color: var(--text-3); }
+  .an-telefon { width: 100%; aspect-ratio: 9 / 18.5; border-radius: 34px; background: #111; padding: 10px; box-shadow: 0 24px 60px rgba(15,15,16,0.18); opacity: 0; transform: translateY(16px) scale(0.98);
+    transition: opacity 600ms var(--an-ease), transform 700ms var(--an-ease); align-self: start; }
+  .an-telefon.syns { opacity: 1; transform: none; }
+  .an-telefon__skarm { width: 100%; height: 100%; border-radius: 26px; overflow: hidden; background: #F4F4F2; position: relative; }
+  .an-telefon__skarm img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+  .an-telefon__skarm .an-skel { position: absolute; left: 14px; right: 14px; }
+  .an-minimatare { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+
+  .an-quiz { background: var(--an-lime-bg); border-radius: 20px; padding: 22px; }
+  .an-quiz__topp { display: flex; justify-content: space-between; gap: 12px; font-size: 0.8125rem; color: var(--text-2); margin-bottom: 10px; }
+  .an-quiz h2 { font-size: 1.125rem; font-weight: 500; letter-spacing: -0.01em; margin: 0 0 14px; }
+  .an-quiz__val { display: grid; gap: 8px; }
+  .an-quiz__val button { text-align: left; background: #fff; border: 1px solid rgba(15,15,16,0.08); border-radius: 14px; padding: 12px 16px; font-size: 0.9375rem; min-height: 46px;
+    transition: border-color 180ms, transform 180ms var(--an-ease), background 180ms; }
+  .an-quiz__val button:hover { border-color: var(--text); transform: translateX(2px); }
+  .an-quiz__val button.vald { background: var(--text); color: #fff; border-color: var(--text); }
+  .an-quiz__klar { margin: 0; font-size: 0.9375rem; color: var(--text-2); }
+
+  /* ---------- RAPPORT ---------- */
+  .an-rapport { padding: calc(var(--nav-h) + clamp(24px, 4vw, 48px)) 0 clamp(64px, 8vw, 112px); }
+  .an-rapport__grid { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 32px; align-items: start; }
+  .an-betyg { position: sticky; top: 24px; background: var(--an-lime-bg); border-radius: 28px; padding: 28px; }
+  .an-betyg__vem { display: flex; gap: 12px; align-items: center; margin-bottom: 24px; }
+  .an-betyg__vem b { display: grid; place-items: center; width: 44px; height: 44px; flex: none; border-radius: 12px; background: var(--an-oliv); color: var(--lime); font-size: 1.125rem; }
+  .an-betyg__vem h1 { font-size: 1.125rem; font-weight: 600; letter-spacing: -0.01em; margin: 0; line-height: 1.25; overflow-wrap: anywhere; }
+  .an-betyg__vem p { margin: 0; font-size: 0.8125rem; color: var(--text-2); overflow-wrap: anywhere; }
+  .an-ring { position: relative; width: 184px; height: 184px; margin: 0 auto; }
+  .an-ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+  .an-ring circle { fill: none; stroke-width: 10; }
+  .an-ring .spar { stroke: rgba(15,15,16,0.08); }
+  .an-ring .fyll { stroke-linecap: round; transition: stroke-dashoffset 1500ms var(--an-ease); }
+  .an-ring__text { position: absolute; inset: 0; display: grid; place-items: center; align-content: center; text-align: center; }
+  .an-ring__text strong { font-size: 3.5rem; font-weight: 500; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
+  .an-ring__text span { font-size: 0.8125rem; color: var(--text-2); margin-top: 4px; }
+  .an-ring--liten { width: 36px; height: 36px; margin: 0; flex: none; }
+  .an-ring--liten circle { stroke-width: 14; }
+  .an-omdome { text-align: center; margin: 16px 0 4px; font-size: 0.8125rem; color: var(--text-2); }
+  .an-omdome strong { display: block; font-size: 1.5rem; font-weight: 500; letter-spacing: -0.02em; color: var(--text); margin-top: 2px; }
+  .an-delar { list-style: none; margin: 24px 0 0; padding: 20px 0 0; border-top: 1px solid rgba(15,15,16,0.1); display: grid; gap: 16px; }
+  .an-delar a { display: flex; align-items: center; gap: 12px; border-radius: 12px; transition: transform 180ms var(--an-ease); }
+  .an-delar a:hover { transform: translateX(3px); }
+  .an-delar .n { flex: 1; min-width: 0; font-size: 0.9375rem; font-weight: 500; line-height: 1.3; }
+  .an-delar .n small { display: block; font-size: 0.8125rem; font-weight: 600; }
+  .an-delar .p { font-size: 0.875rem; color: var(--text-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .an-matdatum { margin: 20px 0 0; font-size: 0.75rem; color: var(--text-2); line-height: 1.5; }
+  .an-betyg .an-knapp { width: 100%; margin-top: 20px; }
+
+  .an-huvud { display: grid; gap: 24px; min-width: 0; }
+  .an-ruta { background: #fff; border-radius: 28px; padding: clamp(22px, 3vw, 36px); min-width: 0; }
+  .an-ruta h2 { font-size: clamp(1.375rem, 2vw, 1.75rem); font-weight: 400; letter-spacing: -0.025em; line-height: 1.2; margin: 0 0 8px; }
+  .an-ruta__under { margin: 0 0 20px; color: var(--text-2); font-size: 0.9375rem; }
+  .an-topplista { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+  .an-topplista li { display: flex; gap: 14px; align-items: flex-start; padding: 12px 0; border-top: 1px solid var(--an-linje); }
+  .an-topplista li:first-child { border-top: 0; }
+  .an-topplista .t { flex: 1; min-width: 0; }
+  .an-topplista .t strong { display: block; font-weight: 500; font-size: 1rem; line-height: 1.35; }
+  .an-topplista .t span { display: block; font-size: 0.875rem; line-height: 1.45; color: var(--text-2); margin-top: 2px; overflow-wrap: anywhere; }
+  .an-tagg { flex: none; font-size: 0.75rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: var(--bg-soft); color: var(--text-2); white-space: nowrap; }
+  .an-ok-rad { color: var(--an-bra-text); font-weight: 500; }
+
+  .an-matare { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 8px; }
+  .an-matare > div { background: var(--bg-soft); border-radius: 18px; padding: 16px 12px; text-align: center; }
+  .an-matare .an-ring { width: 72px; height: 72px; }
+  .an-matare .an-ring circle { stroke-width: 7; }
+  .an-matare .an-ring__text strong { font-size: 1.375rem; }
+  .an-matare p { margin: 10px 0 0; font-size: 0.8125rem; color: var(--text); font-weight: 500; line-height: 1.3; }
+  .an-matare p small { display: block; color: var(--text-3); font-weight: 400; }
+  .an-vaxla { display: inline-flex; background: var(--bg-soft); border-radius: 999px; padding: 4px; gap: 4px; }
+  .an-vaxla button { border-radius: 999px; padding: 8px 16px; font-size: 0.875rem; font-weight: 500; color: var(--text-2); min-height: 36px; transition: background 180ms, color 180ms; }
+  .an-vaxla button[aria-pressed="true"] { background: #fff; color: var(--text); box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  .an-psi-topp { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+  .an-cwv { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; margin: 24px 0 8px; padding: 20px 0; border-top: 1px solid var(--an-linje); border-bottom: 1px solid var(--an-linje); }
+  .an-cwv div strong { display: flex; align-items: center; gap: 8px; font-size: 1.5rem; font-weight: 500; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+  .an-cwv div strong::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--c, var(--an-gra)); }
+  .an-cwv div span { display: block; font-size: 0.8125rem; color: var(--text-2); margin-top: 4px; line-height: 1.35; }
+  .an-cwv__not { font-size: 0.8125rem; color: var(--text-2); margin: 8px 0 0; }
+  .an-lank { color: var(--text); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: rgba(15,15,16,0.3); font-weight: 500; font-size: 0.9375rem; transition: text-decoration-color 180ms; }
+  .an-lank:hover { text-decoration-color: currentColor; }
+
+  .an-sektion { scroll-margin-top: 24px; }
+  .an-sektion__topp { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding: 8px 4px 16px; }
+  .an-sektion__topp .nr { font-size: 1.125rem; color: var(--text-3); margin: 0; }
+  .an-sektion__topp h2 { font-size: clamp(1.5rem, 2.4vw, 2rem); font-weight: 400; letter-spacing: -0.025em; margin: 2px 0 0; }
+  .an-sektion__poang { display: flex; align-items: center; gap: 10px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .an-grupp { font-size: 0.875rem; font-weight: 600; color: var(--text); margin: 24px 0 6px; }
+  .an-grupp:first-child { margin-top: 0; }
+  .an-lista { list-style: none; margin: 0; padding: 0; }
+  .an-lista > li { border-top: 1px solid var(--an-linje); }
+  .an-lista > li:first-child { border-top: 0; }
+  .an-rad { width: 100%; display: flex; gap: 14px; align-items: flex-start; text-align: left; padding: 14px 4px; border-radius: 12px; transition: background 180ms; }
+  button.an-rad:hover { background: var(--bg-soft); }
+  .an-rad:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+  .an-ikon { flex: none; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; margin-top: 1px; }
+  .an-ikon svg { width: 12px; height: 12px; }
+  .an-ikon--ja { background: #DCFCE7; color: var(--an-bra-text); }
+  .an-ikon--nej { background: #FEE2E2; color: var(--an-dalig-text); }
+  .an-ikon--okant { background: #F4F4F2; color: var(--text-3); }
+  .an-rad .t { flex: 1; min-width: 0; }
+  .an-rad .t strong { display: block; font-weight: 500; font-size: 0.9875rem; line-height: 1.35; }
+  .an-rad .t span { display: block; font-size: 0.875rem; color: var(--text-2); line-height: 1.45; margin-top: 2px; overflow-wrap: anywhere; }
+  .an-rad .pil { flex: none; width: 18px; height: 18px; color: var(--text-3); margin-top: 2px; transition: transform 200ms var(--an-ease); }
+  .an-rad[aria-expanded="true"] .pil { transform: rotate(180deg); }
+  .an-varfor { margin: 0 0 14px 40px; padding: 12px 14px; background: var(--bg-soft); border-radius: 12px; font-size: 0.875rem; color: var(--text-2); }
+  .an-varfor[hidden] { display: none; }
+
+  .an-saknas { background: var(--bg-soft); border-radius: 18px; padding: 18px 20px; font-size: 0.9375rem; color: var(--text-2); }
+  .an-saknas strong { color: var(--text); font-weight: 600; }
+
+  .an-gprofil { display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: center; margin-bottom: 20px; }
+  .an-gprofil__betyg { font-size: 2.75rem; font-weight: 500; letter-spacing: -0.04em; line-height: 1; }
+  .an-gprofil__info p { margin: 0; font-size: 0.875rem; color: var(--text-2); }
+  .an-gprofil__info strong { display: block; font-weight: 600; font-size: 1.0625rem; color: var(--text); }
+  .an-tabell { width: 100%; border-collapse: collapse; font-size: 0.9375rem; }
+  .an-tabell th { text-align: left; font-size: 0.75rem; font-weight: 600; color: var(--text-3); padding: 0 8px 10px; }
+  .an-tabell td { padding: 12px 8px; border-top: 1px solid var(--an-linje); font-variant-numeric: tabular-nums; }
+  .an-tabell td:first-child { width: 36px; color: var(--text-3); }
+  .an-tabell td.namn { font-weight: 500; overflow-wrap: anywhere; }
+  .an-tabell tr.du td { background: var(--an-lime-bg); }
+  .an-tabell tr.du td:first-child { border-radius: 12px 0 0 12px; }
+  .an-tabell tr.du td:last-child { border-radius: 0 12px 12px 0; }
+  .an-tabell .hoger { text-align: right; white-space: nowrap; }
+
+  .an-svar { background: transparent; border: 1.5px dashed rgba(15,15,16,0.18); }
+  .an-svar__etikett { display: inline-block; font-size: 0.75rem; font-weight: 600; background: var(--lavendel); padding: 4px 12px; border-radius: 999px; margin-bottom: 12px; }
+
+  /* grinden */
+  .an-grind { background: var(--an-oliv); color: #fff; border-radius: 28px; padding: clamp(24px, 3.4vw, 40px); }
+  .an-grind__etikett { display: inline-flex; align-items: center; gap: 8px; font-size: 0.8125rem; font-weight: 600; background: rgba(255,255,255,0.1); padding: 6px 12px; border-radius: 999px; margin-bottom: 16px; }
+  .an-grind__etikett svg { width: 13px; height: 13px; }
+  .an-grind h2 { color: #fff; font-size: clamp(1.5rem, 2.4vw, 2rem); font-weight: 400; letter-spacing: -0.025em; margin: 0 0 8px; max-width: 26ch; }
+  .an-grind > p { color: rgba(255,255,255,0.75); margin: 0 0 24px; max-width: 58ch; }
+  .an-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .an-form label { display: block; font-size: 0.8125rem; font-weight: 500; color: rgba(255,255,255,0.85); margin-bottom: 6px; }
+  .an-form input { width: 100%; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18); border-radius: 14px; padding: 14px 16px; color: #fff; font-size: 1rem;
+    transition: border-color 180ms, background 180ms; }
+  .an-form input::placeholder { color: rgba(255,255,255,0.5); }
+  .an-form input:focus { outline: 0; border-color: var(--lime); background: rgba(255,255,255,0.12); }
+  .an-form__fot { grid-column: 1 / -1; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 8px; }
+  .an-form__fot p { margin: 0; font-size: 0.8125rem; color: rgba(255,255,255,0.65); }
+  .an-tack { display: none; background: var(--an-lime-bg); border-radius: 28px; padding: 28px; }
+  .an-tack.aktiv { display: block; animation: an-in 500ms var(--an-ease) both; }
+  .an-tack h2 { font-size: 1.5rem; font-weight: 500; margin: 0 0 6px; }
+  .an-tack p { margin: 0; }
+
+  .an-last { position: relative; display: grid; gap: 24px; }
+  .an-last > .an-last__innehall { display: grid; gap: 24px; filter: blur(7px); user-select: none; pointer-events: none; opacity: 0.75; transition: filter 600ms var(--an-ease), opacity 600ms; max-height: 1500px; overflow: hidden;
+    -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent); mask-image: linear-gradient(180deg, #000 55%, transparent); }
+  .an-last__lapp { position: absolute; top: 80px; left: 50%; transform: translateX(-50%); width: min(420px, calc(100% - 32px)); background: #fff; border-radius: 24px; padding: 28px; text-align: center;
+    box-shadow: 0 30px 80px rgba(15,15,16,0.16); z-index: 2; }
+  .an-last__lapp .las { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--an-lime-bg); margin-bottom: 12px; }
+  .an-last__lapp .las svg { width: 18px; height: 18px; }
+  .an-last__lapp h3 { font-size: 1.25rem; font-weight: 500; margin: 0 0 6px; }
+  .an-last__lapp p { margin: 0 0 16px; font-size: 0.9375rem; }
+  .an-last.oppen > .an-last__innehall { filter: none; user-select: auto; pointer-events: auto; opacity: 1; max-height: none; overflow: visible; -webkit-mask-image: none; mask-image: none; }
+  .an-last.oppen .an-last__lapp { display: none; }
+
+  .an-erbjud { background: var(--an-oliv); color: #fff; border-radius: 28px; padding: clamp(28px, 4vw, 48px); display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 32px; align-items: end; }
+  .an-erbjud h2 { color: #fff; font-size: clamp(1.75rem, 3vw, 2.5rem); font-weight: 400; letter-spacing: -0.03em; line-height: 1.1; margin: 0 0 12px; }
+  .an-erbjud p { color: rgba(255,255,255,0.75); margin: 0 0 20px; }
+  .an-erbjud ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .an-erbjud li { display: flex; gap: 10px; align-items: baseline; color: rgba(255,255,255,0.92); }
+  .an-erbjud li::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--lime); flex: none; transform: translateY(-2px); }
+  .an-pris { color: #fff !important; font-size: clamp(2.5rem, 4vw, 3.5rem); font-weight: 400; letter-spacing: -0.04em; line-height: 1; }
+  .an-pris small { font-size: 1rem; letter-spacing: 0; color: rgba(255,255,255,0.7); }
+  .an-erbjud .an-knapp { margin-top: 20px; }
+  .an-igen { text-align: center; }
+  .an-igen button { font-size: 0.9375rem; color: var(--text-2); text-decoration: underline; text-underline-offset: 4px; padding: 12px; }
+
+  .an-fot { padding: 32px 0 40px; font-size: 0.8125rem; color: var(--text-3); text-align: center; }
+  .an-fot a { text-decoration: underline; text-underline-offset: 3px; }
+
+  .an-reveal { opacity: 0; transform: translateY(16px); transition: opacity 600ms var(--an-ease), transform 600ms var(--an-ease); }
+  .an-reveal.syns { opacity: 1; transform: none; }
+
+  @media (max-width: 1024px) {
+    .an-skanning__grid, .an-rapport__grid { grid-template-columns: 1fr; }
+    .an-steg, .an-betyg { position: static; }
+    .an-betyg { display: grid; grid-template-columns: auto 1fr; gap: 8px 24px; align-items: center; }
+    .an-betyg__vem, .an-delar, .an-matdatum, .an-betyg .an-knapp { grid-column: 1 / -1; }
+    .an-betyg__vem { margin-bottom: 8px; }
+    .an-betyg > .an-ring { width: 140px; height: 140px; }
+    .an-betyg > .an-ring .an-ring__text strong { font-size: 2.75rem; }
+    .an-omdome { text-align: left; margin: 0; }
+  }
+  @media (max-width: 860px) {
+    .an-topp__grid { grid-template-columns: 1fr; }
+    .an-tre { grid-template-columns: 1fr; }
+    .an-scen { grid-template-columns: 1fr; padding: 20px; min-height: 0; }
+    .an-telefon { max-width: 220px; margin: 0 auto; }
+    .an-cwv { grid-template-columns: repeat(2, 1fr); }
+    .an-erbjud { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px) {
+    .an-wrap { padding-inline: 16px; }
+    .an-panel { border-radius: 24px; padding: 32px 16px; }
+    .an-sok { flex-wrap: wrap; border-radius: 22px; }
+    .an-sok__ikon { display: none; }
+    .an-sok input { padding: 12px; }
+    .an-namnlage .an-sok__falt2 { max-width: none; border-left: 0; border-top: 1px solid var(--an-linje); padding-left: 0; flex-basis: 100%; }
+    .an-sok .an-knapp { width: 100%; }
+    .an-piller li { font-size: 0.875rem; }
+    .an-steg { padding: 24px 20px 20px; border-radius: 24px; }
+    .an-ruta, .an-scen, .an-grind, .an-erbjud { border-radius: 24px; }
+    .an-matare { grid-template-columns: repeat(2, 1fr); }
+    .an-form { grid-template-columns: 1fr; }
+    .an-form__fot .an-knapp { width: 100%; }
+    .an-betyg { grid-template-columns: 1fr; text-align: center; padding: 24px 20px; }
+    .an-betyg > .an-ring { margin: 0 auto; }
+    .an-omdome { text-align: center; }
+    .an-delar, .an-betyg__vem { text-align: left; }
+    .an-sektion__topp { padding-inline: 0; }
+    .an-varfor { margin-left: 0; }
+    .an-tabell { font-size: 0.875rem; }
+    .an-topplista li { flex-wrap: wrap; }
+    .an-topplista .t { flex: 1 1 calc(100% - 40px); }
+    .an-topplista .an-tagg { order: 3; margin-left: 36px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .an-skarm.aktiv, .an-tack.aktiv { animation: none; }
+    .an-h1 .ord { animation: none; opacity: 1; transform: none; }
+    .an-scen::after { display: none; }
+    .an-kort, .an-telefon, .an-reveal { transition: none; opacity: 1; transform: none; }
+    .an-ring .fyll { transition: none; }
+    .an-steg li.pagar .pr { animation: none; }
+    .an-skel { animation: none; }
   }
 </style>
-  <link rel="stylesheet" href="/css/v3.css">
 </head>
-<body>
+<body class="an-start-bg sid-pastell--lime">
 
-<div class="container">
-
-  <header>
-    <a href="index.html" class="logo" aria-label="Syns Nu Media — startsida">
-      <img src="/assets/brand/ordbild-negativ.svg" alt="Syns Nu Media" style="height:14px;width:auto;margin-bottom:1rem" decoding="async">
+<nav id="nav" role="navigation" aria-label="Huvudnavigering">
+  <div class="nav__inner">
+    <a class="nav__logo" href="index.html" aria-label="Syns Nu Media, till startsidan">
+      <img src="/assets/brand/ordbild.svg" alt="Syns Nu Media" width="130" height="13" style="height:13px;width:auto" decoding="async">
     </a>
-    <span class="header-tag">Hemsidor för restauranger</span>
-  </header>
-
-  <!-- INTRO -->
-  <div class="screen active" id="screen-intro">
-    <div class="intro">
-      <span class="eyebrow"><span class="eyebrow-dot"></span>Gratis analys</span>
-      <h1>Hur säljande är din restaurangs <span class="accent">hemsida</span>?</h1>
-      <p class="lede">
-        Få en personlig analys av din nuvarande hemsida på 60 sekunder. Vi visar exakt vad som lockar (och tappar) gäster.
-      </p>
-
-      <div class="meta-row">
-        <div class="meta-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-          60 sekunder
-        </div>
-        <div class="meta-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
-          6 enkla frågor
-        </div>
-        <div class="meta-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-          Personligt resultat
-        </div>
-      </div>
-
-      <div class="cta-row">
-        <button class="btn btn-primary" onclick="startAssessment()">
-          Starta analysen
-          <span class="btn-arrow">→</span>
-        </button>
-        <span class="trust-text">Helt gratis · Inga förpliktelser</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- QUESTIONS -->
-  <div class="screen" id="screen-questions">
-    <div class="progress-wrap">
-      <div class="progress-meta">
-        <span id="progress-text">Fråga 1 av 6</span>
-        <span id="progress-percent">17%</span>
-      </div>
-      <div class="progress-bar">
-        <div class="progress-fill" id="progress-fill"></div>
-      </div>
-    </div>
-
-    <div class="question">
-      <div class="question-number" id="q-number">Fråga 01</div>
-      <h2 class="question-title" id="q-title">Frågetitel</h2>
-      <p class="question-sub" id="q-sub">Underrubrik</p>
-
-      <div class="options" id="q-options"></div>
-
-      <div class="nav-row">
-        <button class="back-btn" id="back-btn" onclick="previousQuestion()">
-          ← Tillbaka
-        </button>
-        <span class="trust-text">Klicka ett alternativ</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- URL CAPTURE -->
-  <div class="screen" id="screen-url">
-    <div class="url-capture">
-      <span class="eyebrow"><span class="eyebrow-dot"></span>Ett sista steg</span>
-      <h2>Vad är din restaurangs <span class="accent">hemsida</span>?</h2>
-      <p class="lede">
-        Vi kör en snabb analys av din sida och ger dig konkret feedback på vad som kan förbättras.
-      </p>
-
-      <div class="url-input-wrap">
-        <span class="url-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+    <div class="nav__links" role="menubar">
+      <a href="index.html" role="menuitem">Hem</a>
+      <div class="nav__dropdown" role="menuitem">
+        <span class="nav__dropdown-toggle" tabindex="0" aria-haspopup="true">
+          Tjänster
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
         </span>
-        <input type="url" id="website-url" class="url-input" placeholder="t.ex. dinrestaurang.se" autocomplete="url" />
+        <div class="nav__dropdown-menu" role="menu">
+          <a href="sociala-medier.html" role="menuitem">Sociala medier</a>
+          <a href="hemsida.html" role="menuitem">Webbdesign</a>
+          <a href="seo.html" role="menuitem">SEO</a>
+          <a href="marknadsforing.html" role="menuitem">Marknadsföring</a>
+          <a href="matfotografering.html" role="menuitem">Matfotografering</a>
+          <a href="qopla-erbjudande.html" role="menuitem">Qopla-erbjudande</a>
+        </div>
       </div>
-      <p class="url-error" id="url-error">Vänligen ange en giltig hemsideadress</p>
-
-      <button class="btn btn-primary" onclick="analyzeWebsite()" id="analyze-btn">
-        Kör analysen
-        <span class="btn-arrow">→</span>
-      </button>
-
-      <button class="url-skip" onclick="skipUrl()">Jag har ingen hemsida →</button>
+      <a href="om-oss.html" role="menuitem">Om oss</a>
+      <a href="kundcase.html" role="menuitem">Kundcase</a>
+      <a href="jobb.html" role="menuitem">Jobb</a>
     </div>
+    <div class="nav__cta">
+      <a href="https://synsnumedia.com/portal/login" class="nav__login" target="_blank" rel="noopener">Logga in</a>
+      <a href="kontakt.html" class="btn btn--kontakt btn--sm">Kontakt</a>
+    </div>
+    <button id="hamburger" aria-label="Öppna meny" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
   </div>
+</nav>
 
-  <!-- =========================================================
-       SCANNER PRO — dynamic live analysis
-       ========================================================= -->
-  <div class="screen" id="screen-live-loading">
-    <div class="scanner-wrap">
-      <div class="scanner-header">
-        <div class="scanner-title">Analyserar din hemsida</div>
-        <div class="scanner-sub">Kör djupanalys på <span id="scan-status-percent">0%</span> — vänta bara en stund...</div>
-      </div>
-
-      <!-- Browser preview with scanning -->
-      <div class="browser-preview" aria-hidden="true">
-        <div class="browser-chrome">
-          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-          <div class="browser-url" id="scanner-url">https://din-sida.se</div>
-        </div>
-        <div class="browser-body">
-          <div class="scan-line"></div>
-          <div class="skel hero"></div>
-          <div class="skel sub"></div>
-          <div class="skel sub2"></div>
-          <div class="skel img1"></div>
-          <div class="skel img2"></div>
-          <div class="skel img3"></div>
-          <div class="skel line"></div>
-          <!-- Issue markers get injected by JS at random positions -->
-          <div id="issue-markers"></div>
-        </div>
-      </div>
-
-      <!-- Gauges -->
-      <div class="gauges" id="scanner-gauges">
-        <div class="gauge">
-          <div class="gauge__ring" data-metric="performance">
-            <svg viewBox="0 0 60 60"><circle class="track" cx="30" cy="30" r="26"/><circle class="fill" cx="30" cy="30" r="26"/></svg>
-            <div class="gauge__num">—</div>
-          </div>
-          <div class="gauge__label">Hastighet</div>
-        </div>
-        <div class="gauge">
-          <div class="gauge__ring" data-metric="seo">
-            <svg viewBox="0 0 60 60"><circle class="track" cx="30" cy="30" r="26"/><circle class="fill" cx="30" cy="30" r="26"/></svg>
-            <div class="gauge__num">—</div>
-          </div>
-          <div class="gauge__label">SEO</div>
-        </div>
-        <div class="gauge">
-          <div class="gauge__ring" data-metric="mobile">
-            <svg viewBox="0 0 60 60"><circle class="track" cx="30" cy="30" r="26"/><circle class="fill" cx="30" cy="30" r="26"/></svg>
-            <div class="gauge__num">—</div>
-          </div>
-          <div class="gauge__label">Mobil</div>
-        </div>
-        <div class="gauge">
-          <div class="gauge__ring" data-metric="accessibility">
-            <svg viewBox="0 0 60 60"><circle class="track" cx="30" cy="30" r="26"/><circle class="fill" cx="30" cy="30" r="26"/></svg>
-            <div class="gauge__num">—</div>
-          </div>
-          <div class="gauge__label">Tillgänglighet</div>
-        </div>
-      </div>
-
-      <!-- Terminal log -->
-      <div class="scan-log" id="scan-log" aria-hidden="true"></div>
-
-      <!-- Stats ticker -->
-      <div class="stats-ticker">
-        <div class="tick"><div class="tick__num" id="tick-elements">0</div><div class="tick__label">Element skannade</div></div>
-        <div class="tick"><div class="tick__num" id="tick-issues">0</div><div class="tick__label">Problem hittade</div></div>
-        <div class="tick"><div class="tick__num" id="tick-time">0.0s</div><div class="tick__label">Analystid</div></div>
-      </div>
-    </div>
+<div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobilmeny">
+  <nav class="mobile-menu__links">
+    <a href="index.html">Hem</a>
+    <a href="sociala-medier.html">Sociala medier</a>
+    <a href="hemsida.html">Webbdesign</a>
+    <a href="seo.html">SEO</a>
+    <a href="om-oss.html">Om oss</a>
+    <a href="kundcase.html">Kundcase</a>
+    <a href="jobb.html">Jobb</a>
+    <a href="kontakt.html">Kontakt</a>
+  </nav>
+  <div class="mobile-menu__knappar">
+    <a href="kontakt.html" class="btn btn--kontakt">Kontakt</a>
+    <a href="https://synsnumedia.com/portal/login" target="_blank" rel="noopener" class="btn btn--ghost">Logga in</a>
   </div>
-
-  <!-- LOADING (no URL path) -->
-  <div class="screen" id="screen-loading">
-    <div class="loading-screen active">
-      <div class="spinner"></div>
-      <h3 class="loading-title">Analyserar dina svar...</h3>
-      <p class="loading-step" id="loading-step">Sammanställer ditt resultat</p>
-    </div>
-  </div>
-
-  <!-- =========================================================
-       RESULT — preview (teaser) + lead gate + full reveal
-       ========================================================= -->
-  <div class="screen" id="screen-result">
-
-    <!-- Score hero (always visible) -->
-    <div class="result-hero">
-      <div class="score-circle">
-        <svg viewBox="0 0 200 200">
-          <circle class="track" cx="100" cy="100" r="92"/>
-          <circle class="fill" id="score-fill" cx="100" cy="100" r="92"
-                  stroke-dasharray="578" stroke-dashoffset="578"/>
-        </svg>
-        <div class="score-text">
-          <div class="score-num" id="score-num">0</div>
-          <div class="score-label">av 100</div>
-        </div>
-      </div>
-      <div class="verdict" id="verdict">Verdict</div>
-      <p class="verdict-sub" id="verdict-sub">Beskrivning</p>
-      <div class="issue-summary" id="issue-summary" style="display:none;">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-        <span id="issue-summary-text">5 kritiska problem hittade</span>
-      </div>
-    </div>
-
-    <!-- Result gauges (always visible — proof of real analysis) -->
-    <div class="result-gauges" id="result-gauges"></div>
-
-    <!-- LEAD GATE FORM — hero CTA position, right after the teaser -->
-    <div class="gate-form gate-form--hero" id="gate-form-card">
-      <span class="gate-label">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
-        Lås upp hela analysen
-      </span>
-      <h3 class="form-title">Se alla problem vi hittade + konkret åtgärdsplan</h3>
-      <p class="form-sub">Fyll i dina uppgifter så låser vi upp den fullständiga analysen direkt — plus att vi skickar den på mejl så du har den sparad.</p>
-
-      <form id="lead-form" method="POST" onsubmit="submitForm(event)">
-        <input type="hidden" name="_subject" value="Ny förfrågan från Hemsida-analys">
-        <div class="form-grid">
-          <div class="form-field">
-            <label for="name">Ditt namn</label>
-            <input type="text" id="name" name="name" required placeholder="Förnamn Efternamn" autocomplete="name" />
-          </div>
-          <div class="form-field">
-            <label for="restaurant">Restaurangens namn</label>
-            <input type="text" id="restaurant" name="restaurant" required placeholder="t.ex. Trattoria Roma" autocomplete="organization" />
-          </div>
-          <div class="form-field">
-            <label for="email">E-post</label>
-            <input type="email" id="email" name="email" required placeholder="namn@restaurang.se" autocomplete="email" />
-          </div>
-          <div class="form-field">
-            <label for="phone">Telefonnummer</label>
-            <input type="tel" id="phone" name="phone" required placeholder="070-123 45 67" autocomplete="tel" />
-          </div>
-        </div>
-        <button type="submit" class="btn btn-primary form-submit">
-          Lås upp min fullständiga analys
-          <span class="btn-arrow">→</span>
-        </button>
-        <div class="unlock-hint">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-          Inget spam. Inga förpliktelser. Vi hör av oss inom 24 timmar.
-        </div>
-      </form>
-    </div>
-
-    <!-- Thanks inline (shown after unlock) -->
-    <div class="thanks-inline" id="thanks-inline">
-      <div class="check-circle">✓</div>
-      <h3>Tack <span id="thanks-name"></span> — analysen är upplåst!</h3>
-      <p>Vi har mejlat en kopia till dig och hör av oss inom 24 timmar med ett personligt förslag.</p>
-    </div>
-
-    <!-- GATED: Insights -->
-    <div class="locked" id="locked-insights">
-      <div class="locked__content">
-        <h3 class="insights-title">Det här upptäckte vi</h3>
-        <div class="insights" id="insights-list"></div>
-      </div>
-      <div class="locked__overlay">
-        <div class="locked__icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
-        </div>
-        <div class="locked__label">Låst innehåll</div>
-        <div class="locked__title">Detaljerade insights</div>
-        <div class="locked__sub">Fyll i formuläret ovan för att se alla problem vi hittade och hur de kan lösas.</div>
-      </div>
-    </div>
-
-    <!-- GATED: Offer -->
-    <div class="locked" id="locked-offer">
-      <div class="locked__content">
-        <div class="offer">
-          <span class="offer-badge">Vårt erbjudande</span>
-          <h3 class="offer-title">En komplett hemsida som drar in fler gäster</h3>
-          <p class="offer-text">
-            Vi bygger en professionell hemsida åt din restaurang som löser allt vi listat ovan — och du behöver aldrig pilla med det själv.
-          </p>
-          <ul class="offer-features">
-            <li>Professionell, mobilanpassad design</li>
-            <li>SEO-optimerad så fler hittar dig på Google</li>
-            <li>Obegränsade uppdateringar — vi fixar allt</li>
-            <li>Snabb svensk support när du behöver hjälp</li>
-          </ul>
-          <div class="price-row">
-            <span class="price">500 kr</span>
-            <span class="price-unit">/månaden</span>
-          </div>
-          <p class="trust-text" style="margin-top: 4px;">Inga uppstartsavgifter.</p>
-        </div>
-      </div>
-      <div class="locked__overlay">
-        <div class="locked__icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
-        </div>
-        <div class="locked__label">Låst innehåll</div>
-        <div class="locked__title">Vårt erbjudande</div>
-        <div class="locked__sub">Fyll i formuläret ovan för att se vårt skräddarsydda förslag för din restaurang.</div>
-      </div>
-    </div>
-
-  </div>
-
-  <footer>
-    © Syns Nu AB 2026 · <a href="integritetspolicy.html">Integritetspolicy</a>
-  </footer>
 </div>
 
+<main id="main">
+
+  <!-- ================= START ================= -->
+  <section class="an-skarm aktiv" id="skarm-start" aria-labelledby="an-h1">
+    <header class="an-topp" id="hero">
+      <div class="an-wrap an-topp__grid">
+        <h1 class="an-h1" id="an-h1" data-ord>Hur bra jobbar din hemsida?</h1>
+        <p class="an-pastaende">Vi mäter din hemsida och din Google-profil på riktigt och visar vad som kostar dig gäster. Gratis, på under en minut.</p>
+      </div>
+      <div class="an-wrap">
+        <div class="an-panel">
+          <h2 class="an-panel__rubrik" id="an-panel-rubrik">Skriv in adressen till restaurangens hemsida</h2>
+          <p class="an-panel__under" id="an-panel-under">Vi kör Googles egna hastighetstest, läser igenom sidan och letar upp din profil på Google Maps.</p>
+          <form class="an-sok" id="an-sokform" novalidate>
+            <span class="an-sok__ikon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </span>
+            <label class="an-dolj" for="an-falt1" id="an-falt1-etikett">Hemsidans adress</label>
+            <input id="an-falt1" type="text" inputmode="url" autocomplete="url" placeholder="dinrestaurang.se" spellcheck="false" autocapitalize="off">
+            <div class="an-sok__falt2">
+              <label class="an-dolj" for="an-falt2">Ort</label>
+              <input id="an-falt2" type="text" autocomplete="address-level2" placeholder="Ort, t.ex. Kista">
+            </div>
+            <button class="an-knapp an-knapp--svart" type="submit" id="an-kor">
+              Analysera
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </form>
+          <p class="an-fel" id="an-fel" role="alert"></p>
+          <button type="button" class="an-byt" id="an-byt">Har du ingen hemsida? Sök på restaurangens namn i stället</button>
+          <ul class="an-piller" aria-label="Det här får du svar på">
+            <li><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.6" y2="16.6"/></svg></span>Syns du när någon söker mat nära dig?</li>
+            <li><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>Är sidan snabb i mobilen?</li>
+            <li><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15 9 22 9.3 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9.3 9 9 12 2"/></svg></span>Hur står du dig mot grannarna på Google?</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <section class="an-matt" aria-labelledby="an-matt-rubrik">
+      <div class="an-wrap">
+        <h2 class="an-matt__rubrik an-reveal" id="an-matt-rubrik">Tre delar, ett 30-tal kontroller</h2>
+        <p class="an-matt__ingress an-reveal">Samma tre saker avgör om en gäst väljer dig eller grannen: att du syns, att sidan fungerar och att Google-profilen ser levande ut.</p>
+        <div class="an-tre">
+          <article class="an-reveal">
+            <span class="nr">1</span>
+            <h3>Synas på Google</h3>
+            <p>Det Google och AI-sök läser när de bestämmer vem som visas.</p>
+            <ul><li>Googles SEO-test</li><li>Sidtitel och beskrivning</li><li>Restaurangdata (schema.org)</li><li>Delningsbild och bildtexter</li></ul>
+          </article>
+          <article class="an-reveal">
+            <span class="nr">2</span>
+            <h3>Gästens upplevelse</h3>
+            <p>Det gästen möter när sidan öppnas i mobilen.</p>
+            <ul><li>Hastighet i mobil och dator</li><li>Meny som text, inte PDF</li><li>Beställning och bordsbokning</li><li>Öppettider, telefon och adress</li></ul>
+          </article>
+          <article class="an-reveal">
+            <span class="nr">3</span>
+            <h3>Google-profilen</h3>
+            <p>Det som syns i Google Maps innan någon ens klickar.</p>
+            <ul><li>Betyg och antal recensioner</li><li>Öppettider och bilder</li><li>Länk till rätt hemsida</li><li>Restauranger i närheten</li></ul>
+          </article>
+        </div>
+        <p class="an-kalla an-reveal">Källor: Google PageSpeed Insights, Google Maps och din egen hemsida. Kan något inte hämtas står det så. Vi fyller aldrig i en siffra själva.</p>
+      </div>
+    </section>
+
+    <section class="an-faq" aria-labelledby="an-faq-rubrik">
+      <div class="an-wrap" style="max-width:860px">
+        <h2 id="an-faq-rubrik">Om analysen</h2>
+        <details><summary>Varifrån kommer siffrorna?</summary><p>Hastighet, SEO och tillgänglighet mäts med Googles PageSpeed Insights. Betyg, recensioner och öppettider hämtas från Google Maps. Resten läser vi direkt från din hemsida. Kan något inte hämtas står det så, vi fyller aldrig i en siffra själva.</p></details>
+        <details><summary>Kostar analysen något?</summary><p>Nej. Analysen är gratis och du binder dig inte till något.</p></details>
+        <details><summary>Varför skiljer sig hastigheten mellan två mätningar?</summary><p>Googles test laddar sidan på nytt varje gång, och nätet varierar lite. Några poäng upp eller ner är normalt. Samma adress mäts om tidigast efter ett dygn.</p></details>
+      </div>
+    </section>
+  </section>
+
+  <!-- ================= SKANNING ================= -->
+  <section class="an-skarm" id="skarm-skanning" aria-labelledby="an-skan-rubrik">
+    <div class="an-skanning">
+      <div class="an-wrap an-skanning__grid">
+        <aside class="an-steg" aria-live="polite">
+          <h1 id="an-skan-rubrik">Vi mäter nu</h1>
+          <p class="an-steg__url" id="an-skan-url"></p>
+          <ol id="an-steglista"></ol>
+          <div class="an-tid">
+            <div class="an-tid__bar"><i id="an-tid-bar"></i></div>
+            <p><span id="an-tid-text">Det brukar ta 20 till 40 sekunder</span><span id="an-tid-sek" aria-hidden="true">0 s</span></p>
+          </div>
+        </aside>
+        <div class="an-scen" id="an-scen">
+          <div class="an-scen__kol">
+            <div class="an-kort" id="an-snip">
+              <p class="an-kort__etikett">Så här ser du ut i Googles sökresultat</p>
+              <div id="an-snip-innehall"><div class="an-skel" style="width:40%"></div><div class="an-skel" style="width:85%;height:16px"></div><div class="an-skel" style="width:95%"></div><div class="an-skel" style="width:70%"></div></div>
+            </div>
+            <div class="an-kort" id="an-gkort">
+              <p class="an-kort__etikett">Google-profilen</p>
+              <div id="an-gkort-innehall"><div class="an-skel" style="width:55%;height:16px"></div><div class="an-skel" style="width:35%"></div><div class="an-skel" style="width:65%"></div></div>
+            </div>
+            <div class="an-quiz an-kort syns" id="an-quiz" aria-live="polite"></div>
+          </div>
+          <div class="an-telefon" id="an-telefon" aria-hidden="true">
+            <div class="an-telefon__skarm" id="an-telefon-skarm">
+              <div class="an-skel" style="top:24px;width:40%"></div><div class="an-skel" style="top:60px;height:120px"></div><div class="an-skel" style="top:200px;width:80%"></div><div class="an-skel" style="top:226px;width:60%"></div><div class="an-skel" style="top:270px;height:90px"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RAPPORT ================= -->
+  <section class="an-skarm" id="skarm-rapport">
+    <div class="an-rapport">
+      <div class="an-wrap an-rapport__grid">
+        <aside class="an-betyg" id="an-betyg" aria-label="Sammanfattning"></aside>
+        <div class="an-huvud" id="an-huvud">
+          <div id="an-oppet"></div>
+
+          <div class="an-grind" id="an-grind">
+            <h2>Se alla kontroller, vad de betyder och vad du ska göra först</h2>
+            <p>Fyll i dina uppgifter så öppnas hela analysen direkt. Vi mejlar dig också en kopia så att du har den sparad.</p>
+            <form id="lead-form" class="an-form" method="POST" onsubmit="submitForm(event)">
+              <input type="hidden" name="_subject" value="Ny förfrågan från Hemsida-analys">
+              <div><label for="name">Ditt namn</label><input type="text" id="name" name="name" required placeholder="Förnamn Efternamn" autocomplete="name"></div>
+              <div><label for="restaurant">Restaurangens namn</label><input type="text" id="restaurant" name="restaurant" required placeholder="t.ex. Trattoria Roma" autocomplete="organization"></div>
+              <div><label for="email">E-post</label><input type="email" id="email" name="email" required placeholder="namn@restaurang.se" autocomplete="email"></div>
+              <div><label for="phone">Telefonnummer</label><input type="tel" id="phone" name="phone" required placeholder="070-123 45 67" autocomplete="tel"></div>
+              <div class="an-form__fot">
+                <button type="submit" class="an-knapp">Lås upp hela analysen
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </button>
+                <p>Inget spam och inga förpliktelser. Vi hör av oss inom 24 timmar.</p>
+              </div>
+            </form>
+          </div>
+
+          <div class="an-tack" id="an-tack" role="status">
+            <h2>Tack <span id="thanks-name"></span>, nu är hela analysen öppen.</h2>
+            <p>Vi har mejlat en kopia till dig och hör av oss inom 24 timmar med ett förslag för just din restaurang.</p>
+          </div>
+
+          <div class="an-last" id="an-last">
+            <div class="an-last__innehall" id="an-last-innehall"></div>
+            <div class="an-last__lapp">
+              <span class="las"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></span>
+              <h3 id="an-lapp-rubrik">Resten av analysen är låst</h3>
+              <p id="an-lapp-text">Fyll i formuläret ovan så ser du alla kontroller och hur du åtgärdar dem.</p>
+              <a href="#an-grind" class="an-knapp an-knapp--svart" style="min-height:46px">Till formuläret</a>
+            </div>
+          </div>
+
+          <div class="an-igen"><button type="button" id="an-igen">Analysera en annan hemsida</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="an-fot" id="kontakt">
+  © Syns Nu AB 2026 · <a href="integritetspolicy.html">Integritetspolicy</a> · <a href="kontakt.html">Kontakt</a>
+</footer>
+
+<script src="js/main.js"></script>
 <script src="js/lead.js"></script>
 <script>
-  // ============================================================
-  // TODO: koppla in Google PageSpeed (via Vercel serverless) + webhook
-  // för form-submit (Pipedrive/Zapier/etc).
-  // ============================================================
+(function () {
+  'use strict';
 
-  const questions = [
-    {
-      title: "Har din restaurang en hemsida idag?",
-      sub: "Var ärlig — det här är bara mellan oss.",
-      options: [
-        { label: "Ja, en modern hemsida (mindre än 2 år gammal)", score: 20 },
-        { label: "Ja, men den är några år gammal", score: 12 },
-        { label: "Ja, men den känns omodern eller är trasig", score: 5 },
-        { label: "Nej, vi har ingen hemsida", score: 0 }
-      ]
-    },
-    {
-      title: "Fungerar hemsidan bra på mobilen?",
-      sub: "70% av alla gäster söker upp restauranger via mobilen.",
-      options: [
-        { label: "Ja, ser bra ut och är lätt att använda", score: 18 },
-        { label: "Hyfsat, men kan vara krångligt ibland", score: 10 },
-        { label: "Nej, det är jobbigt att navigera på mobil", score: 3 },
-        { label: "Vet inte / har ingen hemsida", score: 0 }
-      ]
-    },
-    {
-      title: "Syns du på Google när någon söker efter din typ av mat?",
-      sub: "T.ex. \"sushi göteborg\" eller \"burgare malmö\".",
-      options: [
-        { label: "Ja, vi syns ofta högt upp", score: 17 },
-        { label: "Ibland, men inte alltid", score: 11 },
-        { label: "Nej, knappt alls", score: 4 },
-        { label: "Har ingen aning", score: 2 }
-      ]
-    },
-    {
-      title: "Hur lätt är det att hitta meny, öppettider och boka bord?",
-      sub: "Tänk på en helt ny gäst som besöker er sajt för första gången.",
-      options: [
-        { label: "Allt finns tydligt och är lätt att hitta", score: 17 },
-        { label: "Det finns där, men kan vara svårt att hitta", score: 10 },
-        { label: "Saknas eller är inaktuellt", score: 3 },
-        { label: "Vi har ingen hemsida", score: 0 }
-      ]
-    },
-    {
-      title: "Hur ofta uppdaterar du hemsidan?",
-      sub: "Menyer, kampanjer, öppettider, nyheter...",
-      options: [
-        { label: "Regelbundet — det går smidigt", score: 14 },
-        { label: "Sällan, för det är jobbigt", score: 7 },
-        { label: "Aldrig — det är för krångligt", score: 2 },
-        { label: "Vi har ingen hemsida att uppdatera", score: 0 }
-      ]
-    },
-    {
-      title: "Får du snabb hjälp när något behöver ändras?",
-      sub: "T.ex. nytt pris, ny rätt, eller ett tekniskt fel.",
-      options: [
-        { label: "Ja, alltid inom någon dag", score: 14 },
-        { label: "Ibland — det tar varierande tid", score: 8 },
-        { label: "Nej, det är väldigt svårt att få hjälp", score: 2 },
-        { label: "Vi har ingen att fråga / ingen hemsida", score: 0 }
-      ]
-    }
+  /* ============================================================
+     Ingenting här hittar på siffror. Allt som visas som mätt kommer
+     från /api/analys (Google PageSpeed, Google Maps, sidans HTML).
+     Frågorna visas separat under "Utifrån dina svar".
+     ============================================================ */
+
+  var $ = function (s) { return document.querySelector(s); };
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  var tal = function (n, d) { return Number(n).toLocaleString('sv-SE', { maximumFractionDigits: d == null ? 0 : d, minimumFractionDigits: d || 0 }); };
+  var minskadRorelse = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var IKON = {
+    ja: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>',
+    nej: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>',
+    okant: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><line x1="6" y1="12" x2="18" y2="12"/></svg>',
+    pil: '<svg class="pil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>',
+    stjarna: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15 9 22 9.3 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9.3 9 9 12 2"/></svg>'
+  };
+
+  /* ---------- frågor (kontext, räknas inte in i poängen) ---------- */
+  var fragor = [
+    { title: 'Hur gammal är hemsidan?', options: [
+      { label: 'Mindre än 2 år', score: 1 }, { label: 'Några år', score: 0.6 },
+      { label: 'Den känns omodern eller är trasig', score: 0.2 }, { label: 'Vet inte', score: null }],
+      bra: ['Modern grund', 'Sidan är relativt ny, så det mesta går att bygga vidare på.'],
+      daligt: ['Sidan börjar bli gammal', 'En äldre sida är ofta långsammare och svårare att uppdatera, och gäster märker det.'] },
+    { title: 'Hur ofta uppdaterar du hemsidan?', sub: 'Menyer, priser, öppettider och kampanjer.', options: [
+      { label: 'Regelbundet, det går smidigt', score: 1 }, { label: 'Sällan, för det är jobbigt', score: 0.5 },
+      { label: 'Aldrig, det är för krångligt', score: 0.15 }],
+      bra: ['Du håller sidan aktuell', 'Gäster och Google märker när sidan lever.'],
+      daligt: ['Sidan uppdateras sällan', 'Gamla priser och fel öppettider ger besvikna gäster och sämre recensioner.'] },
+    { title: 'Får du snabb hjälp när något behöver ändras?', sub: 'Ett nytt pris, en ny rätt eller ett tekniskt fel.', options: [
+      { label: 'Ja, alltid inom någon dag', score: 1 }, { label: 'Ibland, det varierar', score: 0.55 },
+      { label: 'Nej, det är svårt att få hjälp', score: 0.15 }, { label: 'Vi har ingen att fråga', score: 0 }],
+      bra: ['Du får hjälp när du behöver', 'Snabba ändringar betyder att sidan alltid stämmer.'],
+      daligt: ['Svårt att få hjälp', 'När en ändring tar veckor står fel information ute hela tiden.'] }
   ];
 
-  let currentQuestion = 0;
-  let answers = [];
-  let websiteUrl = null;
-  let simulatedMetrics = null;    // Set during scanner
-  let totalScoreCached = 0;
-  let issueCountCached = 0;
+  var S = null; // tillståndet för en körning
 
-  function startAssessment() {
-    document.getElementById('screen-intro').classList.remove('active');
-    document.getElementById('screen-questions').classList.add('active');
-    renderQuestion();
+  function nyttTillstand() {
+    return { url: null, domän: '', namnLage: false, namn: '', ort: '', start: 0, sajt: null, google: null, psiM: null, psiD: null, svar: [], fraga: 0, klar: false, unlocked: false, vy: 'mobil', resultat: null };
   }
 
-  function renderQuestion() {
-    const q = questions[currentQuestion];
-    const num = currentQuestion + 1;
-    const total = questions.length;
-    const percent = Math.round((currentQuestion / total) * 100);
-
-    document.getElementById('progress-text').textContent = `Fråga ${num} av ${total}`;
-    document.getElementById('progress-percent').textContent = `${percent}%`;
-    document.getElementById('progress-fill').style.width = `${percent}%`;
-    document.getElementById('q-number').textContent = `Fråga ${String(num).padStart(2, '0')}`;
-    document.getElementById('q-title').textContent = q.title;
-    document.getElementById('q-sub').textContent = q.sub;
-
-    const optionsContainer = document.getElementById('q-options');
-    optionsContainer.innerHTML = '';
-    q.options.forEach((opt, i) => {
-      const btn = document.createElement('button');
-      btn.className = 'option';
-      btn.innerHTML = `
-        <span class="option-marker">${String.fromCharCode(65 + i)}</span>
-        <span>${opt.label}</span>
-      `;
-      btn.onclick = () => selectOption(i);
-      optionsContainer.appendChild(btn);
-    });
-
-    document.getElementById('back-btn').disabled = currentQuestion === 0;
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }
-
-  function selectOption(index) {
-    const q = questions[currentQuestion];
-    answers[currentQuestion] = q.options[index];
-
-    document.querySelectorAll('.option').forEach((btn, i) => {
-      if (i === index) btn.classList.add('selected');
-    });
-
-    setTimeout(() => {
-      if (currentQuestion < questions.length - 1) {
-        currentQuestion++;
-        renderQuestion();
-      } else {
-        const noWebsite = answers[0].score === 0;
-        if (noWebsite) {
-          showLoading();
-        } else {
-          showUrlCapture();
-        }
-      }
-    }, 300);
-  }
-
-  function previousQuestion() {
-    if (currentQuestion > 0) {
-      currentQuestion--;
-      renderQuestion();
-    }
-  }
-
-  function showUrlCapture() {
-    document.getElementById('screen-questions').classList.remove('active');
-    document.getElementById('screen-url').classList.add('active');
-    setTimeout(() => document.getElementById('website-url').focus(), 300);
-  }
-
-  function skipUrl() {
-    document.getElementById('screen-url').classList.remove('active');
-    showLoading();
-  }
-
-  function normalizeUrl(url) {
-    url = url.trim();
-    if (!url) return null;
-    if (!url.startsWith('http://') && !url.startsWith('https://')) {
-      url = 'https://' + url;
-    }
+  /* ---------- adressen ---------- */
+  function normalUrl(v) {
+    v = String(v || '').trim();
+    if (!v) return null;
+    if (!/^https?:\/\//i.test(v)) v = 'https://' + v;
     try {
-      new URL(url);
-      return url;
-    } catch (e) {
-      return null;
-    }
+      var u = new URL(v);
+      if (!/\./.test(u.hostname) || /\s/.test(v)) return null;
+      var p = u.pathname === '/' ? '/' : u.pathname.replace(/\/+$/, '');
+      return u.protocol + '//' + u.hostname.toLowerCase() + (u.port ? ':' + u.port : '') + p + u.search;
+    } catch (e) { return null; }
+  }
+  function vard(u) { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return u; } }
+
+  /* ---------- skärmar ---------- */
+  function visaSkarm(id) {
+    document.querySelectorAll('.an-skarm').forEach(function (s) { s.classList.toggle('aktiv', s.id === id); });
+    document.body.classList.toggle('an-start-bg', id === 'skarm-start');
+    window.scrollTo({ top: 0, behavior: minskadRorelse ? 'auto' : 'smooth' });
   }
 
-  async function analyzeWebsite() {
-    const input = document.getElementById('website-url');
-    const errorEl = document.getElementById('url-error');
-    const url = normalizeUrl(input.value);
+  /* ---------- start ---------- */
+  var falt1 = $('#an-falt1'), falt2 = $('#an-falt2'), felEl = $('#an-fel');
+  $('#an-byt').addEventListener('click', function () {
+    var namn = !document.body.classList.contains('an-namnlage');
+    document.body.classList.toggle('an-namnlage', namn);
+    $('.an-sok').classList.toggle('an-namnlage', namn);
+    $('#an-panel-rubrik').textContent = namn ? 'Skriv restaurangens namn och ort' : 'Skriv in adressen till restaurangens hemsida';
+    $('#an-panel-under').textContent = namn ? 'Utan hemsida mäter vi din Google-profil och jämför med restaurangerna runt omkring.' : 'Vi kör Googles egna hastighetstest, läser igenom sidan och letar upp din profil på Google Maps.';
+    $('#an-falt1-etikett').textContent = namn ? 'Restaurangens namn' : 'Hemsidans adress';
+    falt1.placeholder = namn ? 'Restaurangens namn' : 'dinrestaurang.se';
+    falt1.setAttribute('inputmode', namn ? 'text' : 'url');
+    falt1.setAttribute('autocomplete', namn ? 'organization' : 'url');
+    this.textContent = namn ? 'Har du en hemsida? Skriv in adressen i stället' : 'Har du ingen hemsida? Sök på restaurangens namn i stället';
+    felEl.textContent = '';
+    falt1.value = ''; falt1.focus();
+  });
 
-    if (!url) {
-      errorEl.classList.add('visible');
+  $('#an-sokform').addEventListener('submit', function (e) {
+    e.preventDefault();
+    felEl.textContent = '';
+    S = nyttTillstand();
+    if (document.body.classList.contains('an-namnlage')) {
+      S.namnLage = true;
+      S.namn = falt1.value.trim();
+      S.ort = falt2.value.trim();
+      if (S.namn.length < 2) { felEl.textContent = 'Skriv restaurangens namn.'; falt1.focus(); return; }
+      if (S.ort.length < 2) { felEl.textContent = 'Skriv vilken ort restaurangen ligger i.'; falt2.focus(); return; }
+    } else {
+      S.url = normalUrl(falt1.value);
+      if (!S.url) { felEl.textContent = 'Det där ser inte ut som en webbadress. Prova till exempel dinrestaurang.se'; falt1.focus(); return; }
+      S.domän = vard(S.url);
+    }
+    korAnalys();
+  });
+
+  /* ---------- API ---------- */
+  function hamtaDel(del, extra) {
+    var q = new URLSearchParams({ del: del });
+    if (S.url) q.set('url', S.url);
+    Object.keys(extra || {}).forEach(function (k) { if (extra[k]) q.set(k, extra[k]); });
+    var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 125000) : null;
+    return fetch('/api/analys?' + q.toString(), ctrl ? { signal: ctrl.signal } : {})
+      .then(function (r) { return r.json(); })
+      .catch(function () { return { status: 'fel', orsak: 'Kunde inte hämtas.' }; })
+      .then(function (d) { if (timer) clearTimeout(timer); return d || { status: 'fel', orsak: 'Kunde inte hämtas.' }; });
+  }
+
+  /* ---------- skanningen ---------- */
+  var STEG_SAJT = [
+    ['sajt', 'Läser igenom hemsidan'],
+    ['google', 'Letar upp Google-profilen'],
+    ['grannar', 'Restauranger i närheten'],
+    ['psiM', 'Googles hastighetstest, mobil'],
+    ['psiD', 'Googles hastighetstest, dator'],
+    ['klar', 'Sammanställer analysen']
+  ];
+  var STEG_NAMN = [['google', 'Letar upp Google-profilen'], ['grannar', 'Restauranger i närheten'], ['klar', 'Sammanställer analysen']];
+
+  function stegLista() { return S.namnLage ? STEG_NAMN : STEG_SAJT; }
+  function satStatus(id, status, notis) {
+    var li = document.querySelector('#an-steglista li[data-id="' + id + '"]');
+    if (!li) return;
+    li.className = status;
+    var sm = li.querySelector('small');
+    sm.textContent = notis || '';
+    var t = li.querySelector('.an-dolj');
+    if (t) t.textContent = status === 'klar' ? 'Klar.' : status === 'miss' ? 'Kunde inte hämtas.' : status === 'pagar' ? 'Pågår.' : '';
+  }
+
+  var tidTimer = null;
+  function korAnalys() {
+    visaSkarm('skarm-skanning');
+    $('#an-skan-url').textContent = S.namnLage ? S.namn + ', ' + S.ort : S.url.replace(/^https?:\/\//, '').replace(/\/$/, '');
+    $('#an-steglista').innerHTML = stegLista().map(function (s) {
+      return '<li data-id="' + s[0] + '"><span class="pr">' + IKON.ja + '</span><span>' + esc(s[1]) + '<span class="an-dolj"></span><small></small></span></li>';
+    }).join('');
+    stegLista().forEach(function (s) { if (s[0] !== 'klar' && s[0] !== 'grannar') satStatus(s[0], 'pagar'); });
+    // scenen tillbaka till grundläget
+    ['#an-snip', '#an-gkort'].forEach(function (s) { $(s).classList.remove('syns'); });
+    $('#an-snip').style.display = S.namnLage ? 'none' : '';
+    $('#an-telefon').style.display = S.namnLage ? 'none' : '';
+    $('#an-telefon').classList.remove('syns');
+    $('#an-scen').classList.remove('klar');
+    setTimeout(function () { $('#an-snip').classList.add('syns'); $('#an-gkort').classList.add('syns'); $('#an-telefon').classList.add('syns'); }, 150);
+    $('#an-snip-innehall').innerHTML = '<div class="an-skel" style="width:40%"></div><div class="an-skel" style="width:85%;height:16px"></div><div class="an-skel" style="width:95%"></div><div class="an-skel" style="width:70%"></div>';
+    $('#an-gkort-innehall').innerHTML = '<div class="an-skel" style="width:55%;height:16px"></div><div class="an-skel" style="width:35%"></div><div class="an-skel" style="width:65%"></div>';
+    $('#an-telefon-skarm').innerHTML = '<div class="an-skel" style="top:24px;width:40%"></div><div class="an-skel" style="top:60px;height:120px"></div><div class="an-skel" style="top:200px;width:80%"></div><div class="an-skel" style="top:226px;width:60%"></div><div class="an-skel" style="top:270px;height:90px"></div>';
+    visaFraga();
+
+    S.start = Date.now();
+    var delar = S.namnLage ? 1 : 4;
+    var klara = 0;
+    function framsteg() {
+      klara++;
+      uppdateraTid(klara / delar);
+    }
+    clearInterval(tidTimer);
+    tidTimer = setInterval(function () { uppdateraTid(null); }, 500);
+    uppdateraTid(0);
+
+    var lofte;
+    if (S.namnLage) {
+      lofte = hamtaDel('google', { namn: S.namn, ort: S.ort }).then(function (g) { S.google = g; visaGoogle(g); framsteg(); });
+    } else {
+      var pS = hamtaDel('sajt').then(function (d) {
+        S.sajt = d;
+        satStatus('sajt', d.status === 'ok' ? 'klar' : 'miss', d.status === 'ok' ? (d.kontroller || []).length + ' kontroller' : d.orsak);
+        visaSnippet(d); framsteg(); return d;
+      });
+      var pG = pS.then(function (d) {
+        var f = (d && d.fakta) || {};
+        return hamtaDel('google', { namn: f.namn, ort: f.ort, tel: f.telefon });
+      }).then(function (g) { S.google = g; visaGoogle(g); framsteg(); });
+      var pM = hamtaDel('psi-mobil').then(function (d) {
+        S.psiM = d;
+        satStatus('psiM', d.status === 'ok' ? 'klar' : 'miss', d.status === 'ok' ? 'Hastighet ' + d.poang.performance + ' av 100' : d.orsak);
+        visaTelefon(d); framsteg();
+      });
+      var pD = hamtaDel('psi-dator').then(function (d) {
+        S.psiD = d;
+        satStatus('psiD', d.status === 'ok' ? 'klar' : 'miss', d.status === 'ok' ? 'Hastighet ' + d.poang.performance + ' av 100' : d.orsak);
+        framsteg();
+      });
+      lofte = Promise.all([pG, pM, pD]);
+    }
+    lofte.then(function () {
+      satStatus('klar', 'pagar');
+      S.resultat = berakna();
+      setTimeout(function () {
+        satStatus('klar', 'klar');
+        clearInterval(tidTimer);
+        uppdateraTid(1);
+        $('#an-scen').classList.add('klar');
+        S.klar = true;
+        setTimeout(visaRapport, 700);
+      }, 500);
+    });
+  }
+
+  function uppdateraTid(andel) {
+    var sek = Math.round((Date.now() - S.start) / 1000);
+    $('#an-tid-sek').textContent = sek + ' s';
+    if (andel != null) S.andel = andel;
+    // stapeln följer klara delar; mellan dem kryper den långsamt så att den aldrig står still
+    var tidAndel = Math.min(0.9, sek / 45);
+    var w = Math.max(S.andel || 0, Math.min(tidAndel, (S.andel || 0) + 0.2));
+    $('#an-tid-bar').style.transform = 'scaleX(' + Math.max(0.03, Math.min(1, w)).toFixed(3) + ')';
+    if (sek > 50 && (S.andel || 0) < 1) $('#an-tid-text').textContent = 'Googles test tar lite längre tid i dag';
+  }
+
+  function visaSnippet(d) {
+    var el = $('#an-snip-innehall');
+    if (!d || d.status !== 'ok') {
+      el.innerHTML = '<p class="an-snip__text">' + esc((d && d.orsak) || 'Sidan kunde inte läsas.') + '</p>';
       return;
     }
-    errorEl.classList.remove('visible');
-
-    websiteUrl = url;
-
-    document.getElementById('screen-url').classList.remove('active');
-    document.getElementById('screen-live-loading').classList.add('active');
-    document.getElementById('scanner-url').textContent = url;
-
-    runScannerAnimation();
+    var f = d.fakta;
+    var namn = f.namn || vard(d.url);
+    el.innerHTML = '<div class="an-snip__url"><b aria-hidden="true">' + esc(namn.charAt(0).toUpperCase()) + '</b><div>' + esc(namn) + '<small>' + esc(d.url.replace(/\/$/, '')) + '</small></div></div>' +
+      '<p class="an-snip__titel">' + (f.titel ? esc(f.titel.slice(0, 70)) : '<span class="an-snip__saknas">Sidtitel saknas</span>') + '</p>' +
+      '<p class="an-snip__text">' + (f.beskrivning ? esc(f.beskrivning.slice(0, 160)) : '<span class="an-snip__saknas">Beskrivning saknas, Google väljer en textbit själv.</span>') + '</p>';
   }
 
-  /* =========================================================
-     SCANNER — deterministic "plausible" simulation of PageSpeed
-     Until real API is wired up, we simulate metrics based on
-     quiz answers so the dashboard still tells a coherent story.
-     ========================================================= */
-
-  function synthesizeMetrics() {
-    // Blend quiz signal into fake pagespeed scores, with jitter so
-    // it never looks like a canned result. Anchored within plausible
-    // bands and rounded so the numbers look real.
-    const quizRatio = Math.min(1, answers.reduce((s,a)=>s+a.score,0) / 100);
-
-    function band(base, spread) {
-      const jitter = (Math.random() - 0.5) * spread;
-      return Math.max(15, Math.min(99, Math.round(base + jitter)));
-    }
-
-    const perfBase = 28 + quizRatio * 55;
-    const seoBase  = 40 + quizRatio * 50;
-    const mobBase  = (answers[1]?.score ?? 0) * 4.8 + 20;
-    const accBase  = 55 + quizRatio * 35;
-
-    return {
-      performance:   band(perfBase, 14),
-      seo:           band(seoBase, 12),
-      mobile:        band(mobBase, 12),
-      accessibility: band(accBase, 12)
-    };
+  function stjarnor(b, r) {
+    return '<span class="an-stjarnor">' + IKON.stjarna + '<strong style="color:var(--text)">' + tal(b, 1) + '</strong> · ' + tal(r) + ' recensioner</span>';
   }
 
-  function runScannerAnimation() {
-    simulatedMetrics = synthesizeMetrics();
-    const total = 10000; // total ~10 seconds
-    const start = performance.now();
-
-    // Reset state
-    document.getElementById('scan-log').innerHTML = '';
-    document.getElementById('issue-markers').innerHTML = '';
-    document.getElementById('tick-elements').textContent = '0';
-    document.getElementById('tick-issues').textContent = '0';
-    document.getElementById('tick-time').textContent = '0.0s';
-    document.getElementById('scan-status-percent').textContent = '0%';
-    document.querySelectorAll('#scanner-gauges .gauge__num').forEach(n => n.textContent = '—');
-    document.querySelectorAll('#scanner-gauges .gauge__ring').forEach(r => {
-      r.classList.remove('good','medium','bad');
-      r.querySelector('.fill').style.strokeDashoffset = 163;
-    });
-
-    // Terminal log lines (shown progressively with typewriter effect)
-    const logLines = [
-      { t: 200, html: '<span class="prompt">$</span> <span>curl --head ' + shortenUrl(websiteUrl) + '</span>' },
-      { t: 900, html: '<span class="prompt">&gt;</span> <span class="dim">HTTP/2 200 · 412 ms</span>' },
-      { t: 1400, html: '<span class="prompt">$</span> <span>lighthouse --emulated-form-factor=mobile</span>' },
-      { t: 2100, html: '<span class="prompt">&gt;</span> <span class="dim">Fetching DOM · 847 noder</span>' },
-      { t: 2800, html: '<span class="prompt">&gt;</span> <span class="dim">Utvärderar CSS · 214 KB</span>' },
-      { t: 3500, html: '<span class="prompt">&gt;</span> <span class="dim">Utvärderar JS · 1.2 MB blockerande</span>' },
-      { t: 4200, html: '<span class="prompt">!</span> <span class="warn">LCP 4.2s — render-blocking scripts upptäckta</span>' },
-      { t: 5000, html: '<span class="prompt">&gt;</span> <span class="dim">Granskar strukturerad data</span>' },
-      { t: 5700, html: '<span class="prompt">!</span> <span class="err">Saknar Restaurant schema.org-markup</span>' },
-      { t: 6500, html: '<span class="prompt">&gt;</span> <span class="dim">Testar touch-targets · 46 länkar</span>' },
-      { t: 7200, html: '<span class="prompt">!</span> <span class="warn">3 klickbara ytor under 44px på mobil</span>' },
-      { t: 8000, html: '<span class="prompt">&gt;</span> <span class="dim">Verifierar kontraster (WCAG 2.1 AA)</span>' },
-      { t: 8700, html: '<span class="prompt">&gt;</span> <span class="dim">Kontrollerar meta-taggar · hreflang · robots</span>' },
-      { t: 9300, html: '<span class="prompt">&gt;</span> <span class="ok">Sammanställer rapport</span>' }
-    ];
-
-    // Issue marker positions (relative to browser-body)
-    const markers = [
-      { x: 24, y: 60, label: '!', delay: 3600 },
-      { x: 200, y: 150, label: '!', delay: 4900 },
-      { x: 72, y: 242, label: '!', delay: 6400 },
-      { x: 310, y: 152, label: '!', delay: 7600 }
-    ];
-
-    let logIdx = 0;
-    let issuesShown = 0;
-    const maxIssues = markers.length + 2; // displayed "problems found" target
-
-    // Schedule log lines
-    logLines.forEach(line => {
-      setTimeout(() => appendLogLine(line.html), line.t);
-    });
-
-    // Schedule issue markers
-    markers.forEach(m => {
-      setTimeout(() => {
-        const el = document.createElement('div');
-        el.className = 'issue-marker';
-        el.style.left = m.x + 'px';
-        el.style.top = m.y + 'px';
-        el.textContent = m.label;
-        document.getElementById('issue-markers').appendChild(el);
-      }, m.delay);
-    });
-
-    // Schedule gauge animations (staggered)
-    setTimeout(() => animateGauge('performance',   simulatedMetrics.performance),   1800);
-    setTimeout(() => animateGauge('seo',           simulatedMetrics.seo),           3400);
-    setTimeout(() => animateGauge('mobile',        simulatedMetrics.mobile),        5000);
-    setTimeout(() => animateGauge('accessibility', simulatedMetrics.accessibility), 6600);
-
-    // Tickers + progress %
-    function tick(now) {
-      const elapsed = now - start;
-      const progress = Math.min(elapsed / total, 1);
-      const eased = easeOutCubic(progress);
-
-      document.getElementById('tick-elements').textContent =
-        Math.round(eased * 847).toLocaleString('sv-SE');
-      document.getElementById('tick-time').textContent =
-        (elapsed / 1000).toFixed(1) + 's';
-      document.getElementById('scan-status-percent').textContent =
-        Math.round(progress * 100) + '%';
-
-      // Progressive issues count
-      const targetIssuesByNow = Math.floor(eased * maxIssues);
-      if (targetIssuesByNow > issuesShown) {
-        issuesShown = targetIssuesByNow;
-        document.getElementById('tick-issues').textContent = issuesShown;
-      }
-
-      if (progress < 1) {
-        requestAnimationFrame(tick);
-      } else {
-        issueCountCached = maxIssues;
-        document.getElementById('tick-issues').textContent = maxIssues;
-        setTimeout(showResult, 600);
-      }
-    }
-    requestAnimationFrame(tick);
-  }
-
-  function easeOutCubic(t) { return 1 - Math.pow(1 - t, 3); }
-
-  function shortenUrl(u) {
-    try { return new URL(u).hostname; } catch (e) { return u; }
-  }
-
-  function appendLogLine(html) {
-    const log = document.getElementById('scan-log');
-    const line = document.createElement('div');
-    line.className = 'log-line';
-    line.innerHTML = html;
-    log.appendChild(line);
-    requestAnimationFrame(() => line.classList.add('visible'));
-    // Auto-scroll to bottom (inside log, but log has max-height)
-    log.scrollTop = log.scrollHeight;
-  }
-
-  function animateGauge(metric, targetValue) {
-    const ring = document.querySelector(`.gauge__ring[data-metric="${metric}"]`);
-    if (!ring) return;
-    const numEl = ring.querySelector('.gauge__num');
-    const fillEl = ring.querySelector('.fill');
-
-    const cls = targetValue >= 90 ? 'good' : targetValue >= 50 ? 'medium' : 'bad';
-    ring.classList.add(cls);
-
-    // SVG circumference for r=26: 2*pi*26 ≈ 163
-    const C = 163;
-    const offset = C - (targetValue / 100) * C;
-    fillEl.style.strokeDashoffset = offset;
-
-    // Count-up number
-    const duration = 1400;
-    const start = performance.now();
-    function step(now) {
-      const p = Math.min((now - start) / duration, 1);
-      const eased = easeOutCubic(p);
-      numEl.textContent = Math.round(eased * targetValue);
-      if (p < 1) requestAnimationFrame(step);
-    }
-    requestAnimationFrame(step);
-  }
-
-  /* =========================================================
-     SHOW RESULT — with preview + gate
-     ========================================================= */
-
-  function showLoading() {
-    document.getElementById('screen-questions').classList.remove('active');
-    document.getElementById('screen-loading').classList.add('active');
-    setTimeout(() => showResult(), 1800);
-  }
-
-  function showResult() {
-    const quizScore = answers.reduce((sum, a) => sum + a.score, 0);
-    let totalScore = quizScore;
-
-    if (simulatedMetrics) {
-      const psAvg = (simulatedMetrics.performance + simulatedMetrics.seo +
-                     simulatedMetrics.mobile + simulatedMetrics.accessibility) / 4;
-      totalScore = Math.round((quizScore + psAvg) / 2);
-    }
-    totalScoreCached = totalScore;
-
-    document.getElementById('screen-live-loading').classList.remove('active');
-    document.getElementById('screen-loading').classList.remove('active');
-    document.getElementById('screen-result').classList.add('active');
-
-    let verdict, verdictSub;
-    if (totalScore >= 80) {
-      verdict = 'Toppform';
-      verdictSub = 'Din hemsida presterar väldigt bra. Det finns dock alltid utrymme för optimering.';
-    } else if (totalScore >= 55) {
-      verdict = 'Bra grund — kan förbättras';
-      verdictSub = 'Din hemsida fungerar, men det finns flera områden där den kan göras betydligt mer säljande.';
-    } else if (totalScore >= 30) {
-      verdict = 'Behöver förbättras';
-      verdictSub = 'Din hemsida tappar gäster. De problem vi hittat påverkar direkt hur många bokningar du får.';
+  function visaGoogle(g) {
+    var el = $('#an-gkort-innehall');
+    if (g.status === 'ok') {
+      var p = g.profil;
+      satStatus('google', 'klar', p.namn);
+      satStatus('grannar', g.konkurrenter ? 'klar' : 'miss', g.konkurrenter ? g.konkurrenter.lista.length + ' i närheten' : 'Kunde inte hämtas');
+      el.innerHTML = '<p class="an-gkort__namn">' + esc(p.namn) + '</p>' + (p.betyg != null ? stjarnor(p.betyg, p.recensioner) : '<span class="an-stjarnor">Inga betyg än</span>') +
+        '<p class="an-gkort__adr">' + esc([p.typ, p.adress].filter(Boolean).join(' · ')) + '</p>';
     } else {
-      verdict = 'Kritiskt läge';
-      verdictSub = 'Du går miste om många potentiella gäster. En modern hemsida skulle göra enorm skillnad för din restaurang.';
+      satStatus('google', 'miss', g.status === 'ej_hittad' ? 'Ingen säker träff' : 'Kunde inte hämtas');
+      satStatus('grannar', 'miss', 'Hoppades över');
+      el.innerHTML = '<p class="an-snip__text">' + esc(g.orsak || 'Profilen kunde inte hämtas.') + '</p>';
     }
+  }
 
-    document.getElementById('verdict').textContent = verdict;
-    document.getElementById('verdict-sub').textContent = verdictSub;
-
-    // Issue summary pill
-    if (issueCountCached > 0 && totalScore < 80) {
-      const s = document.getElementById('issue-summary');
-      document.getElementById('issue-summary-text').textContent =
-        `${issueCountCached} områden med förbättringspotential`;
-      s.style.display = 'inline-flex';
+  function visaTelefon(d) {
+    var el = $('#an-telefon-skarm');
+    if (d.status === 'ok' && d.skarmdump) {
+      el.innerHTML = '<img alt="" src="' + d.skarmdump + '">';
+    } else {
+      el.innerHTML = '<div style="padding:24px;font-size:13px;color:#71717A">Ingen skärmbild från Google.</div>';
     }
-
-    // Animate score ring
-    animateNumber('score-num', 0, totalScore, 1500);
-    const circumference = 578;
-    const offset = circumference - (totalScore / 100) * circumference;
-    setTimeout(() => {
-      document.getElementById('score-fill').style.strokeDashoffset = offset;
-    }, 150);
-
-    // Render result gauges (mini)
-    renderResultGauges();
-
-    // Pre-render insights into the locked container (blurred until unlock)
-    renderInsights();
-
-    window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
-  function renderResultGauges() {
-    const grid = document.getElementById('result-gauges');
-    grid.innerHTML = '';
-    const metrics = simulatedMetrics || {
-      performance: quizToScore(0),
-      seo: quizToScore(2),
-      mobile: quizToScore(1),
-      accessibility: quizToScore(5)
-    };
-    const labels = {
-      performance: 'Hastighet',
-      seo: 'SEO',
-      mobile: 'Mobil',
-      accessibility: 'Tillgänglighet'
-    };
-    Object.entries(metrics).forEach(([k, v], i) => {
-      const cls = v >= 90 ? 'good' : v >= 50 ? 'medium' : 'bad';
-      const C = 163;
-      const offset = C - (v / 100) * C;
-      const card = document.createElement('div');
-      card.className = 'gauge';
-      card.innerHTML = `
-        <div class="gauge__ring ${cls}">
-          <svg viewBox="0 0 60 60"><circle class="track" cx="30" cy="30" r="26"/><circle class="fill" cx="30" cy="30" r="26" stroke-dasharray="${C}" stroke-dashoffset="${offset}"/></svg>
-          <div class="gauge__num">${v}</div>
-        </div>
-        <div class="gauge__label">${labels[k]}</div>
-      `;
-      grid.appendChild(card);
-    });
-  }
-
-  function quizToScore(qIdx) {
-    // Fallback for the "no website" path — simple mapping
-    const a = answers[qIdx];
-    if (!a) return 40;
-    const max = Math.max(...questions[qIdx].options.map(o => o.score));
-    return Math.round((a.score / max) * 85 + 15);
-  }
-
-  function animateNumber(elId, from, to, duration) {
-    const el = document.getElementById(elId);
-    const start = performance.now();
-    function update(now) {
-      const elapsed = now - start;
-      const progress = Math.min(elapsed / duration, 1);
-      const eased = easeOutCubic(progress);
-      el.textContent = Math.round(from + (to - from) * eased);
-      if (progress < 1) requestAnimationFrame(update);
+  function visaFraga() {
+    var box = $('#an-quiz');
+    if (S.namnLage) { box.style.display = 'none'; return; }
+    box.style.display = '';
+    if (S.fraga >= fragor.length) {
+      box.innerHTML = '<p class="an-quiz__klar">Tack för svaren. De visas separat i analysen under "Utifrån dina svar".</p>';
+      return;
     }
-    requestAnimationFrame(update);
-  }
-
-  function renderInsights() {
-    const insightsList = document.getElementById('insights-list');
-    insightsList.innerHTML = '';
-
-    const insightTexts = [
-      {
-        good: { title: 'Modern hemsida', text: 'Din nuvarande hemsida har en bra grund att stå på.' },
-        warning: { title: 'Hemsidan är gammal eller saknas', text: 'En föråldrad eller obefintlig hemsida signalerar omedelbart bristande professionalism till nya gäster.' }
-      },
-      {
-        good: { title: 'Mobilvänlig', text: 'Din hemsida fungerar bra på mobilen — viktigt eftersom 70% av besökarna kommer därifrån.' },
-        warning: { title: 'Mobilupplevelsen brister', text: 'När 70% av gästerna söker via mobil och din sida är svår att använda — då tappar du dem direkt.' }
-      },
-      {
-        good: { title: 'Bra Google-synlighet', text: 'Du syns när folk söker efter din typ av mat, vilket ger dig konstant flöde av nya gäster.' },
-        warning: { title: 'Du syns inte på Google', text: 'Varje dag söker människor efter restauranger som din. Utan SEO-optimering missar du dem helt.' }
-      },
-      {
-        good: { title: 'Tydlig information', text: 'Gäster hittar enkelt det de letar efter på din hemsida.' },
-        warning: { title: 'Gäster hittar inte info', text: 'Om meny, öppettider och bokning inte är tydligt — väljer gästen en konkurrent istället.' }
-      },
-      {
-        good: { title: 'Aktivt uppdaterad', text: 'Du håller din sida fräsch, vilket både gäster och Google uppskattar.' },
-        warning: { title: 'Inaktuell information', text: 'Gamla menyer och fel öppettider skapar dåliga upplevelser och negativa recensioner.' }
-      },
-      {
-        good: { title: 'Snabb support', text: 'Du får hjälpen du behöver när något ska ändras.' },
-        warning: { title: 'Långsam eller ingen support', text: 'Att inte få hjälp snabbt betyder förlorade intäkter och frustrerade gäster.' }
-      }
-    ];
-
-    answers.forEach((answer, i) => {
-      const max = Math.max(...questions[i].options.map(o => o.score));
-      const ratio = answer.score / max;
-      const isGood = ratio >= 0.7;
-
-      const data = isGood ? insightTexts[i].good : insightTexts[i].warning;
-      const div = document.createElement('div');
-      div.className = `insight ${isGood ? 'good' : 'warning'}`;
-      div.innerHTML = `
-        <div class="insight-icon">${isGood ? '✓' : '!'}</div>
-        <div class="insight-content">
-          <div class="insight-title">${data.title}</div>
-          <div class="insight-text">${data.text}</div>
-        </div>
-      `;
-      insightsList.appendChild(div);
-    });
-
-    // Add synthesized PageSpeed-style insights
-    if (simulatedMetrics) {
-      const extra = [];
-      if (simulatedMetrics.performance < 60) {
-        extra.push({ title: 'Sidan laddar för långsamt', text: `Din sida fick ${simulatedMetrics.performance}/100 i hastighet. Långsamma sidor förlorar över hälften av besökarna innan de ens ser menyn.` });
-      }
-      if (simulatedMetrics.seo < 80) {
-        extra.push({ title: 'SEO-brister hittade', text: `${simulatedMetrics.seo}/100 i SEO betyder att grundinställningar saknas — meta-taggar, structured data, lokala signaler.` });
-      }
-      if (simulatedMetrics.accessibility < 80) {
-        extra.push({ title: 'Tillgänglighetsproblem', text: `${simulatedMetrics.accessibility}/100 i tillgänglighet — vissa gäster har svårt att navigera, vilket dessutom slår mot SEO.` });
-      }
-      extra.forEach(ins => {
-        const div = document.createElement('div');
-        div.className = 'insight warning';
-        div.innerHTML = `
-          <div class="insight-icon">!</div>
-          <div class="insight-content">
-            <div class="insight-title">${ins.title}</div>
-            <div class="insight-text">${ins.text}</div>
-          </div>
-        `;
-        insightsList.appendChild(div);
+    var q = fragor[S.fraga];
+    box.innerHTML = '<div class="an-quiz__topp"><span>Medan vi mäter: ' + (S.fraga + 1) + ' av ' + fragor.length + ' (frivilligt)</span><button type="button" class="an-lank" id="an-hoppa" style="font-size:13px">Hoppa över</button></div>' +
+      '<h2>' + esc(q.title) + '</h2><div class="an-quiz__val">' + q.options.map(function (o, i) { return '<button type="button" data-i="' + i + '">' + esc(o.label) + '</button>'; }).join('') + '</div>';
+    box.querySelectorAll('.an-quiz__val button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        S.svar[S.fraga] = Number(b.dataset.i);
+        b.classList.add('vald');
+        setTimeout(function () { S.fraga++; visaFraga(); }, 260);
       });
-    }
+    });
+    $('#an-hoppa').addEventListener('click', function () { S.fraga = fragor.length; visaFraga(); });
   }
 
-  /* =========================================================
-     FORM SUBMIT — unlock gated content inline
-     ========================================================= */
-  function submitForm(e) {
-    e.preventDefault();
+  /* ---------- poängen: bara av det som mätts ---------- */
+  var VIKT = {
+    https: 2, titel: 2, 'titel-ort': 1, beskrivning: 2, h1: 1, schema: 2, og: 1, alt: 1, indexering: 3, sitemap: 1,
+    viewport: 2, meny: 2, 'meny-text': 2, handling: 2, oppettider: 2, telefon: 1, adress: 1, sociala: 1, favicon: 0.5, uppdaterad: 1, faq: 1,
+    'g-betyg': 3, 'g-recensioner': 2, 'g-oppettider': 2, 'g-foton': 1, 'g-hemsida': 2, 'g-telefon': 1, 'g-beskrivning': 1, 'g-status': 3
+  };
+  var SEO_ID = ['https', 'titel', 'titel-ort', 'beskrivning', 'h1', 'schema', 'og', 'alt', 'indexering', 'sitemap'];
 
-    const form = document.getElementById('lead-form');
-    const btn = form.querySelector('[type="submit"]');
+  function berakna() {
+    var sajtK = (S.sajt && S.sajt.status === 'ok') ? S.sajt.kontroller : [];
+    var gK = (S.google && S.google.status === 'ok') ? S.google.kontroller : [];
+    var m = S.psiM && S.psiM.status === 'ok' ? S.psiM : null;
+    var dd = S.psiD && S.psiD.status === 'ok' ? S.psiD : null;
+
+    function sektion(max, poster) {
+      var w = 0, s = 0;
+      poster.forEach(function (p) { if (p.f == null) return; w += p.w; s += p.w * p.f; });
+      return w ? { poang: Math.round(max * s / w), max: max, matt: true } : { poang: null, max: max, matt: false };
+    }
+    var post = function (k) { return { w: VIKT[k.id] || 1, f: k.ok === true ? 1 : k.ok === false ? 0 : null }; };
+
+    var a = sajtK.filter(function (k) { return SEO_ID.indexOf(k.id) !== -1; }).map(post);
+    if (m && m.poang.seo != null) a.push({ w: 3, f: m.poang.seo / 100 });
+    var b = sajtK.filter(function (k) { return SEO_ID.indexOf(k.id) === -1; }).map(post);
+    if (m && m.poang.performance != null) b.push({ w: 4, f: m.poang.performance / 100 });
+    if (dd && dd.poang.performance != null) b.push({ w: 1, f: dd.poang.performance / 100 });
+    if (m && m.poang.accessibility != null) b.push({ w: 2, f: m.poang.accessibility / 100 });
+    if (m && m.poang['best-practices'] != null) b.push({ w: 1, f: m.poang['best-practices'] / 100 });
+    var falt = m && (m.falt || m.faltDoman);
+    if (falt && falt.kategori) b.push({ w: 2, f: falt.kategori === 'FAST' ? 1 : falt.kategori === 'AVERAGE' ? 0.5 : 0 });
+    var c = gK.map(post);
+
+    var sek = [
+      { id: 'sek-google', nr: 1, namn: 'Synas på Google', rubrik: 'Bli hittad när någon söker', ...sektion(40, a) },
+      { id: 'sek-gast', nr: 2, namn: 'Gästens upplevelse', rubrik: 'Det gästen möter på sidan', ...sektion(40, b) },
+      { id: 'sek-profil', nr: 3, namn: 'Google-profilen', rubrik: 'Det som syns i Google Maps', ...sektion(20, c) }
+    ];
+    var mattaSajt = sek[0].matt || sek[1].matt;
+    var summa = 0, maxSumma = 0;
+    sek.forEach(function (x) { if (x.matt) { summa += x.poang; maxSumma += x.max; } });
+    var total = (mattaSajt && maxSumma) ? Math.round(100 * summa / maxSumma) : null;
+
+    // det viktigaste att åtgärda: underkända kontroller + långsam mobil
+    var brister = [];
+    if (m && m.poang.performance != null && m.poang.performance < 50) brister.push({ titel: 'Sidan är långsam i mobilen', detalj: 'Googles test gav ' + m.poang.performance + ' av 100.', vikt: 5, sek: 'Gästens upplevelse' });
+    else if (m && m.poang.performance != null && m.poang.performance < 75) brister.push({ titel: 'Sidan kan bli snabbare i mobilen', detalj: 'Googles test gav ' + m.poang.performance + ' av 100.', vikt: 2.5, sek: 'Gästens upplevelse' });
+    sajtK.concat(gK).forEach(function (k) {
+      if (k.ok !== false) return;
+      brister.push({ titel: k.titel, detalj: k.detalj, vikt: VIKT[k.id] || 1, sek: SEO_ID.indexOf(k.id) !== -1 ? 'Synas på Google' : /^g-/.test(k.id) ? 'Google-profilen' : 'Gästens upplevelse' });
+    });
+    brister.sort(function (x, y) { return y.vikt - x.vikt; });
+    var antalKontroller = sajtK.length + gK.length + (m ? 4 : 0) + (dd ? 1 : 0);
+    var antalOk = sajtK.concat(gK).filter(function (k) { return k.ok === true; }).length + (m ? ['performance', 'seo', 'accessibility', 'best-practices'].filter(function (c) { return m.poang[c] >= 90; }).length : 0) + (dd && dd.poang.performance >= 90 ? 1 : 0);
+    return { sek: sek, total: total, brister: brister, antalKontroller: antalKontroller, antalOk: antalOk };
+  }
+
+  function farg(f) { return f >= 0.9 ? 'var(--an-bra)' : f >= 0.5 ? 'var(--an-mellan)' : 'var(--an-dalig)'; }
+  function fargText(f) { return f >= 0.9 ? 'var(--an-bra-text)' : f >= 0.5 ? 'var(--an-mellan-text)' : 'var(--an-dalig-text)'; }
+  function ord(f) { return f >= 0.85 ? 'Stark' : f >= 0.7 ? 'Bra' : f >= 0.5 ? 'Medel' : 'Svag'; }
+
+  function ring(varde, max, klass, text, under) {
+    var r = 52, C = 2 * Math.PI * r;
+    var f = varde == null ? 0 : varde / max;
+    return '<div class="an-ring ' + (klass || '') + '" data-f="' + f + '"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="spar" cx="60" cy="60" r="' + r + '"/>' +
+      '<circle class="fyll" cx="60" cy="60" r="' + r + '" stroke="' + (varde == null ? 'var(--an-gra)' : farg(f)) + '" stroke-dasharray="' + C.toFixed(1) + '" stroke-dashoffset="' + C.toFixed(1) + '" data-mal="' + (C * (1 - f)).toFixed(1) + '"/></svg>' +
+      (text != null ? '<div class="an-ring__text"><strong data-tal="' + (varde == null ? '' : varde) + '">' + (varde == null ? '–' : (minskadRorelse ? varde : 0)) + '</strong>' + (under ? '<span>' + under + '</span>' : '') + '</div>' : '') + '</div>';
+  }
+
+  function animeraRingar(rot) {
+    rot.querySelectorAll('.an-ring .fyll').forEach(function (c) {
+      requestAnimationFrame(function () { requestAnimationFrame(function () { c.style.strokeDashoffset = c.dataset.mal; }); });
+    });
+    rot.querySelectorAll('[data-tal]').forEach(function (el) {
+      var mal = Number(el.dataset.tal);
+      if (el.dataset.tal === '' || minskadRorelse) { if (el.dataset.tal !== '') el.textContent = mal; return; }
+      var t0 = performance.now();
+      (function steg(nu) {
+        var p = Math.min((nu - t0) / 1400, 1);
+        el.textContent = Math.round(mal * (1 - Math.pow(1 - p, 3)));
+        if (p < 1) requestAnimationFrame(steg);
+      })(t0);
+    });
+  }
+
+  /* ---------- rapporten ---------- */
+  function visaRapport() {
+    var R = S.resultat;
+    var g = S.google && S.google.status === 'ok' ? S.google.profil : null;
+    var namn = (g && g.namn) || (S.sajt && S.sajt.fakta && S.sajt.fakta.namn) || S.namn || S.domän;
+
+    // vänsterpanelen
+    var b = '<div class="an-betyg__vem"><b aria-hidden="true">' + esc(String(namn).charAt(0).toUpperCase()) + '</b><div><h1>' + esc(namn) + '</h1><p>' + esc(S.domän || 'Ingen hemsida') + '</p></div></div>';
+    if (R.total != null) {
+      b += ring(R.total, 100, '', true, 'av 100') + '<p class="an-omdome">Samlat betyg<strong>' + ord(R.total / 100) + '</strong></p>';
+    } else {
+      b += '<p class="an-omdome" style="text-align:left">Inget samlat betyg<strong style="font-size:1.125rem">' + (S.namnLage ? 'Utan hemsida mäter vi bara Google-profilen' : 'Hemsidan kunde inte mätas') + '</strong></p>';
+    }
+    b += '<ul class="an-delar">' + R.sek.map(function (x) {
+      var f = x.matt ? x.poang / x.max : null;
+      return '<li><a href="#' + x.id + '">' + ring(x.poang, x.max, 'an-ring--liten', null) +
+        '<span class="n">' + esc(x.namn) + '<small style="color:' + (x.matt ? fargText(f) : 'var(--text-3)') + '">' + (x.matt ? ord(f) : S.namnLage && x.id !== 'sek-profil' ? 'Ingen hemsida' : 'Kunde inte mätas') + '</small></span>' +
+        '<span class="p">' + (x.matt ? x.poang + ' av ' + x.max : '–') + '</span></a></li>';
+    }).join('') + '</ul>';
+    var nar = new Date((S.psiM && S.psiM.matt) || (S.sajt && S.sajt.matt) || (S.google && S.google.matt) || Date.now());
+    b += '<p class="an-matdatum">Mätt ' + nar.toLocaleString('sv-SE', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }) + (S.namnLage ? ' med data från Google Maps.' : ' med Google PageSpeed Insights, Google Maps och en genomläsning av sidan.') +
+      (R.antalKontroller ? ' ' + R.antalKontroller + ' kontroller, ' + R.antalOk + ' godkända.' : '') + '</p>';
+    b += '<a class="an-knapp an-knapp--svart" href="#an-grind" id="an-betyg-cta">Lås upp hela analysen</a>';
+    $('#an-betyg').innerHTML = b;
+
+    // öppet: det viktigaste + Googles fyra mätare
+    var o = '';
+    var top = R.brister.slice(0, 5);
+    o += '<div class="an-ruta an-reveal"><h2>' + (top.length ? 'Det här kostar dig gäster' : 'Inga större brister') + '</h2>' +
+      '<p class="an-ruta__under">' + (R.brister.length === 1 ? 'En sak behöver åtgärdas.' : R.brister.length ? R.brister.length + ' saker behöver åtgärdas. Här är de viktigaste först.' : 'Allt vi kunde mäta ser bra ut. Hela listan finns längre ner.') + '</p>';
+    if (top.length) {
+      o += '<ol class="an-topplista">' + top.map(function (x) {
+        return '<li><span class="an-ikon an-ikon--nej" aria-hidden="true">' + IKON.nej + '</span><div class="t"><strong>' + esc(x.titel) + '</strong><span>' + esc(x.detalj) + '</span></div><span class="an-tagg">' + esc(x.sek) + '</span></li>';
+      }).join('') + '</ol>';
+    }
+    o += '</div>';
+    if (!S.namnLage) o += psiRuta(true);
+    $('#an-oppet').innerHTML = '<div style="display:grid;gap:24px">' + o + '</div>';
+
+    // låst: hela genomgången
+    var l = '';
+    R.sek.forEach(function (x) { l += sektionHtml(x); });
+    l += svarHtml();
+    l += '<div class="an-erbjud"><div><h2>En hemsida som tar hand om allt det här</h2><p>Vi bygger en hemsida åt din restaurang som löser det vi hittat, och du behöver aldrig pilla med den själv.</p>' +
+      '<ul><li>Snabb och byggd för mobilen</li><li>Gjord för att synas på Google</li><li>Obegränsade uppdateringar, vi fixar allt</li><li>Svensk support när du behöver hjälp</li></ul></div>' +
+      '<div><p class="an-pris">500 kr <small>/ månad</small></p><p style="margin:8px 0 0">Inga uppstartsavgifter.</p><a class="an-knapp" href="kontakt.html">Prata med oss <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div></div>';
+    $('#an-last-innehall').innerHTML = l;
+    $('#an-last').classList.toggle('oppen', !!S.unlocked);
+    $('#an-last-innehall').setAttribute('aria-hidden', S.unlocked ? 'false' : 'true');
+    if (!S.unlocked) $('#an-last-innehall').setAttribute('inert', ''); else $('#an-last-innehall').removeAttribute('inert');
+    var restaurangFalt = $('#restaurant');
+    if (restaurangFalt && !restaurangFalt.value && namn) restaurangFalt.value = namn;
+
+    visaSkarm('skarm-rapport');
+    kopplaRapport();
+    animeraRingar(document.getElementById('skarm-rapport'));
+    observeraReveal(document.getElementById('skarm-rapport'));
+  }
+
+  function matare(d, mobil) {
+    var p = d.poang;
+    var rad = [['performance', 'Hastighet'], ['seo', 'SEO'], ['accessibility', 'Tillgänglighet'], ['best-practices', 'Bästa praxis']];
+    return '<div class="an-matare">' + rad.map(function (r) {
+      return '<div>' + ring(p[r[0]], 100, '', true) + '<p>' + r[1] + '<small>' + (mobil ? 'mobil' : 'dator') + '</small></p></div>';
+    }).join('') + '</div>';
+  }
+
+  function cwvHtml(d) {
+    var falt = d.falt || d.faltDoman;
+    var sek = function (ms) { return ms >= 1000 ? tal(ms / 1000, 1) + ' s' : tal(ms) + ' ms'; };
+    var kat = function (k) { return k === 'FAST' ? 'var(--an-bra)' : k === 'AVERAGE' ? 'var(--an-mellan)' : 'var(--an-dalig)'; };
+    var celler;
+    if (falt && falt.lcp) {
+      celler = [
+        [falt.lcp && sek(falt.lcp.p75), falt.lcp && falt.lcp.kategori, 'Tid tills det viktigaste syns (LCP)'],
+        [falt.fcp && sek(falt.fcp.p75), falt.fcp && falt.fcp.kategori, 'Tid tills något syns (FCP)'],
+        [falt.inp && tal(falt.inp.p75) + ' ms', falt.inp && falt.inp.kategori, 'Svar när man trycker (INP)'],
+        [falt.ttfb && sek(falt.ttfb.p75), falt.ttfb && falt.ttfb.kategori, 'Serverns första svar (TTFB)'],
+        [falt.cls && tal(falt.cls.p75, 2), falt.cls && falt.cls.kategori, 'Sidan hoppar inte (CLS)']
+      ];
+      return '<div class="an-cwv">' + celler.map(function (c) { return '<div><strong style="--c:' + (c[0] ? kat(c[1]) : 'var(--an-gra)') + '">' + (c[0] || '–') + '</strong><span>' + c[2] + '</span></div>'; }).join('') + '</div>' +
+        '<p class="an-cwv__not">Riktiga besökare i Chrome de senaste 28 dagarna (' + (falt.kalla === 'hela domänen' ? 'hela domänen' : 'den här sidan') + '), enligt Google.</p>';
+    }
+    var L = d.lab;
+    var lk = function (v, bra, ok) { return v == null ? 'var(--an-gra)' : v <= bra ? 'var(--an-bra)' : v <= ok ? 'var(--an-mellan)' : 'var(--an-dalig)'; };
+    celler = [
+      [L.lcp != null ? sek(L.lcp) : null, lk(L.lcp, 2500, 4000), 'Tid tills det viktigaste syns (LCP)'],
+      [L.fcp != null ? sek(L.fcp) : null, lk(L.fcp, 1800, 3000), 'Tid tills något syns (FCP)'],
+      [L.tbt != null ? tal(L.tbt) + ' ms' : null, lk(L.tbt, 200, 600), 'Tid sidan är låst (TBT)'],
+      [L.si != null ? sek(L.si) : null, lk(L.si, 3400, 5800), 'Hur snabbt sidan fylls (Speed Index)'],
+      [L.cls != null ? tal(L.cls, 2) : null, lk(L.cls, 0.1, 0.25), 'Sidan hoppar inte (CLS)']
+    ];
+    return '<div class="an-cwv">' + celler.map(function (c) { return '<div><strong style="--c:' + c[1] + '">' + (c[0] || '–') + '</strong><span>' + c[2] + '</span></div>'; }).join('') + '</div>' +
+      '<p class="an-cwv__not">Sidan har för få besökare för Googles mätning av riktiga användare, så siffrorna kommer från Googles testkörning.</p>';
+  }
+
+  function psiRuta(oppen) {
+    var m = S.psiM && S.psiM.status === 'ok' ? S.psiM : null;
+    var d = S.psiD && S.psiD.status === 'ok' ? S.psiD : null;
+    if (!m && !d) {
+      return '<div class="an-ruta an-reveal"><h2>Googles hastighetstest</h2><div class="an-saknas"><strong>Kunde inte hämtas.</strong> ' + esc((S.psiM && S.psiM.orsak) || 'Google kunde inte mäta sidan.') + '</div></div>';
+    }
+    var visa = S.vy === 'dator' ? (d || m) : (m || d);
+    var mobil = visa === m;
+    var h = '<div class="an-ruta an-reveal" id="an-psi"><div class="an-psi-topp"><div><h2 style="margin:0">Googles hastighetstest</h2></div>';
+    if (m && d) h += '<div class="an-vaxla" role="group" aria-label="Välj enhet"><button type="button" data-vy="mobil" aria-pressed="' + mobil + '">Mobil</button><button type="button" data-vy="dator" aria-pressed="' + !mobil + '">Dator</button></div>';
+    h += '</div><p class="an-ruta__under">Mätt med Google PageSpeed Insights, samma verktyg som Google själv använder. 90 eller mer är bra.</p>' + matare(visa, mobil);
+    if (oppen) {
+      h += cwvHtml(visa);
+      h += '<p style="margin:16px 0 0"><a class="an-lank" href="' + esc(visa.rapport) + '" target="_blank" rel="noopener">Se hela rapporten hos Google</a></p>';
+    }
+    return h + '</div>';
+  }
+
+  function rad(k) {
+    var typ = k.ok === true ? 'ja' : k.ok === false ? 'nej' : 'okant';
+    var id = 'v-' + k.id;
+    var lasbar = k.ok === true ? 'Godkänt' : k.ok === false ? 'Behöver åtgärdas' : 'Kunde inte avgöras';
+    return '<li><button type="button" class="an-rad" aria-expanded="false" aria-controls="' + id + '"><span class="an-ikon an-ikon--' + typ + '" aria-hidden="true">' + IKON[typ] + '</span>' +
+      '<span class="t"><strong>' + esc(k.titel) + '<span class="an-dolj">: ' + lasbar + '</span></strong><span>' + esc(k.detalj) + '</span></span>' + IKON.pil + '</button>' +
+      '<p class="an-varfor" id="' + id + '" hidden>' + esc(k.varfor) + '</p></li>';
+  }
+
+  function sektionHtml(x) {
+    var f = x.matt ? x.poang / x.max : null;
+    var h = '<section class="an-sektion" id="' + x.id + '" aria-labelledby="' + x.id + '-r"><div class="an-sektion__topp"><div><p class="nr">' + x.nr + '. ' + esc(x.namn) + '</p><h2 id="' + x.id + '-r">' + esc(x.rubrik) + '</h2></div>' +
+      '<div class="an-sektion__poang" style="color:' + (x.matt ? fargText(f) : 'var(--text-3)') + '">' + (x.matt ? x.poang + '/' + x.max : 'Ej mätt') + ring(x.poang, x.max, 'an-ring--liten', null) + '</div></div><div class="an-ruta">';
+    var sajtK = (S.sajt && S.sajt.status === 'ok') ? S.sajt.kontroller : [];
+    if (x.id === 'sek-google') {
+      if (S.namnLage) h += '<div class="an-saknas"><strong>Ingen hemsida att mäta.</strong> Utan egen hemsida finns inget som Google kan visa när någon söker på din typ av mat. Profilen i Google Maps blir det enda som syns.</div>';
+      else if (!sajtK.length) h += '<div class="an-saknas"><strong>Sidan kunde inte läsas.</strong> ' + esc((S.sajt && S.sajt.orsak) || '') + '</div>';
+      else {
+        var m = S.psiM && S.psiM.status === 'ok' ? S.psiM : null;
+        if (m) h += '<p class="an-grupp">Googles SEO-test</p><ul class="an-lista">' + rad({ id: 'psi-seo', ok: m.poang.seo >= 90, titel: 'SEO-poäng enligt Google: ' + m.poang.seo + ' av 100', detalj: m.poang.seo >= 90 ? 'Grunderna är på plats.' : 'Google hittade saker som gör sidan svårare att visa i sökresultaten.', varfor: 'Googles eget test av det tekniska som påverkar hur sidan visas i sökresultaten.' }) + '</ul>';
+        h += '<p class="an-grupp">Sökresultatet</p><ul class="an-lista">' + sajtK.filter(function (k) { return ['titel', 'titel-ort', 'beskrivning', 'h1'].indexOf(k.id) !== -1; }).map(rad).join('') + '</ul>';
+        h += '<p class="an-grupp">Teknik och data</p><ul class="an-lista">' + sajtK.filter(function (k) { return ['https', 'schema', 'og', 'alt', 'indexering', 'sitemap'].indexOf(k.id) !== -1; }).map(rad).join('') + '</ul>';
+        var seoFel = m ? m.fel.filter(function (f) { return f.kategori === 'seo'; }) : [];
+        if (seoFel.length) h += '<p class="an-grupp">Google anmärker på</p><ul class="an-lista">' + seoFel.map(psiFelRad).join('') + '</ul>';
+      }
+    } else if (x.id === 'sek-gast') {
+      if (S.namnLage) h += '<div class="an-saknas"><strong>Ingen hemsida att mäta.</strong> Gäster som vill se menyn, öppettiderna eller boka bord hamnar hos någon annan, eller på en beställningsapp som tar provision.</div>';
+      else {
+        if (S.psiM || S.psiD) h += psiDetalj();
+        if (sajtK.length) {
+          h += '<p class="an-grupp">Innehåll</p><ul class="an-lista">' + sajtK.filter(function (k) { return ['meny', 'meny-text', 'handling', 'oppettider', 'telefon', 'adress'].indexOf(k.id) !== -1; }).map(rad).join('') + '</ul>';
+          h += '<p class="an-grupp">Intryck</p><ul class="an-lista">' + sajtK.filter(function (k) { return ['viewport', 'uppdaterad', 'sociala', 'faq', 'favicon'].indexOf(k.id) !== -1; }).map(rad).join('') + '</ul>';
+          if (S.sajt.plattform) h += '<p class="an-cwv__not" style="margin-top:16px">Byggd med: ' + esc(S.sajt.plattform) + '.</p>';
+          if (S.sajt.jsRenderad) h += '<p class="an-cwv__not">Sidan byggs upp med JavaScript i webbläsaren, så en del innehåll gick inte att läsa. De punkterna står som "kunde inte avgöras".</p>';
+        } else h += '<div class="an-saknas" style="margin-top:16px"><strong>Sidans innehåll kunde inte läsas.</strong> ' + esc((S.sajt && S.sajt.orsak) || '') + '</div>';
+      }
+    } else {
+      h += profilHtml();
+    }
+    return h + '</div></section>';
+  }
+
+  function psiFelRad(f) {
+    var detalj = f.visning || (f.antal === 1 ? 'Ett ställe på sidan.' : f.antal ? f.antal + ' ställen på sidan.' : '');
+    return rad({ id: 'psi-' + f.id + '-' + f.kategori, ok: false, titel: f.titel, detalj: detalj, varfor: 'Googles beskrivning: ' + f.google });
+  }
+
+  function psiDetalj() {
+    var m = S.psiM && S.psiM.status === 'ok' ? S.psiM : null;
+    var h = '';
+    if (m) {
+      var perfFel = m.fel.filter(function (f) { return f.kategori === 'performance'; });
+      var ovr = m.fel.filter(function (f) { return f.kategori === 'accessibility' || f.kategori === 'best-practices'; });
+      h += '<p class="an-grupp">Hastighet i mobilen</p><ul class="an-lista">' +
+        rad({ id: 'psi-perf', ok: m.poang.performance >= 90, titel: 'Hastighet enligt Google: ' + m.poang.performance + ' av 100', detalj: m.viktKb != null ? 'Sidan väger ' + (m.viktKb >= 1024 ? tal(m.viktKb / 1024, 1) + ' MB' : m.viktKb + ' KB') + (m.bildKb != null ? ', varav bilder ' + (m.bildKb >= 1024 ? tal(m.bildKb / 1024, 1) + ' MB' : m.bildKb + ' KB') : '') + '.' : '', varfor: 'Hälften av besökarna i mobilen lämnar en sida som tar mer än tre sekunder att ladda.' });
+      if (m.tyngstaBilder && m.tyngstaBilder.length) {
+        h += rad({ id: 'psi-bilder', ok: false, titel: 'Tyngsta bilderna', detalj: m.tyngstaBilder.map(function (x) { return x.namn + ' (' + x.kb + ' KB)'; }).join(', '), varfor: 'En bild på en hemsida behöver sällan väga mer än 200 KB. Tunga bilder är den vanligaste orsaken till långsamma restaurangsidor.' });
+      }
+      h += perfFel.map(psiFelRad).join('') + '</ul>';
+      if (ovr.length) h += '<p class="an-grupp">Läsbarhet och kvalitet</p><ul class="an-lista">' + ovr.map(psiFelRad).join('') + '</ul>';
+    } else if (S.psiM) {
+      h += '<div class="an-saknas"><strong>Hastigheten i mobilen kunde inte mätas.</strong> ' + esc(S.psiM.orsak || '') + '</div>';
+    }
+    return h;
+  }
+
+  function profilHtml() {
+    var G = S.google;
+    if (!G || G.status !== 'ok') {
+      return '<div class="an-saknas"><strong>' + (G && G.status === 'ej_hittad' ? 'Ingen profil hittades.' : 'Kunde inte hämtas.') + '</strong> ' + esc((G && G.orsak) || '') +
+        (G && G.status === 'ej_hittad' ? ' Har du en profil kan den sakna länk till hemsidan eller ha ett annat namn. Den här delen räknas inte in i betyget.' : ' Den här delen räknas inte in i betyget.') + '</div>';
+    }
+    var p = G.profil;
+    var h = '<div class="an-gprofil"><div class="an-gprofil__betyg">' + (p.betyg != null ? tal(p.betyg, 1) : '–') + '</div><div class="an-gprofil__info"><strong>' + esc(p.namn) + '</strong><p>' +
+      (p.betyg != null ? tal(p.recensioner) + ' recensioner på Google' : 'Inga recensioner än') + (p.adress ? ' · ' + esc(p.adress) : '') + '</p>' +
+      (p.karta ? '<p style="margin-top:6px"><a class="an-lank" href="' + esc(p.karta) + '" target="_blank" rel="noopener">Öppna i Google Maps</a></p>' : '') + '</div></div>';
+    if (G.match === 'namn') h += '<p class="an-cwv__not" style="margin:-8px 0 16px">Profilen hittades på namn och ort. Länkar den inte till din hemsida kan det vara en annan restaurang med samma namn.</p>';
+    h += '<p class="an-grupp">Profilens innehåll</p><ul class="an-lista">' + G.kontroller.map(rad).join('') + '</ul>';
+    var K = G.konkurrenter;
+    if (K && K.lista && K.lista.length > 1) {
+      var lista = K.lista.slice().sort(function (a, b) { return (b.recensioner || 0) - (a.recensioner || 0); });
+      var plats = lista.findIndex(function (x) { return x.du; }) + 1;
+      h += '<p class="an-grupp" style="margin-top:28px">Restauranger i närheten</p><p class="an-cwv__not" style="margin:0 0 12px">De ' + lista.length + ' populäraste enligt Google inom ' + tal(K.radieM / 1000, 1) + ' km, sorterade på antal recensioner.' + (plats ? ' Du ligger på plats ' + plats + '.' : ' Du finns inte bland dem.') + '</p>';
+      h += '<table class="an-tabell"><thead><tr><th scope="col">#</th><th scope="col">Restaurang</th><th scope="col" class="hoger">Betyg</th><th scope="col" class="hoger">Recensioner</th></tr></thead><tbody>' +
+        lista.map(function (x, i) { return '<tr' + (x.du ? ' class="du"' : '') + '><td>' + (i + 1) + '</td><td class="namn">' + esc(x.namn) + (x.du ? ' (du)' : '') + '</td><td class="hoger">' + (x.betyg != null ? tal(x.betyg, 1) : '–') + '</td><td class="hoger">' + tal(x.recensioner || 0) + '</td></tr>'; }).join('') + '</tbody></table>';
+    }
+    return h;
+  }
+
+  function svarHtml() {
+    var besvarade = S.svar.map(function (v, i) { return v == null ? null : { q: fragor[i], o: fragor[i].options[v] }; }).filter(Boolean);
+    if (!besvarade.length) return '';
+    return '<div class="an-ruta an-svar"><h2>Utifrån dina svar</h2><p class="an-ruta__under">Inte mätt. Det här bygger bara på det du svarade under mätningen och räknas inte in i betyget.</p><ul class="an-lista">' +
+      besvarade.map(function (x) {
+        var bra = x.o.score != null && x.o.score >= 0.7;
+        var t = x.o.score == null ? [x.q.title, 'Du svarade: ' + x.o.label] : bra ? x.q.bra : x.q.daligt;
+        return '<li><div class="an-rad"><span class="an-ikon an-ikon--' + (x.o.score == null ? 'okant' : bra ? 'ja' : 'nej') + '" aria-hidden="true">' + IKON[x.o.score == null ? 'okant' : bra ? 'ja' : 'nej'] + '</span><span class="t"><strong>' + esc(t[0]) + '</strong><span>' + esc(t[1]) + ' (Du svarade: ' + esc(x.o.label.toLowerCase()) + '.)</span></span></div></li>';
+      }).join('') + '</ul></div>';
+  }
+
+  function kopplaRapport() {
+    var rot = document.getElementById('skarm-rapport');
+    rot.querySelectorAll('.an-rad[aria-controls]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var p = document.getElementById(b.getAttribute('aria-controls'));
+        var oppen = b.getAttribute('aria-expanded') === 'true';
+        b.setAttribute('aria-expanded', String(!oppen));
+        p.hidden = oppen;
+      });
+    });
+    rot.querySelectorAll('.an-vaxla button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        S.vy = b.dataset.vy;
+        var gammal = document.getElementById('an-psi');
+        var tmp = document.createElement('div');
+        tmp.innerHTML = psiRuta(true);
+        var ny = tmp.firstChild;
+        ny.classList.add('syns');
+        gammal.replaceWith(ny);
+        kopplaRapport();
+        animeraRingar(ny);
+        ny.querySelector('.an-vaxla button[data-vy="' + S.vy + '"]').focus();
+      }, { once: true });
+    });
+    rot.querySelectorAll('a[href="#an-grind"], .an-delar a').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        var mal = document.querySelector(a.getAttribute('href'));
+        if (!mal) return;
+        e.preventDefault();
+        mal.scrollIntoView({ behavior: minskadRorelse ? 'auto' : 'smooth', block: 'start' });
+        if (a.getAttribute('href') === '#an-grind') setTimeout(function () { var n = document.getElementById('name'); if (n) n.focus({ preventScroll: true }); }, 500);
+      });
+    });
+  }
+
+  /* ---------- reveal vid scroll ---------- */
+  var revObs = ('IntersectionObserver' in window) ? new IntersectionObserver(function (poster) {
+    poster.forEach(function (p) { if (p.isIntersecting) { p.target.classList.add('syns'); revObs.unobserve(p.target); } });
+  }, { rootMargin: '0px 0px -8% 0px' }) : null;
+  function observeraReveal(rot) {
+    rot.querySelectorAll('.an-reveal:not(.syns)').forEach(function (el, i) {
+      if (!revObs || minskadRorelse) { el.classList.add('syns'); return; }
+      el.style.transitionDelay = Math.min(i, 4) * 60 + 'ms';
+      revObs.observe(el);
+    });
+  }
+
+  // rubriken kommer in ord för ord
+  var h1 = document.querySelector('[data-ord]');
+  if (h1 && !minskadRorelse) {
+    var ordLista = h1.textContent.trim().split(/\s+/);
+    h1.setAttribute('aria-label', h1.textContent.trim());
+    h1.innerHTML = ordLista.map(function (w, i) { return '<span class="ord" aria-hidden="true" style="--i:' + i + '">' + esc(w) + '</span>'; }).join(' ');
+  }
+  observeraReveal(document.getElementById('skarm-start'));
+
+  $('#an-igen').addEventListener('click', function () {
+    visaSkarm('skarm-start');
+    setTimeout(function () { falt1.focus(); falt1.select(); }, 300);
+  });
+
+  /* ============================================================
+     FORMULÄRET: samma lead-webhook och samma fält som tidigare,
+     men nu med de uppmätta värdena.
+     ============================================================ */
+  window.submitForm = function (e) {
+    e.preventDefault();
+    var form = document.getElementById('lead-form');
+    var btn = form.querySelector('[type="submit"]');
     if (btn.disabled) return;
 
     // Fälten till KK:s lead-webhook. Hemsidans adress skickas som "hemsida",
     // aldrig "website": webhooken läser "website" som honungsfälla och kastar leaden.
-    const falt = window.synsnuLead ? window.synsnuLead.franForm(form) : {};
-    falt.hemsida = websiteUrl || 'Ingen hemsida';
-    falt.poang = String(totalScoreCached);
-    if (simulatedMetrics) {
-      falt.prestanda = String(simulatedMetrics.performance);
-      falt.seo = String(simulatedMetrics.seo);
-      falt.mobil = String(simulatedMetrics.mobile);
-      falt.tillganglighet = String(simulatedMetrics.accessibility);
+    var falt = window.synsnuLead ? window.synsnuLead.franForm(form) : {};
+    falt.hemsida = (S && S.url) || 'Ingen hemsida';
+    var R = S && S.resultat;
+    if (R && R.total != null) falt.poang = String(R.total);
+    var m = S && S.psiM && S.psiM.status === 'ok' ? S.psiM : null;
+    var d = S && S.psiD && S.psiD.status === 'ok' ? S.psiD : null;
+    if (d) falt.prestanda = String(d.poang.performance) + ' (dator, Google PageSpeed)';
+    if (m) {
+      falt.mobil = String(m.poang.performance) + ' (mobil, Google PageSpeed)';
+      falt.seo = String(m.poang.seo);
+      falt.tillganglighet = String(m.poang.accessibility);
     }
-    answers.forEach((a, i) => {
-      falt['fraga_' + (i + 1)] = questions[i].title + ': ' + a.label;
-    });
+    var G = S && S.google && S.google.status === 'ok' ? S.google.profil : null;
+    if (G) falt.google = G.namn + ': ' + (G.betyg != null ? tal(G.betyg, 1) : 'inget betyg') + ', ' + G.recensioner + ' recensioner';
+    if (R && R.brister.length) falt.brister = R.brister.slice(0, 6).map(function (x) { return x.titel; }).join('; ');
+    if (S) S.svar.forEach(function (v, i) { if (v != null) falt['fraga_' + (i + 1)] = fragor[i].title + ': ' + fragor[i].options[v].label; });
 
-    const origHTML = btn.innerHTML;
+    var origHTML = btn.innerHTML;
     btn.disabled = true;
-    const skickat = window.synsnuLead ? window.synsnuLead.skicka(falt) : Promise.reject(new Error('lead.js saknas'));
+    var skickat = window.synsnuLead ? window.synsnuLead.skicka(falt) : Promise.reject(new Error('lead.js saknas'));
     skickat.then(function () { lasUpp(); }).catch(function () {
-      btn.textContent = 'Fel — försök igen';
+      btn.textContent = 'Fel, försök igen';
       setTimeout(function () { btn.innerHTML = origHTML; btn.disabled = false; }, 4000);
     });
-  }
+  };
 
   function lasUpp() {
-    const firstName = document.getElementById('name').value.split(' ')[0];
-
-    // Hide the gate form, show inline thanks
-    const gate = document.getElementById('gate-form-card');
-    gate.style.transition = 'opacity 400ms ease, transform 400ms ease, max-height 500ms ease';
-    gate.style.opacity = '0';
-    gate.style.transform = 'translateY(-10px)';
-    setTimeout(() => { gate.style.display = 'none'; }, 400);
-
-    const thanks = document.getElementById('thanks-inline');
-    document.getElementById('thanks-name').textContent = firstName;
-    thanks.classList.add('active');
-
-    // Unlock gated sections
-    document.getElementById('locked-insights').classList.add('unlocked');
-    document.getElementById('locked-offer').classList.add('unlocked');
-
-    // Scroll to insights after a tick so user sees the reveal
-    setTimeout(() => {
-      document.getElementById('locked-insights').scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }, 600);
+    var forNamn = document.getElementById('name').value.trim().split(' ')[0];
+    if (S) S.unlocked = true;
+    var grind = document.getElementById('an-grind');
+    grind.style.transition = 'opacity 400ms ease, transform 400ms ease';
+    grind.style.opacity = '0';
+    grind.style.transform = 'translateY(-8px)';
+    setTimeout(function () { grind.style.display = 'none'; }, 400);
+    document.getElementById('thanks-name').textContent = forNamn;
+    document.getElementById('an-tack').classList.add('aktiv');
+    var last = document.getElementById('an-last');
+    last.classList.add('oppen');
+    var inne = document.getElementById('an-last-innehall');
+    inne.removeAttribute('inert');
+    inne.setAttribute('aria-hidden', 'false');
+    var cta = document.getElementById('an-betyg-cta');
+    if (cta) cta.style.display = 'none';
+    setTimeout(function () { last.scrollIntoView({ behavior: minskadRorelse ? 'auto' : 'smooth', block: 'start' }); }, 600);
   }
-
-  /* =========================================================
-     Keyboard helper
-     ========================================================= */
-  document.addEventListener('DOMContentLoaded', () => {
-    const urlInput = document.getElementById('website-url');
-    if (urlInput) {
-      urlInput.addEventListener('keypress', (e) => {
-        if (e.key === 'Enter') { e.preventDefault(); analyzeWebsite(); }
-      });
-    }
-  });
+})();
 </script>
 
+<script>
+(function(){
+  var MAP={hero:["#hero","header",".hero"],om:["#om","#about",".about"],
+    meny:["#meny","#menu",".menu"],bilder:["#bilder","#galleri","#gallery",".gallery"],
+    kontakt:["#kontakt","#contact","footer"],stil:["body"],ovrigt:["body"]};
+  window.addEventListener("message",function(e){
+    var d=e.data||{}; if(d.type!=="granska-scroll") return;
+    var sels=MAP[d.section]||[]; for(var i=0;i<sels.length;i++){
+      var el=document.querySelector(sels[i]);
+      if(el){el.scrollIntoView({behavior:"smooth",block:"start"}); break;}
+    }
+  },false);
+})();
+</script>
 </body>
 </html>
