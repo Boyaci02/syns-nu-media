@@ -89,5 +89,13 @@
     });
   }
 
-  window.synsnuLead = { skicka: skicka, franForm: franForm, bygg: bygg, ansok: ansok };
+  // Efter att webhooken svarat OK: lägg en engångsbiljett i sessionStorage och gå till tacksidan.
+  // js/tack.js förbrukar biljetten och skickar Lead till Meta en gång per inskick (Jakob 16/12 2026).
+  function tillTack(url) {
+    var biljett = Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+    try { sessionStorage.setItem('syns-lead', biljett); } catch (e) {}
+    location.href = url || '/tack';
+  }
+
+  window.synsnuLead = { skicka: skicka, franForm: franForm, bygg: bygg, ansok: ansok, tillTack: tillTack };
 })();

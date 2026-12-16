@@ -20,6 +20,7 @@
   <link rel="stylesheet" href="css/global.css">
   <link rel="stylesheet" href="css/pages.css">
   <link rel="stylesheet" href="css/v3.css">
+  <link rel="stylesheet" href="css/offert.css">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -1161,7 +1162,7 @@
         <div class="case-quote__name">Pong × Syns Nu Media</div>
         <div class="case-quote__role">Pong-gruppen</div>
       </div>
-      <a href="kontakt.html" class="case-quote__cta">
+      <a href="#offert" class="case-quote__cta">
         Liknande resultat? Boka möte
         <span class="case-quote__cta-arrow">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
@@ -1181,6 +1182,53 @@
 
 
 
+
+<!-- OFFERTFORMULÄR (Jakob 16/12 2026), byggt av verktyg/offert_formular.py -->
+<section class="offert" id="offert" aria-labelledby="offert-rubrik">
+  <div class="offert__wrap">
+    <div class="offert__intro">
+      <h2 class="offert__rubrik" id="offert-rubrik">Få ett förslag för din <span class="accent">restaurang</span></h2>
+      <p class="offert__text">Fyll i så hör vi av oss inom ett dygn. Första mötet är gratis och du binder dig inte till något.</p>
+      <ul class="offert__direkt">
+        <li>Hellre ringa? <a href="tel:+46708425833">070-842 58 33</a></li>
+        <li>Eller mejla <a href="mailto:info@synsnumedia.se">info@synsnumedia.se</a></li>
+      </ul>
+    </div>
+    <form class="offert__form lead-form" method="POST">
+      <input type="hidden" name="_subject" value="Ny förfrågan från offertformuläret">
+      <div class="offert__falla" aria-hidden="true"><label for="of-falla">Lämna tomt</label><input type="text" id="of-falla" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+      <div class="offert__rad">
+        <div class="offert__falt">
+          <label for="of-namn">Namn</label>
+          <input type="text" id="of-namn" name="namn" class="offert__input" placeholder="För- och efternamn" autocomplete="name" required>
+        </div>
+        <div class="offert__falt">
+          <label for="of-restaurang">Restaurang eller företag</label>
+          <input type="text" id="of-restaurang" name="restaurang" class="offert__input" placeholder="Restaurangens namn" autocomplete="organization" required>
+        </div>
+      </div>
+      <div class="offert__rad">
+        <div class="offert__falt">
+          <label for="of-telefon">Telefon</label>
+          <input type="tel" id="of-telefon" name="telefon" class="offert__input" placeholder="070 000 00 00" autocomplete="tel" inputmode="tel" required>
+        </div>
+        <div class="offert__falt">
+          <label for="of-email">E-post</label>
+          <input type="email" id="of-email" name="email" class="offert__input" placeholder="namn@restaurang.se" autocomplete="email" required>
+        </div>
+      </div>
+      <div class="offert__falt">
+        <label for="of-meddelande">Meddelande <small>(valfritt)</small></label>
+        <textarea id="of-meddelande" name="meddelande" class="offert__input" rows="4" placeholder="Vilken stad, vad ni vill ha hjälp med, sånt vi bör veta"></textarea>
+      </div>
+      <p class="offert__status" data-lead-status role="alert"></p>
+      <div class="offert__fot">
+        <button type="submit" class="offert__skicka">Skicka förfrågan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+        <p class="offert__samtycke">Vi sparar uppgifterna för att kunna kontakta dig. Läs mer i vår <a href="integritetspolicy.html">integritetspolicy</a>.</p>
+      </div>
+    </form>
+  </div>
+</section>
 
 <!-- KONTAKTBAND ovanför sidfoten (Emanuel 29/11 2026), byggt av verktyg/fot_kontakt.py -->
 <section class="fot-kontakt" aria-label="Kontakta oss">

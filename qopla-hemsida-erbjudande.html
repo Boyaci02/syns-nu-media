@@ -261,7 +261,7 @@ a{color:inherit;text-decoration:none}
     var btn=form.querySelector('[type="submit"]'); if(btn.disabled) return;
     var orig=btn.innerHTML; btn.disabled=true;
     var p=window.synsnuLead?window.synsnuLead.skicka(window.synsnuLead.franForm(form)):Promise.reject(new Error('lead.js saknas'));
-    p.then(function(){ window.location.href='/qopla-hemsida-tack'; }).catch(function(){
+    p.then(function(){ window.synsnuLead.tillTack('/qopla-hemsida-tack'); }).catch(function(){
       btn.textContent='Fel — försök igen';
       setTimeout(function(){ btn.innerHTML=orig; btn.disabled=false; },4000);
     });

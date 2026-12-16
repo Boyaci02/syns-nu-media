@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="css/global.css">
   <link rel="stylesheet" href="css/pages.css">
   <link rel="stylesheet" href="css/v3.css">
+  <link rel="stylesheet" href="css/offert.css">
   <link rel="stylesheet" href="css/sidor.css">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -163,7 +164,7 @@
     <p>Matbilder, videor, annonser och en plan för hur allt hänger ihop. Vi hjälper er restaurang att nå rätt gäster vid rätt tid.</p>
     <p>Vi hjälper restauranger att växa med strategisk marknadsföring, från matfotografering till annonser, i de kanaler där era gäster redan finns.</p>
     <div class="sid-tj-handling">
-      <a class="sid-om-lank" href="kontakt.html">Kontakta oss <span aria-hidden="true">&rarr;</span></a>
+      <a class="sid-om-lank" href="#offert">Kontakta oss <span aria-hidden="true">&rarr;</span></a>
       <a class="sid-om-lank" href="#priser">Se priser <span aria-hidden="true">&rarr;</span></a>
     </div>
     <p class="sid-tj-fakta">Från 7 500 kr/mån <span aria-hidden="true">·</span> 3 månaders bindningstid</p>
@@ -201,7 +202,7 @@
           <li>6 bilder/mån</li>
           <li>Sociala Media Hantering</li>
         </ul>
-        <a class="sid-om-lank" href="kontakt.html">Kom igång <span aria-hidden="true">&rarr;</span></a>
+        <a class="sid-om-lank" href="#offert">Kom igång <span aria-hidden="true">&rarr;</span></a>
       </article>
       <article class="sid-tj-pris">
        <div>
@@ -220,7 +221,7 @@
           <li>Marknadsföring</li>
           <li>Advanced targeting AI</li>
         </ul>
-        <a class="sid-om-lank" href="kontakt.html">Boka nu <span aria-hidden="true">&rarr;</span></a>
+        <a class="sid-om-lank" href="#offert">Boka nu <span aria-hidden="true">&rarr;</span></a>
       </article>
       <article class="sid-tj-pris">
        <div>
@@ -238,7 +239,7 @@
           <li>Marknadsföring</li>
           <li>Advanced targeting AI</li>
         </ul>
-        <a class="sid-om-lank" href="kontakt.html">Kontakta oss <span aria-hidden="true">&rarr;</span></a>
+        <a class="sid-om-lank" href="#offert">Kontakta oss <span aria-hidden="true">&rarr;</span></a>
       </article>
   </div>
 </section>
@@ -343,6 +344,53 @@
       <img class="sid-om-kollage__ruta" src="/assets/media/69ee594e9fe87a999429f105.webp" alt="Bord fullt med rätter och gäster som delar maten" width="1200" height="1500" loading="lazy" decoding="async">
       <img class="sid-om-kollage__cirkel" src="/assets/media/case-drippn-2.webp" alt="Smashburgare med smält ost hos Dripp'n Burgers" width="1200" height="1500" loading="lazy" decoding="async">
     </div>
+  </div>
+</section>
+
+<!-- OFFERTFORMULÄR (Jakob 16/12 2026), byggt av verktyg/offert_formular.py -->
+<section class="offert" id="offert" aria-labelledby="offert-rubrik">
+  <div class="offert__wrap">
+    <div class="offert__intro">
+      <h2 class="offert__rubrik" id="offert-rubrik">Få ett förslag för din <span class="accent">restaurang</span></h2>
+      <p class="offert__text">Fyll i så hör vi av oss inom ett dygn. Första mötet är gratis och du binder dig inte till något.</p>
+      <ul class="offert__direkt">
+        <li>Hellre ringa? <a href="tel:+46708425833">070-842 58 33</a></li>
+        <li>Eller mejla <a href="mailto:info@synsnumedia.se">info@synsnumedia.se</a></li>
+      </ul>
+    </div>
+    <form class="offert__form lead-form" method="POST">
+      <input type="hidden" name="_subject" value="Ny förfrågan från offertformuläret">
+      <div class="offert__falla" aria-hidden="true"><label for="of-falla">Lämna tomt</label><input type="text" id="of-falla" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+      <div class="offert__rad">
+        <div class="offert__falt">
+          <label for="of-namn">Namn</label>
+          <input type="text" id="of-namn" name="namn" class="offert__input" placeholder="För- och efternamn" autocomplete="name" required>
+        </div>
+        <div class="offert__falt">
+          <label for="of-restaurang">Restaurang eller företag</label>
+          <input type="text" id="of-restaurang" name="restaurang" class="offert__input" placeholder="Restaurangens namn" autocomplete="organization" required>
+        </div>
+      </div>
+      <div class="offert__rad">
+        <div class="offert__falt">
+          <label for="of-telefon">Telefon</label>
+          <input type="tel" id="of-telefon" name="telefon" class="offert__input" placeholder="070 000 00 00" autocomplete="tel" inputmode="tel" required>
+        </div>
+        <div class="offert__falt">
+          <label for="of-email">E-post</label>
+          <input type="email" id="of-email" name="email" class="offert__input" placeholder="namn@restaurang.se" autocomplete="email" required>
+        </div>
+      </div>
+      <div class="offert__falt">
+        <label for="of-meddelande">Meddelande <small>(valfritt)</small></label>
+        <textarea id="of-meddelande" name="meddelande" class="offert__input" rows="4" placeholder="Vilken stad, vad ni vill ha hjälp med, sånt vi bör veta"></textarea>
+      </div>
+      <p class="offert__status" data-lead-status role="alert"></p>
+      <div class="offert__fot">
+        <button type="submit" class="offert__skicka">Skicka förfrågan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+        <p class="offert__samtycke">Vi sparar uppgifterna för att kunna kontakta dig. Läs mer i vår <a href="integritetspolicy.html">integritetspolicy</a>.</p>
+      </div>
+    </form>
   </div>
 </section>
 

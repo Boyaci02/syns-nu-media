@@ -21,8 +21,9 @@
       }
     } catch (e) {}
   }
-  window.synsTrack = function (namn) {
-    var id = nyttId();
+  // id är valfritt: tacksidan skickar ett eget (lead-<token>) så att samma inskick aldrig räknas två gånger
+  window.synsTrack = function (namn, id) {
+    id = id || nyttId();
     fbq('track', namn, {}, { eventID: id });
     skickaServer(namn, id);
   };

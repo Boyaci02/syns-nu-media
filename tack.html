@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tack för din förfrågan | Syns Nu Media</title>
+  <meta name="description" content="Tack, vi har fått din förfrågan och hör av oss inom ett dygn.">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/v3.css">
+  <link rel="stylesheet" href="css/offert.css">
+  <link rel="stylesheet" href="css/tjanst.css">
+  <link rel="stylesheet" href="css/sidor.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+<script src="/js/meta-pixel.js" defer></script>
+<script src="/js/tack.js" defer></script>
+<style>
+  .sid-tack .sid-om-h1 { max-width: 14ch; }
+  .sid-tack .sid-om-pastaende a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; }
+  .sid-tack-steg { list-style: none; padding: 0; margin: 0; }
+  .sid-tack-steg h3 { font-size: 1.25rem; font-weight: 500; letter-spacing: -0.01em; margin: 0; }
+  .sid-tack-steg .sid-tack-steg__nr { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 2.5rem; line-height: 1; margin: 0 0 16px !important; color: var(--text) !important; }
+  .sid-tack-lankar { margin-top: clamp(48px, 5vw, 72px); gap: 12px 32px; }
+  .sid-tack .sid-om-kontakt { padding-bottom: clamp(96px, 11vw, 160px); }
+</style>
+</head>
+<body class="sid-pastell sid-pastell--lime sid-tack-sida">
+
+<!-- NAV -->
+<nav id="nav" role="navigation" aria-label="Huvudnavigering">
+  <div class="nav__inner">
+    <a class="nav__logo" href="index.html" aria-label="Syns Nu Media — Hem">
+      <img src="/assets/brand/ordbild.svg" alt="Syns Nu Media" width="130" height="14" style="height:13px;width:auto" decoding="async">
+    </a>
+    <div class="nav__links" role="menubar">
+      <a href="index.html">Hem</a>
+      <div class="nav__dropdown">
+        <span class="nav__dropdown-toggle" tabindex="0" aria-haspopup="true">
+          Tjänster
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </span>
+        <div class="nav__dropdown-menu">
+          <a href="sociala-medier.html">Sociala medier</a>
+          <a href="hemsida.html">Webbdesign</a>
+    <a href="seo.html">SEO</a>
+          <a href="marknadsforing.html">Marknadsföring</a>
+          <a href="matfotografering.html">Matfotografering</a>
+          <a href="qopla-erbjudande.html">Qopla-erbjudande</a>
+        </div>
+      </div>
+      <a href="om-oss.html">Om oss</a>
+      <a href="kundcase.html">Kundcase</a>
+      <a href="jobb.html">Jobb</a>
+    </div>
+    <div class="nav__cta">
+      <a href="https://synsnumedia.com/portal/login" class="nav__login" target="_blank" rel="noopener">Logga in</a>
+      <a href="kontakt.html" class="btn btn--kontakt btn--sm">Kontakt</a>
+    </div>
+    <button id="hamburger" aria-label="Öppna meny" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div id="mobile-menu" role="dialog" aria-modal="true">
+  <nav class="mobile-menu__links">
+    <a href="index.html">Hem</a>
+    <a href="sociala-medier.html">Sociala medier</a>
+    <a href="hemsida.html">Webbdesign</a>
+    <a href="seo.html">SEO</a>
+    <a href="om-oss.html">Om oss</a>
+    <a href="kundcase.html">Kundcase</a>
+    <a href="jobb.html">Jobb</a>
+    <a href="kontakt.html">Kontakt</a>
+  </nav>
+  <div class="mobile-menu__knappar"><a href="kontakt.html" class="btn btn--kontakt">Kontakt</a><a href="https://synsnumedia.com/portal/login" target="_blank" rel="noopener" class="btn btn--ghost">Logga in</a></div>
+</div>
+
+<main id="main" class="sid-om sid-tack">
+
+<!-- TACKSIDAN (Jakob 16/12 2026): hit kommer man bara efter att KK:s lead-webhook svarat OK.
+     js/tack.js skickar Lead till Meta en gång per inskick. noindex. -->
+<header class="sid-om-topp" id="hero">
+  <div class="sid-om-wrap">
+    <h1 class="sid-om-h1">Tack, vi har fått din <span class="accent">förfrågan</span></h1>
+    <p class="sid-om-pastaende">Vi hör av oss inom ett dygn. Har det bråttom kan du ringa oss direkt på <a href="tel:+46708425833">070-842 58 33</a>.</p>
+  </div>
+</header>
+
+<section class="sid-om-sek sid-om-kontakt" aria-labelledby="tack-steg">
+  <div class="sid-om-wrap">
+    <h2 class="sid-om-h2" id="tack-steg">Så går det till nu</h2>
+    <ol class="sid-om-rutnat sid-tack-steg">
+      <li>
+        <p class="sid-tack-steg__nr">1</p>
+        <h3>Vi läser det du skrev</h3>
+        <p>Någon i teamet går igenom förfrågan och kollar upp er restaurang inför samtalet.</p>
+      </li>
+      <li>
+        <p class="sid-tack-steg__nr">2</p>
+        <h3>Vi hör av oss</h3>
+        <p>Vi ringer eller mejlar och bokar ett gratis möte på 30 minuter, på Zoom, Teams eller hos er.</p>
+      </li>
+      <li>
+        <p class="sid-tack-steg__nr">3</p>
+        <h3>Du får en plan</h3>
+        <p>På mötet får du konkreta råd och en tydlig plan för vad vi kan göra för er. Det kostar inget och du förbinder dig inte till något.</p>
+      </li>
+    </ol>
+    <div class="sid-tj-handling sid-tack-lankar">
+      <a class="sid-om-lank" href="kundcase.html">Se vad vi gjort för andra restauranger <span aria-hidden="true">&rarr;</span></a>
+      <a class="sid-om-lank" href="https://www.instagram.com/synsnumedia/" target="_blank" rel="noopener">Följ oss på Instagram <span aria-hidden="true">&rarr;</span></a>
+      <a class="sid-om-lank" href="index.html">Till startsidan <span aria-hidden="true">&rarr;</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="sec-footer-big footer-ljus">
+  <div class="footer-ljus__inner">
+    <a href="index.html" class="footer-ljus__logo" aria-label="Syns Nu Media, till startsidan"><img src="/assets/brand/ordbild.svg" alt="Syns Nu Media" width="300" height="32" decoding="async"></a>
+    <div class="footer-ljus__grid">
+      <ul>
+        <li><a href="om-oss.html">Om oss</a></li>
+        <li><a href="kundcase.html">Kundcase</a></li>
+        <li><a href="jobb.html">Jobba hos oss</a></li>
+        <li><a href="jobb.html">Bli kreatör</a></li>
+      </ul>
+      <ul>
+        <li><a href="sociala-medier.html">Sociala medier</a></li>
+        <li><a href="hemsida.html">Webbdesign</a></li>
+        <li><a href="seo.html">SEO</a></li>
+        <li><a href="qopla-erbjudande.html">Qopla-erbjudande</a></li>
+      </ul>
+      <ul>
+        <li><a href="mailto:info@synsnumedia.se">Mejla oss <span aria-hidden="true">&rarr;</span></a></li>
+        <li><a href="tel:+46708425833">Ring oss <span aria-hidden="true">&rarr;</span></a></li>
+        <li class="footer-ljus__luft"><a href="https://www.instagram.com/synsnumedia/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/@synsnumedia" target="_blank" rel="noopener">TikTok</a></li>
+        <li><a href="https://www.facebook.com/synsnumedia" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.linkedin.com/company/synsnumedia" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+      <ul>
+        <li><a href="kontakt.html">För restaurangkedjor</a></li>
+        <li><a href="kontakt.html">Franchise-samarbete</a></li>
+        <li><a href="integritetspolicy.html">Integritetspolicy</a></li>
+      </ul>
+    </div>
+    <div class="footer-ljus__botten">
+      <span>&copy; 2026 Syns Nu AB</span>
+      <span>Stockholm, Sverige</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -246,6 +246,13 @@
      8. FORM FEEDBACK
   ────────────────────────────────────────────── */
   document.querySelectorAll('form.contact-form, form.lead-form').forEach(function (form) {
+    // Kommer besökaren tillbaka från /tack med bakåtknappen (bfcache) ska knappen gå att använda igen
+    var startKnapp = form.querySelector('[type="submit"]');
+    var startText  = startKnapp ? startKnapp.innerHTML : '';
+    window.addEventListener('pageshow', function (ev) {
+      if (!ev.persisted || !startKnapp) return;
+      startKnapp.innerHTML = startText; startKnapp.disabled = false; form.reset();
+    });
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var btn = form.querySelector('[type="submit"]');
@@ -254,7 +261,10 @@
       if (form.checkValidity && !form.checkValidity()) { form.reportValidity(); return; }
       var orig   = btn.innerHTML;
       var origBg = btn.style.background;
+      var status = form.querySelector('[data-lead-status]');
+      if (status) status.textContent = '';
       btn.disabled = true;
+      btn.textContent = 'Skickar…';
 
       function visa(text, bg, nollstall) {
         btn.textContent = text;
@@ -271,9 +281,13 @@
       if (!window.synsnuLead) { visa('Fel — försök igen', '#dc2626', false); return; }
       var falt = window.synsnuLead.franForm(form);
       var sand = form.id === 'jobForm' ? window.synsnuLead.ansok(falt) : window.synsnuLead.skicka(falt);
+      // Leads går till /tack när webhooken svarat OK, där Lead skickas till Meta (Jakob 16/12 2026).
+      // Jobbansökningar är inga leads och stannar kvar på sidan.
       sand.then(function () {
+        if (form.id !== 'jobForm' && window.synsnuLead.tillTack) { window.synsnuLead.tillTack(); return; }
         visa('✓ Skickat!', '#16a34a', true);
       }).catch(function () {
+        if (status) status.textContent = 'Det gick inte att skicka just nu. Försök igen, eller ring oss på 070-842 58 33.';
         visa('Fel — försök igen', '#dc2626', false);
       });
     });
