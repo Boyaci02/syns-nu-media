@@ -61,7 +61,7 @@ BLOCK = f'''<!-- OFFERTFORMULÄR (Jakob 16/12 2026), byggt av verktyg/offert_for
       </div>
       <p class="offert__status" data-lead-status role="alert"></p>
       <div class="offert__fot">
-        <button type="submit" class="offert__skicka">Skicka förfrågan {PIL}</button>
+        <button type="submit" class="offert__skicka">Skicka {PIL}</button>
         <p class="offert__samtycke">Vi sparar uppgifterna för att kunna kontakta dig. Läs mer i vår <a href="integritetspolicy.html">integritetspolicy</a>.</p>
       </div>
     </form>

@@ -334,3 +334,62 @@ body.hero-on-light #nav .btn--kontakt:hover { background: #27272A; }
 /* På lime-sidor blir Kontakt-knappen svart, annars försvinner den mot heron */
 body:has(.tj-hero--lime) #nav .btn--kontakt, body.sid-pastell--lime #nav .btn--kontakt { background: var(--text); color: var(--lime); }
 body:has(.tj-hero--lime) #nav .btn--kontakt:hover, body.sid-pastell--lime #nav .btn--kontakt:hover { background: #27272A; }
+
+/* ============================================================
+   CTA-RADER mitt i sidorna + fast knapp på mobil (Jakob 17/12 2026)
+   Inlagda av verktyg/cta_rader.py. Ingen ny knappstil: knappen är
+   .btn--kontakt, svart med lime text på ljus botten (som toppradens
+   knapp på ljusa sidor) och lime på mörk botten (som kontaktbandet).
+   Ring-länken följer understrukna .sid-om-lank.
+   ============================================================ */
+.cta-rad { display: flex; align-items: center; justify-content: space-between; gap: 24px 48px; flex-wrap: wrap;
+  margin-top: clamp(48px, 6vw, 80px); padding-top: clamp(28px, 3vw, 40px); border-top: 1px solid rgba(15, 15, 16, 0.14); }
+.cta-rad__text { margin: 0; max-width: 32ch; font-size: clamp(1.25rem, 1.8vw, 1.625rem); font-weight: 400; letter-spacing: -0.02em;
+  line-height: 1.25; color: var(--text); text-wrap: balance; }
+.cta-rad__handling { display: flex; align-items: center; gap: 12px 28px; flex-wrap: wrap; }
+.cta-rad .btn--kontakt { background: var(--text); color: var(--lime); min-height: 52px; padding: 0 28px; font-size: 1rem; font-weight: 500; }
+.cta-rad .btn--kontakt:hover { background: #27272A; color: var(--lime); transform: translateY(-1px); }
+.cta-rad__ring { display: inline-flex; align-items: center; min-height: 44px; font-size: 0.9375rem; color: var(--text);
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; transition: text-decoration-thickness 200ms ease; }
+.cta-rad__ring:hover { text-decoration-thickness: 2px; }
+.cta-rad__ring:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; border-radius: 2px; }
+.cta-rad--mork { border-top-color: rgba(255, 255, 255, 0.18); }
+.cta-rad--mork .cta-rad__text, .cta-rad--mork .cta-rad__ring { color: #fff; }
+.cta-rad--mork .btn--kontakt { background: var(--lime); color: var(--text); }
+.cta-rad--mork .btn--kontakt:hover { background: #EEF4B4; color: var(--text); }
+.cta-rad--mork .btn--kontakt:focus-visible { outline-color: #fff; }
+.sid-kc-rutnat > .sid-kc-cta { grid-column: 1 / -1; }
+.sid-kc-rutnat > .sid-kc-cta .cta-rad { margin-top: 0; }
+@media (max-width: 768px) {
+  .cta-rad { flex-direction: column; align-items: stretch; gap: 16px; margin-top: 48px; padding-top: 28px; }
+  .cta-rad__handling { flex-direction: column; align-items: stretch; gap: 4px; }
+  .cta-rad .btn--kontakt { width: 100%; }
+  .cta-rad__ring { justify-content: center; }
+}
+
+/* Fast knapp längst ner på mobil. js/cta.js visar den efter heron och gömmer den
+   när formuläret, kontaktbandet eller sidfoten syns och när mobilmenyn är öppen. */
+.cta-mobil { display: none; }
+@media (max-width: 768px) {
+  .cta-mobil { display: flex; align-items: center; gap: 8px; position: fixed; z-index: 90; left: 12px; right: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px)); padding: 6px; border-radius: 999px; background: var(--text);
+    box-shadow: 0 14px 36px -14px rgba(0, 0, 0, 0.55);
+    transform: translateY(calc(100% + 32px)); opacity: 0; visibility: hidden;
+    transition: transform 360ms var(--ease-out), opacity 220ms ease, visibility 0s linear 360ms; }
+  .cta-mobil.is-synlig { transform: none; opacity: 1; visibility: visible;
+    transition: transform 360ms var(--ease-out), opacity 220ms ease, visibility 0s; }
+  .cta-mobil .btn--kontakt { flex: 1; min-height: 48px; padding: 0 20px; font-size: 1rem; font-weight: 500; }
+  .cta-mobil__ring { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%;
+    color: #fff; border: 1px solid rgba(255, 255, 255, 0.28); transition: background-color 200ms ease; }
+  .cta-mobil__ring:active { background: rgba(255, 255, 255, 0.12); }
+  .cta-mobil__ring svg { width: 20px; height: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cta-mobil, .cta-mobil.is-synlig { transition: opacity 120ms linear, visibility 0s; transform: none; }
+  .cta-rad .btn--kontakt:hover { transform: none; }
+}
+/* bara knappen, under mejl och telefon i kontaktblocket */
+.cta-rad--enkel { margin-top: 24px; padding-top: 0; border-top: 0; }
+/* Citatknappen i kundcasen: längre text bryts på mobil, pil-cirkeln får inte tryckas ihop */
+.case-quote__cta { text-align: left; }
+.case-quote__cta-arrow { flex: none; }
